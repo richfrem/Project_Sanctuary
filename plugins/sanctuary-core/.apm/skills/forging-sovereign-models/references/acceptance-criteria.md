@@ -2,14 +2,12 @@
 
 ## Verification Gates
 
-1. **Environment Verification**:
-   - `python3 scripts/verify_ml_environment.py` executes without uncaught exceptions and outputs a structured environment readiness report (JSON or formatted text).
-2. **Dataset Generation**:
-   - `python3 scripts/forge_dataset_builder.py --help` returns valid argument specs.
-   - When run on repository markdown, produces valid JSONL with non-empty `messages` schema.
-3. **Modelfile Generator**:
-   - `python3 scripts/generate_modelfile.py --help` executes and outputs valid Modelfile content with correct system prompt and context length.
-4. **Hugging Face Delegation**:
-   - Validates that remote upload/download commands reference `managing-huggingface-assets`.
-5. **Authoring Standard Compliance**:
-   - `audit_skill.py` passes with 0 errors in both source and installed modes.
+1. **Environment**: `verify_ml_environment.py` prints a JSON profile (CUDA, VRAM, `unsloth_installed`, recommended role).
+2. **Dataset**: `forge_dataset_builder.py` writes JSONL whose rows have a non-empty `messages` list.
+3. **Config**: `train.py --profile <p> --dry-run` resolves every profile in `forge_config.yaml` without error.
+4. **Smoke training** (GPU, human-approved): `train.py --profile smoke --stage train` saves `forge/out/adapter`.
+5. **Export**: `--stage all` produces `merged/` safetensors and a `gguf/` Q4_K_M file.
+6. **Evaluation**: base and LoRA answers captured for every held-out prompt via vLLM; LoRA shows Sanctuary identity/doctrine, does not blindly agree on `pushback`, and does not regress `general-coding`.
+7. **Teardown**: `colab sessions` shows no active session after a Colab run.
+8. **Delegation**: Colab and Hub operations reference `colab-gpu-offload` / `managing-huggingface-assets` by name, with no copied plumbing.
+9. **Authoring standard**: `audit_skill.py` passes with 0 errors.

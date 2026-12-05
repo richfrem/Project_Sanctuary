@@ -1,5 +1,15 @@
 stateDiagram-v2
-    [*] --> Init
-    Init --> Process : Execute forging-sovereign-models
-    Process --> [*]
-    
+    [*] --> ChooseModel : forge_config.yaml (base_model, profile)
+    ChooseModel --> Dataset : forge_dataset_builder.py
+    Dataset --> Compute
+    state Compute {
+        [*] --> Local : WSL2/CUDA
+        [*] --> Colab : colab-gpu-offload allocate/install/upload
+    }
+    Compute --> Train : train.py --stage train (smoke first)
+    Train --> Export : train.py --stage merge|gguf
+    Export --> Evaluate : vLLM serve --lora, query base vs LoRA
+    Evaluate --> Train : regressions
+    Evaluate --> Teardown : colab stop
+    Teardown --> Publish : generate_modelfile.py + managing-huggingface-assets
+    Publish --> [*]

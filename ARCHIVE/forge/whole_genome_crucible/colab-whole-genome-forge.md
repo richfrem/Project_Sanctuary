@@ -1,6 +1,8 @@
 # Operation Whole Genome Forge — Colab Playbook
 
-The canonical, executable playbook capturing the successful end-to-end Whole Genome Forge on Google Colab (A100 GPU).
+> **Historical record (Oct 2025, v15.2).** Pinned packages, `unsloth[colab-new] @ git+...` installs and `SFTTrainer` arguments here are dated. For new runs use [colab-smoke-test-backend.md](colab-smoke-test-backend.md) with `colab-gpu-offload`'s headless step runner (`allocate` -> `exec` -> `stop`) and `vLLM` for inference checks.
+
+The executable playbook that captured the successful end-to-end Whole Genome Forge on Google Colab (A100 GPU).
 
 ## Contents
 - [Overview & Vision](#overview--vision)

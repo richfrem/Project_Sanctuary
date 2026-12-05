@@ -8,6 +8,22 @@
     "should_trigger": true
   },
   {
+    "query": "Smoke-test a LoRA fine-tune of the Sanctuary model on a Colab L4",
+    "should_trigger": true
+  },
+  {
+    "query": "Which base model should we fine-tune for the next Sanctuary release?",
+    "should_trigger": true
+  },
+  {
+    "query": "Compare the base model and our LoRA adapter on held-out prompts",
+    "should_trigger": true
+  },
+  {
+    "query": "Serve an abliterated model on Colab to verify a security finding",
+    "should_trigger": false
+  },
+  {
     "query": "Generate an Ollama Modelfile for Sanctuary-Qwen2-7B GGUF",
     "should_trigger": true
   },
