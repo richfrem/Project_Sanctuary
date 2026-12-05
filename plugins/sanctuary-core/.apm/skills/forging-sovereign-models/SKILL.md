@@ -1,62 +1,68 @@
 ---
 name: forging-sovereign-models
-description: "Forges, fine-tunes, and quantizes sovereign AI models using QLoRA and GGUF on the Project Sanctuary cognitive genome. Use when preparing training datasets, configuring Windows WSL2/CUDA ML environments, executing fine-tuning, or publishing model weights via managing-huggingface-assets."
+description: "Forges Project Sanctuary models: builds the instruction dataset from the repo corpus, fine-tunes a LoRA adapter with Unsloth (WSL2/CUDA or Colab via colab-gpu-offload), merges and exports GGUF, evaluates base vs. LoRA on held-out prompts with vLLM, and generates the Ollama Modelfile. Use when preparing training data, choosing a base model, running or smoke-testing a fine-tune, evaluating a forged model, or publishing it via managing-huggingface-assets."
 allowed-tools: Bash, Read, Write, Glob, Grep
 ---
 
 # Forging Sovereign Models (`forging-sovereign-models`)
 
-Coordinates the sovereign AI fine-tuning lifecycle: dataset assembly, Windows WSL2/CUDA runtime setup, QLoRA training, LoRA adapter CPU merge, GGUF quantization, and Hugging Face artifact publishing.
+Owns the Sanctuary **forge recipe**: dataset, one config, one training script, held-out evaluation
+prompts, and the Modelfile. Compute and Hub plumbing are delegated, never duplicated.
 
 ## Contents
-- [Constraints](#constraints) • [Quick Start](#quick-start) • [Workflow](#workflow) • [Verification](#verification) • [References](#references)
+- [Constraints](#constraints) • [Separation of Concerns](#separation-of-concerns) • [Quick Start](#quick-start) • [Workflow](#workflow) • [Verification](#verification) • [References](#references)
 
 ## Constraints
 
-1. **Human Gate Law**: Any model upload or fine-tuning execution requires explicit human instruction ("Proceed", "Go", "Execute").
-2. **Credential Hygiene**: Never hardcode tokens in script args or files; authenticate via `HUGGING_FACE_TOKEN` managed by global `managing-huggingface-assets`.
-3. **RAM & VRAM Invariants**: QLoRA requires >= 8GB VRAM; adapter merging must run on CPU with >= 20GB system RAM/swap to prevent VRAM OOM on consumer cards.
-4. **Tool Separation**: Remote downloads and uploads must delegate to `managing-huggingface-assets`.
+1. **Human Gate**: Fine-tuning runs, CCU spend and Hub uploads require an explicit "Proceed" / "Go" / "Execute".
+2. **Slow steps, one at a time**: GPU allocation, installs, training and first vLLM boot take minutes. Run each step, wait for it to finish, report, then start the next. Never re-request a GPU rapidly.
+3. **Credential hygiene**: Never put tokens in files or args you print; `HF_TOKEN` comes from the environment (`managing-huggingface-assets` validates it).
+4. **Volatile cloud disk**: Push adapters/GGUF to the Hub (or download them) before stopping a Colab session.
+5. **Base model is a choice**: Pick it per run in `forge_config.yaml` using [choosing-a-base-model.md](references/choosing-a-base-model.md); the deploy target (16 GB M1) caps practical size at ~8B.
+
+## Separation of Concerns
+
+| Concern | Owner |
+|---|---|
+| Dataset, `forge_config.yaml`, `train.py`, eval prompts, Modelfile | **this skill** |
+| Colab GPU allocation, `colab exec`/`install`/`upload`, vLLM serving (`--lora`), teardown, CCU | **`colab-gpu-offload`** (`colab_infer_cli.py`) |
+| Hub download/upload, token validation | **`managing-huggingface-assets`** |
 
 ## Quick Start
 
 ```bash
-# 1. Verify ML environment readiness
-python3 scripts/verify_ml_environment.py
-
-# 2. Assemble training dataset from repository markdown
-python3 scripts/forge_dataset_builder.py --output forge/data/train.jsonl --limit 300   # forge/ is a gitignored workspace created on first run
-
-# 3. Generate Ollama Modelfile for quantized GGUF
-python3 scripts/generate_modelfile.py --gguf models/gguf/Sanctuary-Qwen2-7B-v1.0-Q4_K_M.gguf
-
-# 4. Check Hugging Face credentials via managing-huggingface-assets
-python3 ~/.gemini/antigravity-cli/skills/managing-huggingface-assets/scripts/hf_init.py --validate-only
+python3 scripts/verify_ml_environment.py                                   # where can this machine train/infer?
+python3 scripts/forge_dataset_builder.py --output forge/data/train.jsonl --limit 300
+python3 scripts/train.py --profile colab-l4 --dry-run                     # resolved config, no GPU
+python3 scripts/build_eval_payloads.py --out-dir forge/eval/payloads
+python3 scripts/generate_modelfile.py --gguf forge/out/gguf/<file>.gguf --output forge/Modelfile
 ```
 
 ## Workflow
 
-1. **Environment Setup**: For Windows 11 WSL2 and CUDA 12.6 configuration, consult [windows-wsl-cuda-setup.md](references/windows-wsl-cuda-setup.md).
-2. **Base Model Acquisition**: Delegate to `managing-huggingface-assets` to pull `Qwen/Qwen2-7B-Instruct`.
-3. **Dataset Assembly**: Run `forge_dataset_builder.py` across `wiki/`, `protocols/`, and `chronicle/entries/`.
-4. **Execution & Merge**: Follow the QLoRA training and CPU merge protocol in [qlora-workflow.md](references/qlora-workflow.md).
-5. **Quantization & Modelfile**: Quantize to `Q4_K_M` using `llama.cpp` tools and generate the Modelfile ([model-specifications.md](references/model-specifications.md)).
-6. **Publication**: Upload GGUF and adapter to Hugging Face Hub using [huggingface-integration.md](references/huggingface-integration.md).
+1. **Choose base model & profile** in `assets/configs/forge_config.yaml` ([choosing-a-base-model.md](references/choosing-a-base-model.md)).
+2. **Build dataset** with `forge_dataset_builder.py` (chat-format JSONL).
+3. **Train** with `train.py` (`smoke` first, then `colab-l4` / `colab-a100` / `wsl-a2000`): on Colab via `colab-gpu-offload` (`allocate` -> `install` -> `upload` -> `exec` -> `stop`), or locally on WSL2/CUDA ([training-runbook.md](references/training-runbook.md)).
+4. **Merge & export** in the same script (`--stage merge|gguf|all`); Unsloth writes 16-bit safetensors and Q4_K_M GGUF (no sibling `llama.cpp` build).
+5. **Evaluate** base vs. LoRA on held-out prompts with vLLM (`colab_infer_cli.py serve --lora sanctuary=<repo>` then `query`, ~6s/query on L4).
+6. **Deploy & publish**: `generate_modelfile.py` -> `ollama create`; upload via `managing-huggingface-assets` ([huggingface-integration.md](references/huggingface-integration.md)).
 
 ## Verification
 
 ```bash
 python3 scripts/verify_ml_environment.py
-python3 scripts/generate_modelfile.py --ctx 4096
+uv run --no-project --with pyyaml python scripts/train.py --profile smoke --dry-run
+python3 scripts/build_eval_payloads.py --out-dir /tmp/forge-eval && python3 scripts/generate_modelfile.py --output /tmp/Modelfile
 ```
 
-Check [acceptance-criteria.md](references/acceptance-criteria.md) before declaring pipeline readiness.
+Check [acceptance-criteria.md](references/acceptance-criteria.md) before declaring a forge complete.
 
 ## References
 
-- [windows-wsl-cuda-setup.md](references/windows-wsl-cuda-setup.md) — Windows WSL2, NVIDIA driver pass-through, and surgical CUDA binary install protocol.
-- [qlora-workflow.md](references/qlora-workflow.md) — Step-by-step QLoRA fine-tuning, CPU merge, and GGUF quantization workflow.
-- [model-specifications.md](references/model-specifications.md) — Qwen2-7B architecture, chat template, constitutional system prompts, and Ollama/HF coordinates.
-- [colab-whole-genome-forge.md](references/colab-whole-genome-forge.md) — Colab A100 notebook playbook for the end-to-end whole genome forge.
-- [huggingface-integration.md](references/huggingface-integration.md) — Delegating remote weights downloads and GGUF uploads to `managing-huggingface-assets`.
-- [acceptance-criteria.md](references/acceptance-criteria.md) — Verification checklist and success criteria.
+- [training-runbook.md](references/training-runbook.md) — Colab (headless, step-by-step) and WSL2 training, vLLM base-vs-LoRA evaluation, deploy.
+- [choosing-a-base-model.md](references/choosing-a-base-model.md) — Size/licence/template checklist and current candidates.
+- [windows-wsl-cuda-setup.md](references/windows-wsl-cuda-setup.md) — Local WSL2 + CUDA environment for `train.py`.
+- [model-specifications.md](references/model-specifications.md) — Chat template, Sanctuary system prompts, inference parameters, v1.0 coordinates.
+- [huggingface-integration.md](references/huggingface-integration.md) — Hub transfers via `managing-huggingface-assets`.
+- [acceptance-criteria.md](references/acceptance-criteria.md) — Verification gates.
+- History: v1.0 (Qwen2-7B, Oct 2025) playbook, workflow and configs are in `ARCHIVE/forge/whole_genome_crucible/`.

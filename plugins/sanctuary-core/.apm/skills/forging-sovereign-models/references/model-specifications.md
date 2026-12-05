@@ -1,6 +1,8 @@
 # Model Specifications & Artifact Architecture
 
-## Model Details
+> Chat template, system prompts and inference parameters apply to every Sanctuary forge. The **Model Details** section records the retired v1.0 release (Qwen2-7B); new releases take `base_model` / `release_name` from `assets/configs/forge_config.yaml`.
+
+## Model Details (v1.0, retired)
 
 - **Model Name**: `Sanctuary-Qwen2-7B-v1.0`
 - **Base Architecture**: `Qwen/Qwen2-7B-Instruct`

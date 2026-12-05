@@ -12,21 +12,7 @@
    ```
    Must display NVIDIA GPU, driver version, and CUDA version (e.g., CUDA 12.6+).
 
-## 2. llama.cpp Build (The Engine)
-
-The GGUF quantization toolchain requires `llama.cpp` as a sibling repository (`../llama.cpp`):
-```bash
-# Clone sibling repo
-git clone https://github.com/ggml-org/llama.cpp.git ../llama.cpp
-
-# Compile with CUDA acceleration
-cd ../llama.cpp
-cmake -B build -DGGML_CUDA=ON
-cmake --build build --config Release -j$(nproc)
-cd ../Project_Sanctuary
-```
-
-## 3. Surgical Python CUDA Installation Protocol
+## 2. Python CUDA Installation
 
 Standard `pip install` often pulls CPU-only wheels or causes binary ABI mismatches. Follow this deterministic installation order:
 
@@ -47,20 +33,12 @@ pip install triton==3.5.0
 pip install bitsandbytes==0.48.2
 pip install xformers --index-url https://download.pytorch.org/whl/cu126
 
-# 5. Install Hugging Face & Training Libraries
-pip install transformers peft accelerate datasets trl
-pip install gguf sentencepiece
+# 5. Install the training stack used by scripts/train.py
+pip install unsloth pyyaml
 ```
 
-## 4. RAM & Swap Space Requirement (LoRA Merge Step)
+Pinned `triton`/`bitsandbytes` versions above are from the v1.0 run; if `pip install unsloth` resolves newer compatible versions, prefer those.
 
-Merging the LoRA adapter into the base model weights runs on CPU to prevent VRAM Out-Of-Memory (OOM) on 8GB-12GB consumer cards. This requires ~20-24GB system RAM:
+## 3. Merge & GGUF Export
 
-```bash
-# If system RAM is less than 32GB, create 16GB swap file in WSL2:
-sudo fallocate -l 16G /swapfile
-sudo chmod 600 /swapfile
-sudo mkswap /swapfile
-sudo swapon /swapfile
-free -h
-```
+`train.py --stage merge|gguf` merges and quantizes via Unsloth, so the v1.0 sibling `llama.cpp` build and the 20-24 GB CPU-merge swap file are no longer required (v1.0 notes: `ARCHIVE/forge/whole_genome_crucible/CUDA-ML-ENV-SETUP.md`).

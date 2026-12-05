@@ -28,7 +28,7 @@ def check_environment():
         "device_count": 0,
         "vram_gb": 0.0,
         "pytorch_version": "Not installed",
-        "llama_cpp_sibling": False,
+        "unsloth_installed": False,
         "ready_for_training": False,
         "recommended_role": "inference" if platform.system() == "Darwin" else "unknown"
     }
@@ -47,8 +47,8 @@ def check_environment():
     except ImportError:
         pass
 
-    sibling_llama = Path(__file__).resolve().parents[5] / "llama.cpp"
-    status["llama_cpp_sibling"] = sibling_llama.exists()
+    import importlib.util
+    status["unsloth_installed"] = importlib.util.find_spec("unsloth") is not None
 
     return status
 
@@ -61,10 +61,10 @@ def main():
             print("\n🍎 Apple Silicon (M-series) detected:")
             print("  - Local Inference: FULLY SUPPORTED natively via Apple MLX (mlx-lm) on unified memory.")
             print("  - Model Fine-Tuning: NOT RECOMMENDED locally on 16GB M1 (untenable compute latency & swap pressure).")
-            print("  - Architecture Rule: Fine-tuning is reserved for dedicated NVIDIA CUDA / WSL2 rigs (see references/windows-wsl-cuda-setup.md).")
+            print("  - Architecture Rule: Fine-tune on NVIDIA CUDA: WSL2 (references/windows-wsl-cuda-setup.md) or Colab via colab-gpu-offload (references/training-runbook.md).")
         else:
             print("\n⚠️ CUDA is not available in the current environment.")
-            print("Note: QLoRA training requires NVIDIA GPU with CUDA. See references/windows-wsl-cuda-setup.md.")
+            print("Note: training requires an NVIDIA CUDA GPU: WSL2 or Colab (references/training-runbook.md).")
     else:
         print(f"\n✅ GPU Ready: {report['device_name']} ({report['vram_gb']} GB VRAM)")
 
