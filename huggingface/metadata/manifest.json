@@ -1,8 +1,8 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-10T05:00:04Z",
-  "snapshot_count": 1506,
-  "dataset_sha256": "6e7f041c4921d58d93d4bfa081fe090e971c126469cfc6d94c9459b64cecec6d",
+  "last_updated": "2026-12-10T05:05:43Z",
+  "snapshot_count": 1507,
+  "dataset_sha256": "8f141d6a1cc2cf35f2381b0efcb209e40507941bc7a7017f2b3dbcd2b539fe0c",
   "model_lineage": "Sanctuary-Qwen2-7B-v1.0-GGUF-Final",
   "schema_compliance": "ADR_084_CANONICAL"
 }

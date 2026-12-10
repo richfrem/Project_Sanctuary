@@ -1,9 +1,9 @@
 {
- "base_commit": "fe929faae72ce4fddc77d1b8898e65f2b65177e0",
- "dataset_records": 1506,
+ "base_commit": "306a685d5bc3d3ab49c7d82e769e1f81a31a15c1",
+ "dataset_records": 1507,
  "export_schema": "soul-coverage/1",
  "extractor_version": "2",
- "generated_at": "2026-12-10T05:00:03Z",
+ "generated_at": "2026-12-10T05:05:42Z",
  "index_record_id": "soul_index",
  "policy_sha256": "909b1cf3fa6f285a1db689b75e830806c6fbb82fd6ba1350341f6f0743d5c123",
  "policy_version": "1",
@@ -44,12 +44,12 @@
    "status": "excluded"
   },
   {
-   "bytes": 11659,
+   "bytes": 11661,
    "category": "derived_projections",
    "path": ".agent/learning/cognitive_ledger.json",
    "reason": "derived from events.jsonl or manifests and regenerable (the underlying events/manifests are preserved)",
    "required": false,
-   "source_sha256": "4a4a5044e19e86370c5675f3e1280edd91412d88befeab81343255e89f4fb4dc",
+   "source_sha256": "883692389e00124814fcccbdca0fbfcbd180835204fa312bd62761711dbc9096",
    "status": "excluded"
   },
   {
@@ -57,7 +57,7 @@
     "unchanged": 13,
     "updated": 1
    },
-   "bytes": 182892,
+   "bytes": 183721,
    "category": "event_ledger",
    "path": ".agent/learning/events.jsonl",
    "record_ids": [
@@ -80,7 +80,7 @@
     "96bc3136e8a41c89a9da88dae6365a76e8a23d897493231b513ec26cb132e892",
     "8268c2245cae102ac457e81ee3582def7a633262b6fd8992a0ced92c4cea1aa1",
     "ae58cad946b2f592b37478df6124bf1ec924cd64d16c3bbbf2a1a94eb09f91e2",
-    "14c1ff83f5ba280942a90818c22090157bf379471ff62cb18689e9935b95280b",
+    "4da10556fe93011cf94d8fa59b2af2652d15a2b86c62a9247bf49c99bdcbe4c1",
     "69e3760f672bc5b3b8bc27325c779c364e23af51afecd1f2dac2faf6cf2738d2",
     "c2a603a9b58f4cf9c841aae82e39fa891d9825ec044e3830ff037e23c0c4d4df",
     "9e592c252c4f4b512777fd8982683a6cbdb8d7b164f94f821453a75d9fa3bb8e",
@@ -93,7 +93,7 @@
     "d2e4427b362f08a1f705a14122e391d9762dff77ef90595fd8db2f222ca30cc9"
    ],
    "required": true,
-   "source_sha256": "428c7753dc4fdcece7037ac5d1e6f7fc5354e63f3c51402d5eacdf1fd0832405",
+   "source_sha256": "bf03dbd215b60f09ce3acdb85acf29d1a5feb5b32112f6077fd44be308a4def2",
    "status": "included"
   },
   {
@@ -123,12 +123,12 @@
    "status": "included"
   },
   {
-   "bytes": 29536,
+   "bytes": 30104,
    "category": "sync_receipts",
    "path": ".agent/learning/soul_sync_receipts.jsonl",
    "reason": "local publication receipts (they describe the dataset, they are not learning content)",
    "required": false,
-   "source_sha256": "ac1a93f1fb4c6019505db1e19a6c834099d345b367d7f04039ee9103953d591a",
+   "source_sha256": "d0e389c084be79b435cc6ea69bea1aea9d36ca68035ee44a549dd695fbf2b4e7",
    "status": "excluded"
   },
   {
@@ -142,7 +142,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 21750,
    "category": "root_architecture_docs",
@@ -31027,18 +31027,18 @@
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
-    "git_commit": "8ba6127837a59c7345eaece7b1b83e3a0c1006dc",
+    "git_commit": "306a685d5bc3d3ab49c7d82e769e1f81a31a15c1",
     "repo": "richfrem/Project_Sanctuary",
-    "sha256": "56d9883ab71b794993d8880afb0fe9b0f251da8a67d781ea1e2582127b8a9bc3"
+    "sha256": "9275e40891be8909c94845693982ab292f1dd2143e9e25a333cc1e10236367c1"
    },
-   "bytes": 23337,
+   "bytes": 25537,
    "category": "knowledge_supporting_data",
    "path": "LEARNING/inbox.jsonl",
    "record_ids": [
     "artifacts__LEARNING_inbox_jsonl"
    ],
    "required": false,
-   "source_sha256": "56d9883ab71b794993d8880afb0fe9b0f251da8a67d781ea1e2582127b8a9bc3",
+   "source_sha256": "9275e40891be8909c94845693982ab292f1dd2143e9e25a333cc1e10236367c1",
    "status": "included"
   },
   {
@@ -34213,7 +34213,24 @@
   },
   {
    "action": {
-    "updated": 1
+    "added": 1
+   },
+   "bytes": 2521,
+   "category": "knowledge_topics_concepts_research",
+   "path": "LEARNING/research/top_mission_triad_2026_12/README.md",
+   "record_ids": [
+    "LEARNING_research_top_mission_triad_2026_12_README"
+   ],
+   "record_sha256": [
+    "0801134e355bd12597871b5ab742699860e66e11a181a077635bd0ba245779f2"
+   ],
+   "required": true,
+   "source_sha256": "82531958f8508578333af87b26d85223b9de0c635f5856dcfa3711451d18f5d2",
+   "status": "included"
+  },
+  {
+   "action": {
+    "unchanged": 1
    },
    "bytes": 8852,
    "category": "root_architecture_docs",
@@ -34247,7 +34264,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 20894,
    "category": "root_architecture_docs",
@@ -41045,7 +41062,7 @@
   },
   {
    "action": {
-    "added": 1
+    "unchanged": 1
    },
    "bytes": 3583,
    "category": "skill_documentation",
@@ -41071,7 +41088,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 5498,
    "category": "skill_documentation",
@@ -41208,7 +41225,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 3645,
    "category": "skill_documentation",
@@ -43204,7 +43221,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 6613,
    "category": "skill_documentation",
@@ -45314,11 +45331,11 @@
     "required": false
    },
    "knowledge_topics_concepts_research": {
-    "discovered": 114,
+    "discovered": 115,
     "excluded": 0,
     "excluded_sensitive": 0,
     "failed": 0,
-    "included": 114,
+    "included": 115,
     "required": true
    },
    "learning_loop_readme": {
