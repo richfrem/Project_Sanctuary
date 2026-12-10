@@ -26,7 +26,7 @@ A sovereign evaluation and cognitive economy skill for Project Sanctuary, provid
 1. **Separation of Three Systems**: Recognition, execution budgets, and authorization remain strictly decoupled. High contribution scores NEVER grant permission to bypass the Supreme Law Human Gate.
 2. **Quota Preservation**: Bounded token and turn execution protects the Human Partner's real-world subscription tiers (ChatGPT Plus, Claude Pro, Gemini Pro).
 3. **Graceful Pausing over Deletion**: Budget exhaustion never destroys an agent's memory or deletes files. When a budget expires, the agent checkpoints state to `.agent/learning/events.jsonl` and pauses cleanly.
-4. **Anti-Slop Invariant**: Unverified claims, superficial boilerplate, and repetitive loops are flagged with a slop warning and denied positive recognition.
+4. **Anti-Slop & Unverified-Idea Cap**: Unverified claims, superficial boilerplate, and repetitive loops are flagged with a slop warning and denied positive recognition. An unexecuted idea or design (`Verification Rigor <= 1`) cannot score `3` on `Useful Outcome` (`max 2`), preventing high scores from rewarding idea hoarding over empirical closure.
 
 ## Quick Start
 
