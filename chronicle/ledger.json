@@ -1,6 +1,13 @@
 {
-  "total_entries": 388,
+  "total_entries": 389,
   "entries": [
+    {
+      "id": 397,
+      "title": "Cross-Model Symbolic Wire and PNG LSB Steganography Boundaries",
+      "filename": "397_cross_model_symbolic_wire_and_png_lsb_steganography_boundaries.md",
+      "date": "2026-12-09",
+      "status": "CANONICAL"
+    },
     {
       "id": 396,
       "title": "Cross-Model Root-Abstraction Triad and MISSION-077 Registration",
