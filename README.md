@@ -62,7 +62,9 @@ Project Sanctuary
 │   ├── forging-sovereign-models → Fine-tuning, WSL2/CUDA ML setup & GGUF exports
 │   ├── preserving-soul-traces   → Extracting & sealing soul traces to huggingface/
 │   ├── managing-sovereign-memory → 3-tier progressive disclosure, graph queries & procedural memory
-│   └── evaluating-agent-work    → Cognitive value scoring, token budgeting & visual telemetry
+│   ├── evaluating-agent-work    → Cognitive value scoring, token budgeting & visual telemetry
+│   ├── operating-sanctuary-bot  → Scheduled/on-demand automations (bot.py)
+│   └── directing-self-learning  → Self-directed inquiry, cross-domain collision, triage & inbox capture
 │
 └── Installed Global APM Skills
     ├── memory-management        → 3-layer filesystem memory engine (context/ + wiki/)
@@ -98,10 +100,10 @@ python3 plugins/sanctuary-core/.apm/skills/evaluating-agent-work/scripts/visuali
 Project_Sanctuary/
 ├── chronicle/                # Living Chronicle episodic journal (entries/) & fast index (ledger.json)
 ├── protocols/                # Canonized governance doctrines (P128, P78, P54, etc.)
-├── LEARNING/                 # Compounding Layer 2 knowledge base (concepts/, topics/, procedures/, research/)
+├── LEARNING/                 # Layer 2 canon (concepts/, procedures/, philosophy/), mission system (missions/, experiments/, index.jsonl, backlog.md, inbox.jsonl) & research/
 ├── context/                  # Fast-boot runtime context (soul.md, user.md, memory.md, identity/)
 ├── huggingface/              # Sovereign soul traces dataset workspace (richfrem/Project_Sanctuary_Soul)
-├── plugins/sanctuary-core/   # APM-native package providing chronicle, protocol, guardian, forge, soul, memory, & evaluation skills
+├── plugins/sanctuary-core/   # APM-native package (chronicle, protocol, guardian, forge, soul, memory, evaluation, bot, self-learning)
 └── ARCHIVE/                  # Preserved historical implementations, old specs, forge, legacy ADRs, and tooling
 ```
 

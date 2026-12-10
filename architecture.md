@@ -41,7 +41,7 @@ graph TD
     Workstation --> AOS
 
     subgraph Sanctuary["Project Sanctuary Workspace"]
-        Core["plugins/sanctuary-core<br/>(chronicles, protocols, guardian, forge, soul traces, memory, evaluation, bot)"]
+        Core["plugins/sanctuary-core<br/>(chronicles, protocols, guardian, forge, soul traces, memory, evaluation, bot, self-learning)"]
         Domains["7 Sovereign Workspace Domains<br/>(chronicle, protocols, LEARNING, context, huggingface, plugins, ARCHIVE)"]
     end
 
@@ -62,7 +62,7 @@ graph TD
 
 ## 3. Local Core Plugin (`plugins/sanctuary-core`)
 
-The project-specific capabilities of Sanctuary are encapsulated in the APM-compliant package [`plugins/sanctuary-core`](file:///Users/richardfremmerlid/Projects/Project_Sanctuary/plugins/sanctuary-core/README.md).
+The project-specific capabilities of Sanctuary are encapsulated in the APM-compliant package [`plugins/sanctuary-core`](./plugins/sanctuary-core/README.md).
 
 ```
 plugins/sanctuary-core/
@@ -77,7 +77,8 @@ plugins/sanctuary-core/
     ├── preserving-soul-traces/      # JSONL episodic memory extraction & dataset sync
     ├── managing-sovereign-memory/   # Progressive disclosure, procedural memory, decay audit
     ├── evaluating-agent-work/       # Multi-dimensional scoring, token budgets, RL value analytics
-    └── operating-sanctuary-bot/     # Sanctuary Bot: scheduled/on-demand automations (bot.py over daemon, scheduler, conductor)
+    ├── operating-sanctuary-bot/     # Sanctuary Bot: scheduled/on-demand automations (bot.py over daemon, scheduler, conductor)
+    └── directing-self-learning/     # Unconstrained inquiry, cross-domain collision, triage & inbox capture
 ```
 
 ### Core Skill Capabilities
@@ -102,6 +103,8 @@ plugins/sanctuary-core/
 8. **`operating-sanctuary-bot`** (MISSION-001):
    - One interface (`bot.py`) for Sanctuary Bot: approved automations on a schedule or on demand, run by a zero-token daemon with its own cross-platform scheduler and a multi-step conductor (triage, git-trail prompts, commit/path/verify checks, revert-and-retry, circuit breakers).
    - Definitions in `.agent/automations/` (reviewed via PR); approval bound to a content hash; run state, history and inbox machine-local in `~/.sanctuary/daemon/`. Started by the human, never by bootstrap.
+9. **`directing-self-learning`**:
+   - Operationalizes unconstrained self-directed inquiry, associative cross-domain discovery, and root-abstraction probes (`prompts/`), enforcing pre-spend budget triage, ambient-context escape, `evaluating-agent-work` `0–3` scoring, and `LEARNING/inbox.jsonl` seed capture.
 
 ---
 
@@ -113,7 +116,7 @@ Project_Sanctuary/
 ├── protocols/       # Canonized governance doctrines (Protocol 128, 78, 54, etc.)
 ├── context/         # Fast-boot runtime context (soul.md, user.md, memory.md, identity/, kernel.py)
 ├── huggingface/     # Sovereign soul traces dataset workspace (data/soul_traces.jsonl, metadata/)
-├── plugins/         # sanctuary-core plugin (8 skills: chronicle, protocols, guardian, forge, soul traces, memory, evaluation, Sanctuary Bot)
+├── plugins/         # sanctuary-core plugin (9 skills: chronicle, protocols, guardian, forge, soul traces, memory, evaluation, Sanctuary Bot, self-learning)
 ├── LEARNING/        # Layer 2: concepts/procedures/philosophy canon, the mission system (missions/, experiments/, index.jsonl, backlog.md, inbox.jsonl) and research/ dossiers
 └── ARCHIVE/         # Preserved historical assets (includes archived forge/, legacy ADRs, and tooling)
 ```

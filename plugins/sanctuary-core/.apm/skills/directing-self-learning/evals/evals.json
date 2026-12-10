@@ -1,0 +1,18 @@
+[
+  {
+    "query": "Run unconstrained self-directed learning and associative cross-domain discovery",
+    "should_trigger": true
+  },
+  {
+    "query": "Triage candidate ideas, escape ambient repo context, and capture scored seeds to inbox.jsonl",
+    "should_trigger": true
+  },
+  {
+    "query": "Run a root-abstraction probe with argumentum ad absurdum across unrelated domains",
+    "should_trigger": true
+  },
+  {
+    "query": "Deploy a .NET API to OpenShift Emerald",
+    "should_trigger": false
+  }
+]

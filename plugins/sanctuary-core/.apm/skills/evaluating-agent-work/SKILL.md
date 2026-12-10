@@ -13,9 +13,9 @@ allowed-tools: Bash, Read, Write
 
 A sovereign evaluation and cognitive economy skill for Project Sanctuary, providing evidence-based scoring, real-world subscription budget tracking, and reinforcement learning value analytics.
 
-> **Entry points:** ordinary work in any repo -> the shared `evaluating-agent-outcomes` skill (work-contract assessment, validity gates, scoring, accounting, lessons). Sanctuary mission work -> this skill (policy, budgets, scoring profile, dashboards, mission records). Generic evaluation is routed to the shared implementation and is not re-implemented here. Full per-function map: [responsibility-map.md](references/responsibility-map.md).
+> **Entry points:** Generic work -> `evaluating-agent-outcomes`; Sanctuary mission work -> this skill (policy, budgets, scoring profile, dashboards, mission records; [responsibility-map.md](references/responsibility-map.md)).
 
-> **What lives where (MISSION-055):** this skill keeps Sanctuary policy and storage: the contribution profile (`references/contribution-profile.json`), subscription budget profiles, headroom floors and the (falsified) predictor, the pre-dispatch Popperian rules, mission attribution and `events.jsonl`/ledger files, dashboards, the MISSION-041 benchmark protocol, and the adapters. The arithmetic behind `score_contribution.py`, `track_budget.py`, `evaluate_dispatch.py` and `usage_probe.py` (scoring, cost tiers, ledger fold, usage measurement, validity gates, interventions, repairs, lessons) lives once in the companion skill `evaluating-agent-outcomes`; these scripts keep their command lines and output and call it. `counterexample_eval.py` is held here because MISSION-041's frozen record pins its hash. Details: [shared-loop-adapter.md](references/shared-loop-adapter.md).
+> **What lives where (MISSION-055):** `contribution-profile.json`, budget profiles, headroom floors, pre-dispatch rules, dashboards, and `counterexample_eval.py` live here; shared scoring/budget/usage/validity arithmetic lives in `evaluating-agent-outcomes` ([shared-loop-adapter.md](references/shared-loop-adapter.md)).
 
 ## Contents
 
@@ -55,25 +55,15 @@ Contributions are evaluated across 5 anchored dimensions (rated 0 to 3):
 | **Anti-Asch Integrity** | Sycophantic agreement | Passive compliance | Evidence-based reasoning | Surfaced hidden contradiction or error |
 
 ## Budget Tracking
-
-Real-world subscription profiles in `track_budget.py`:
-- `claude-pro`: Claude Pro ($20/mo) - ~45 messages / 5 hours.
-- `chatgpt-plus`: ChatGPT Plus ($20/mo) - ~40-80 messages / 3 hours.
-- `gemini-pro`: Gemini Pro / AGY ($20/mo) - 1,500 requests / day.
+Profiles in `track_budget.py`: `claude-pro` (~45 msgs/5h), `chatgpt-plus` (~40–80 msgs/3h), `gemini-pro` (1,500 req/day). See [token-budget-profiles.md](references/token-budget-profiles.md).
 
 ## Workflow
-
-1. **Pre-Dispatch Check**: Run `track_budget.py check` before launching multi-agent reviews.
-2. **Post-Dispatch Metering**: Run `track_budget.py record` immediately following execution.
-3. **Contribution Assessment**: Run `score_contribution.py` to evaluate the completed milestone.
-4. **Popperian Mission Closure**: When an evaluated task maps to a research mission in `LEARNING/missions/*.json`, run `manage_backlog.py record-result --id <MISSION-ID> --verdict CORROBORATED|FALSIFIED --evidence <REF>` to stamp empirical proof and compound lessons learned into Layer 3.
-5. **Gates and repairs**: before model evaluation run `scripts/eval_gate.py` (`select`, `fixtures`, `pilot`); after scoring `validity`; record `intervention` / `repair` events. See [eval-gate.md](references/eval-gate.md).
-6. **Dashboard Inspection**: Run `visualize_economy.py` during Protocol 128 debriefs.
+1. **Pre-Dispatch**: `track_budget.py check` + `usage_probe.py headroom` + `eval_gate.py`.
+2. **Post-Dispatch**: `track_budget.py record` + `score_contribution.py`.
+3. **Mission Closure**: `manage_backlog.py record-result --id <ID> --verdict CORROBORATED|FALSIFIED --evidence <REF>`.
+4. **Dashboard**: `visualize_economy.py --mode dashboard`.
 
 ## Verification
-
-Run unit test suite:
-
 ```bash
 python3 tests/test_evaluating_agent_work.py
 ```
