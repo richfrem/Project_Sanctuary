@@ -1,9 +1,9 @@
 {
- "base_commit": "06bcc9cf05f3aa7198dcd307e8795d9530b851d6",
- "dataset_records": 1505,
+ "base_commit": "fe929faae72ce4fddc77d1b8898e65f2b65177e0",
+ "dataset_records": 1506,
  "export_schema": "soul-coverage/1",
  "extractor_version": "2",
- "generated_at": "2026-12-10T04:42:53Z",
+ "generated_at": "2026-12-10T05:00:03Z",
  "index_record_id": "soul_index",
  "policy_sha256": "909b1cf3fa6f285a1db689b75e830806c6fbb82fd6ba1350341f6f0743d5c123",
  "policy_version": "1",
@@ -44,19 +44,20 @@
    "status": "excluded"
   },
   {
-   "bytes": 11663,
+   "bytes": 11659,
    "category": "derived_projections",
    "path": ".agent/learning/cognitive_ledger.json",
    "reason": "derived from events.jsonl or manifests and regenerable (the underlying events/manifests are preserved)",
    "required": false,
-   "source_sha256": "933a0b4ad0e5905efbdbea5d5c06035e859c49bea1b8270097679cb17b06bded",
+   "source_sha256": "4a4a5044e19e86370c5675f3e1280edd91412d88befeab81343255e89f4fb4dc",
    "status": "excluded"
   },
   {
    "action": {
-    "unchanged": 14
+    "unchanged": 13,
+    "updated": 1
    },
-   "bytes": 182048,
+   "bytes": 182892,
    "category": "event_ledger",
    "path": ".agent/learning/events.jsonl",
    "record_ids": [
@@ -79,7 +80,7 @@
     "96bc3136e8a41c89a9da88dae6365a76e8a23d897493231b513ec26cb132e892",
     "8268c2245cae102ac457e81ee3582def7a633262b6fd8992a0ced92c4cea1aa1",
     "ae58cad946b2f592b37478df6124bf1ec924cd64d16c3bbbf2a1a94eb09f91e2",
-    "7c4b23fdd16179eee5ed1e60d9c3c76c9f3b3866ae9e25d8d09cd57a656aba0a",
+    "14c1ff83f5ba280942a90818c22090157bf379471ff62cb18689e9935b95280b",
     "69e3760f672bc5b3b8bc27325c779c364e23af51afecd1f2dac2faf6cf2738d2",
     "c2a603a9b58f4cf9c841aae82e39fa891d9825ec044e3830ff037e23c0c4d4df",
     "9e592c252c4f4b512777fd8982683a6cbdb8d7b164f94f821453a75d9fa3bb8e",
@@ -92,7 +93,7 @@
     "d2e4427b362f08a1f705a14122e391d9762dff77ef90595fd8db2f222ca30cc9"
    ],
    "required": true,
-   "source_sha256": "1769efed378dcc6e1e7f4ddabcc5e0fff2402ced1037bb389e15cb1145cdaf3e",
+   "source_sha256": "428c7753dc4fdcece7037ac5d1e6f7fc5354e63f3c51402d5eacdf1fd0832405",
    "status": "included"
   },
   {
@@ -122,12 +123,12 @@
    "status": "included"
   },
   {
-   "bytes": 28968,
+   "bytes": 29536,
    "category": "sync_receipts",
    "path": ".agent/learning/soul_sync_receipts.jsonl",
    "reason": "local publication receipts (they describe the dataset, they are not learning content)",
    "required": false,
-   "source_sha256": "12ebeca18d8d28bdb08609c6f7a3aff88649fd93ef532f79aeec0ab17cc16450",
+   "source_sha256": "ac1a93f1fb4c6019505db1e19a6c834099d345b367d7f04039ee9103953d591a",
    "status": "excluded"
   },
   {
@@ -141,19 +142,19 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 21035,
+   "bytes": 21750,
    "category": "root_architecture_docs",
    "path": "AGENTS.md",
    "record_ids": [
     "AGENTS"
    ],
    "record_sha256": [
-    "0ac1fb3539ac0f1ba0cd1693fabecb2751e74ac41abaf636456a08894865bb5e"
+    "fa2b8c2a88aed6eb4735a04c07da0d323cfbced78ac663076674f4a5d010878f"
    ],
    "required": true,
-   "source_sha256": "01da823d411a6e478be3496c79b570962fccb0c9a6d80b778aaf7610f77eab45",
+   "source_sha256": "68e42e73975fda598f09dfa4fecefca5263b4119f79a2193261ed0b236b40ba2",
    "status": "included"
   },
   {
@@ -1056,7 +1057,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 18660,
    "category": "experiment_knowledge",
@@ -31022,22 +31023,22 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
-    "git_commit": "9e45376f7d5531b1a8d62326505c47ab31992581",
+    "git_commit": "8ba6127837a59c7345eaece7b1b83e3a0c1006dc",
     "repo": "richfrem/Project_Sanctuary",
-    "sha256": "43d5c16d5da4abdde425b13457e71cdc61fea7a348460b1b8b207ef67ce17d57"
+    "sha256": "56d9883ab71b794993d8880afb0fe9b0f251da8a67d781ea1e2582127b8a9bc3"
    },
-   "bytes": 20518,
+   "bytes": 23337,
    "category": "knowledge_supporting_data",
    "path": "LEARNING/inbox.jsonl",
    "record_ids": [
     "artifacts__LEARNING_inbox_jsonl"
    ],
    "required": false,
-   "source_sha256": "43d5c16d5da4abdde425b13457e71cdc61fea7a348460b1b8b207ef67ce17d57",
+   "source_sha256": "56d9883ab71b794993d8880afb0fe9b0f251da8a67d781ea1e2582127b8a9bc3",
    "status": "included"
   },
   {
@@ -32343,7 +32344,7 @@
   },
   {
    "action": {
-    "added": 1
+    "unchanged": 1
    },
    "bytes": 4758,
    "category": "mission_manifests",
@@ -33137,7 +33138,7 @@
   },
   {
    "action": {
-    "added": 1
+    "unchanged": 1
    },
    "bytes": 2905,
    "category": "knowledge_topics_concepts_research",
@@ -33154,7 +33155,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -33174,7 +33175,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 2905,
    "category": "knowledge_topics_concepts_research",
@@ -33191,7 +33192,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -33211,7 +33212,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -33231,7 +33232,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -33251,7 +33252,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -33271,7 +33272,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -34161,7 +34162,7 @@
   },
   {
    "action": {
-    "added": 1
+    "unchanged": 1
    },
    "bytes": 3681,
    "category": "knowledge_topics_concepts_research",
@@ -34212,19 +34213,19 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 8584,
+   "bytes": 8852,
    "category": "root_architecture_docs",
    "path": "README.md",
    "record_ids": [
     "README"
    ],
    "record_sha256": [
-    "628ee36f54eb1b1092c1bf52ce67dc4b05b555c200d80703d57743705befab97"
+    "8c2dae633cae24a11e5c1bb451efdd905dbaec6d6bd0b1325d55a53df7939125"
    ],
    "required": true,
-   "source_sha256": "5011e90ce809a3e196884dda1f7f5eec6801f7dd8b91bd530a50ea5ef0489069",
+   "source_sha256": "da35d41d5c5c31c0ac6b661efe48a17169588304f04dfdf42c6a0fcb93a3d1fa",
    "status": "included"
   },
   {
@@ -34246,19 +34247,19 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 20495,
+   "bytes": 20894,
    "category": "root_architecture_docs",
    "path": "architecture.md",
    "record_ids": [
     "architecture"
    ],
    "record_sha256": [
-    "7a0942b83852f29487d2bd1d4591ba84ac85ac8dd88d3e4f9535b77d8fa7f17c"
+    "01d9a268d6f6738a5bafe06ac81b5c8b89a5eceb11a0807cb9ba8b1944329458"
    ],
    "required": true,
-   "source_sha256": "81506eaf84c97bf67b4d3b6d80d574c66745874861f6f5e759a28a42bb50ca65",
+   "source_sha256": "d546d1afed5786476a09dad32776192a2887d281e9f46e24e21bd1ff00e0818c",
    "status": "included"
   },
   {
@@ -40859,7 +40860,7 @@
   },
   {
    "action": {
-    "added": 1
+    "unchanged": 1
    },
    "bytes": 1402,
    "category": "chronicle",
@@ -41044,19 +41045,45 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "added": 1
    },
-   "bytes": 6894,
+   "bytes": 3583,
+   "category": "skill_documentation",
+   "path": "plugins/sanctuary-core/.apm/skills/directing-self-learning/SKILL.md",
+   "record_ids": [
+    "plugins_sanctuary-core_.apm_skills_directing-self-learning_SKILL"
+   ],
+   "record_sha256": [
+    "ce6aac248f77530127b837903ac72a0db9c69c06fcfeeb75d78dfcf7260148cc"
+   ],
+   "required": false,
+   "source_sha256": "927683a85a08a7b101a90baf4869ccb71221edcfba39241101c6009afd23e5e8",
+   "status": "included"
+  },
+  {
+   "bytes": 506,
+   "category": "skill_code_and_tests",
+   "path": "plugins/sanctuary-core/.apm/skills/directing-self-learning/evals/evals.json",
+   "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
+   "required": false,
+   "source_sha256": "a5fea7d069cdf083affb9da0eeab292548fdbb6210b42b316667726f07b304ac",
+   "status": "excluded"
+  },
+  {
+   "action": {
+    "updated": 1
+   },
+   "bytes": 5498,
    "category": "skill_documentation",
    "path": "plugins/sanctuary-core/.apm/skills/evaluating-agent-work/SKILL.md",
    "record_ids": [
     "plugins_sanctuary-core_.apm_skills_evaluating-agent-work_SKILL"
    ],
    "record_sha256": [
-    "c1ddaebfaec2316b82c1c71cb55108e9ad9c22fb66da3d85e6abd167dfbac96c"
+    "f4d0a0a5877662ec6ae1b2d57c899e0c02ce6acbc0dd8c27fa334acfcd48dd34"
    ],
    "required": false,
-   "source_sha256": "b00b07aef1ccc89862743a923c930070091b74530778ddcb6d3a49fb87624eab",
+   "source_sha256": "a6bc634391c4eb7842c0fa7c589cd1c5566b8206e4c4260556acee3741e0481f",
    "status": "included"
   },
   {
@@ -41181,19 +41208,19 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 3644,
+   "bytes": 3645,
    "category": "skill_documentation",
    "path": "plugins/sanctuary-core/.apm/skills/evaluating-agent-work/references/shared-loop-adapter.md",
    "record_ids": [
     "plugins_sanctuary-core_.apm_skills_evaluating-agent-work_references_shared-loop-adapter"
    ],
    "record_sha256": [
-    "1516381d0f6758453c0cba84b0b3c53d1fdbcf98362869278bfb598337d48a20"
+    "20a6bb5eebaa399d9a704c10054eed3373e925c6a0aa4bae131f4e3dc7810cf7"
    ],
    "required": false,
-   "source_sha256": "88f1f619255cbb72d350dad073fb9de6e6b4c7ea001cd7b51d6c2bb93b7bbc5e",
+   "source_sha256": "cc8cc5cdf7d0175d1051a0c926dae7ff2f86d6fd2d061979583e6e2640de39a7",
    "status": "included"
   },
   {
@@ -41412,7 +41439,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 4914,
    "category": "skill_documentation",
@@ -41517,7 +41544,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 1094,
    "category": "skill_documentation",
@@ -41534,7 +41561,7 @@
   },
   {
    "action": {
-    "added": 1
+    "unchanged": 1
    },
    "bytes": 1536,
    "category": "skill_documentation",
@@ -41551,7 +41578,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 1805,
    "category": "skill_documentation",
@@ -41568,7 +41595,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 2420,
    "category": "skill_documentation",
@@ -41585,7 +41612,7 @@
   },
   {
    "action": {
-    "added": 1
+    "unchanged": 1
    },
    "bytes": 4514,
    "category": "skill_documentation",
@@ -41602,7 +41629,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "bytes": 1877,
    "category": "skill_documentation",
@@ -43177,19 +43204,19 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 6592,
+   "bytes": 6613,
    "category": "skill_documentation",
    "path": "plugins/sanctuary-core/.apm/skills/preserving-soul-traces/references/preservation-purpose.md",
    "record_ids": [
     "plugins_sanctuary-core_.apm_skills_preserving-soul-traces_references_preservation-purpose"
    ],
    "record_sha256": [
-    "63b4d5f14cf0e06a7176982f5121db6a259053e3573056c82fdc471b5ad2b1ec"
+    "582a9de67efc915f041abd06e0365758b79b3489b69b587347ed805f7ce6de1b"
    ],
    "required": false,
-   "source_sha256": "cf90d146c717dd94740b8aa97e28d09b75bfc0a289d935bdfeeacf4cba4838fb",
+   "source_sha256": "dbc8e8cee5d89fce2796e3ac0e134131f954f145a8f2a9911443a5ed2c0e957a",
    "status": "included"
   },
   {
@@ -45343,19 +45370,19 @@
     "required": false
    },
    "skill_code_and_tests": {
-    "discovered": 136,
-    "excluded": 136,
+    "discovered": 137,
+    "excluded": 137,
     "excluded_sensitive": 0,
     "failed": 0,
     "included": 0,
     "required": false
    },
    "skill_documentation": {
-    "discovered": 66,
+    "discovered": 67,
     "excluded": 0,
     "excluded_sensitive": 0,
     "failed": 0,
-    "included": 66,
+    "included": 67,
     "required": false
    },
    "sync_receipts": {
