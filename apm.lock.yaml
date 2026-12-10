@@ -514,9 +514,9 @@ dependencies:
     .agents/hooks/sanctuary-core/.apm/hooks/tests/test_hooks_integration.py: sha256:9da76b7197f58fb9904697562b5f79314fdbeec2fbc2e92ee908ed750f18ae73
     .agents/hooks/sanctuary-core/.apm/hooks/tests/test_pre_compact_snapshot.py: sha256:ce4f4cda89a2e4f9e18a25c76806ecd5a3be16577c5e3aec5b8d3cf3c926b07e
     .agents/hooks/sanctuary-core/.apm/hooks/tests/test_session_start_output.py: sha256:2554afaf6ccbadb2284211290e76b594f9d535fd597d59ea5105ff763c96c695
-    .agents/skills/directing-self-learning/SKILL.md: sha256:927683a85a08a7b101a90baf4869ccb71221edcfba39241101c6009afd23e5e8
+    .agents/skills/directing-self-learning/SKILL.md: sha256:7683e7f0956dd0e7815a0f3082be8813255de759dcd7f8d789e3bcc116d17e7c
     .agents/skills/directing-self-learning/evals/evals.json: sha256:a5fea7d069cdf083affb9da0eeab292548fdbb6210b42b316667726f07b304ac
-    .agents/skills/evaluating-agent-work/SKILL.md: sha256:a6bc634391c4eb7842c0fa7c589cd1c5566b8206e4c4260556acee3741e0481f
+    .agents/skills/evaluating-agent-work/SKILL.md: sha256:4c86f4d0acebf4e078b76decce3299e6ed497bb36ce784c456c2bf108302bb65
     .agents/skills/evaluating-agent-work/evals/evals.json: sha256:02385394eda6f85ee7ef29497d181ba417c8aff3defbe8bd5be89c19a99b65f8
     .agents/skills/evaluating-agent-work/references/acceptance-criteria.md: sha256:61455283f49bdcaf54aa43cd892ec54aa0cf0543c28134aaba00663812c85933
     .agents/skills/evaluating-agent-work/references/contribution-profile.json: sha256:3129230c23e5b6d6f3173005b1c1baec5528b0ce8e1487bb3fb0375cabe5f668
@@ -728,9 +728,9 @@ dependencies:
     .claude/hooks/sanctuary-core/.apm/hooks/tests/test_hooks_integration.py: sha256:9da76b7197f58fb9904697562b5f79314fdbeec2fbc2e92ee908ed750f18ae73
     .claude/hooks/sanctuary-core/.apm/hooks/tests/test_pre_compact_snapshot.py: sha256:ce4f4cda89a2e4f9e18a25c76806ecd5a3be16577c5e3aec5b8d3cf3c926b07e
     .claude/hooks/sanctuary-core/.apm/hooks/tests/test_session_start_output.py: sha256:2554afaf6ccbadb2284211290e76b594f9d535fd597d59ea5105ff763c96c695
-    .claude/skills/directing-self-learning/SKILL.md: sha256:927683a85a08a7b101a90baf4869ccb71221edcfba39241101c6009afd23e5e8
+    .claude/skills/directing-self-learning/SKILL.md: sha256:7683e7f0956dd0e7815a0f3082be8813255de759dcd7f8d789e3bcc116d17e7c
     .claude/skills/directing-self-learning/evals/evals.json: sha256:a5fea7d069cdf083affb9da0eeab292548fdbb6210b42b316667726f07b304ac
-    .claude/skills/evaluating-agent-work/SKILL.md: sha256:a6bc634391c4eb7842c0fa7c589cd1c5566b8206e4c4260556acee3741e0481f
+    .claude/skills/evaluating-agent-work/SKILL.md: sha256:4c86f4d0acebf4e078b76decce3299e6ed497bb36ce784c456c2bf108302bb65
     .claude/skills/evaluating-agent-work/evals/evals.json: sha256:02385394eda6f85ee7ef29497d181ba417c8aff3defbe8bd5be89c19a99b65f8
     .claude/skills/evaluating-agent-work/references/acceptance-criteria.md: sha256:61455283f49bdcaf54aa43cd892ec54aa0cf0543c28134aaba00663812c85933
     .claude/skills/evaluating-agent-work/references/contribution-profile.json: sha256:3129230c23e5b6d6f3173005b1c1baec5528b0ce8e1487bb3fb0375cabe5f668
@@ -965,7 +965,7 @@ dependencies:
     .github/hooks/scripts/sanctuary-core/.apm/hooks/tests/test_session_start_output.py: sha256:2554afaf6ccbadb2284211290e76b594f9d535fd597d59ea5105ff763c96c695
   source: local
   local_path: ./plugins/sanctuary-core
-  content_hash: sha256:b1339ff486172f40a932e312aa26e5061d5498227c83e66cf39dc18c7354058d
+  content_hash: sha256:aa89e6214e8534dcca2cf83cb0a2e817cfb0af7edb9a5ab0aa532fb95c00c1e6
   declared_license: MIT
 deployments:
 - kind: project-relative
@@ -985,7 +985,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:927683a85a08a7b101a90baf4869ccb71221edcfba39241101c6009afd23e5e8
+  content_hash: sha256:7683e7f0956dd0e7815a0f3082be8813255de759dcd7f8d789e3bcc116d17e7c
 - kind: project-relative
   target: antigravity
   value: .agents/skills/directing-self-learning/evals/evals.json
@@ -1012,7 +1012,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:a6bc634391c4eb7842c0fa7c589cd1c5566b8206e4c4260556acee3741e0481f
+  content_hash: sha256:4c86f4d0acebf4e078b76decce3299e6ed497bb36ce784c456c2bf108302bb65
 - kind: project-relative
   target: antigravity
   value: .agents/skills/evaluating-agent-work/evals/evals.json
@@ -2992,7 +2992,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:927683a85a08a7b101a90baf4869ccb71221edcfba39241101c6009afd23e5e8
+  content_hash: sha256:7683e7f0956dd0e7815a0f3082be8813255de759dcd7f8d789e3bcc116d17e7c
 - kind: project-relative
   target: claude
   value: .claude/skills/directing-self-learning/evals/evals.json
@@ -3019,7 +3019,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:a6bc634391c4eb7842c0fa7c589cd1c5566b8206e4c4260556acee3741e0481f
+  content_hash: sha256:4c86f4d0acebf4e078b76decce3299e6ed497bb36ce784c456c2bf108302bb65
 - kind: project-relative
   target: claude
   value: .claude/skills/evaluating-agent-work/evals/evals.json

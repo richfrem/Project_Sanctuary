@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T05:05:05.461030+00:00",
-  "total_assessments": 39,
-  "cumulative_score": 524,
-  "average_fitness": 0.896,
+  "updated_at": "2026-12-10T05:43:34.645650+00:00",
+  "total_assessments": 40,
+  "cumulative_score": 539,
+  "average_fitness": 0.898,
   "dimension_totals": {
-    "useful_outcome": 106,
-    "learning_depth": 102,
-    "verification_rigor": 109,
-    "token_economy": 91,
-    "anti_asch_integrity": 116
+    "useful_outcome": 109,
+    "learning_depth": 105,
+    "verification_rigor": 112,
+    "token_economy": 94,
+    "anti_asch_integrity": 119
   },
   "agents": {
     "astra": {
@@ -33,9 +33,9 @@
       "average_fitness": 1.0
     },
     "antigravity": {
-      "assessments": 4,
-      "cumulative_score": 54,
-      "average_fitness": 0.9
+      "assessments": 5,
+      "cumulative_score": 69,
+      "average_fitness": 0.92
     },
     "claude-code": {
       "assessments": 21,
@@ -54,6 +54,15 @@
     }
   },
   "recent_assessments": [
+    {
+      "assessment_id": "479ff6ab-87c8-4035-906b-e0b790155755",
+      "timestamp": "2026-12-10T05:43:34.644668+00:00",
+      "task_id": "exp-20261210-wire-stego",
+      "agent_id": "antigravity",
+      "raw_score": 15,
+      "fitness": 1.0,
+      "notes": "Verified live 3-hop Formal-Symbolic Wire, bidirectional 64x64 PNG LSB stego on ChatGPT, and empirical 1024x1024 WebP/JPEG re-encoding boundary on ChatGPT and Gemini."
+    },
     {
       "assessment_id": "289de442-b575-496b-9a64-06a545ae3c03",
       "timestamp": "2026-12-10T05:05:05.459684+00:00",
@@ -224,15 +233,6 @@
       "raw_score": 14,
       "fitness": 0.933,
       "notes": "Verified agy's answer against the manifests before trusting it; found text mode hides usage and repeated in JSON mode; disclosed the unmeasured first dispatch; caught that I had edited main outside a lease and moved the work; did not close MISSION-009 unasked"
-    },
-    {
-      "assessment_id": "a5312b50-9094-44de-b539-cad1cd228ff4",
-      "timestamp": "2026-11-05T04:44:35.753232+00:00",
-      "task_id": "MISSION-029",
-      "agent_id": "claude-code",
-      "raw_score": 13,
-      "fitness": 0.867,
-      "notes": "Pre-registered 5 predictions, 2 wrong and reported; pilot caught a bad guard and an invalid decoy before the real run; never touched the human's server; honest page-cache limit"
     }
   ]
 }
