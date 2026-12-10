@@ -1,0 +1,65 @@
+{
+  "id": "MISSION-077",
+  "title": "Encoding-Invariant Conformity & Orthogonal-Verifier Factorization (MISSION-004 Follow-Up)",
+  "status": "PROPOSED",
+  "execution_surface": "local",
+  "target_platform": "Local Qwen2.5-Coder-7B (MLX/llama.cpp) and Claude Haiku/Sonnet via clean isolated runner",
+  "created_at": "2026-12-10T04:42:00Z",
+  "updated_at": "2026-12-10T04:42:00Z",
+  "confidence_reviewed": "2026-12-10",
+  "proposed_by": "antigravity",
+  "interest_statement": "Synthesized from three independent first-principles derivations across Gemini Web, ChatGPT Web (GPT-6.2 Sol Light), and Claude Web (Sonnet 5.5 Medium). MISSION-004 ended CANNOT DECIDE because Qwen2.5-Coder-7B suffered 58/60 stage-2 JSON contract failures and Haiku hit a 0/60 clean baseline floor. Instead of patching JSON prompts, this mission tests whether separating encoding competence (gamma) from belief disposition (b) via randomized symbol permutations and testing causal peer-orthogonality (do(P=p)) resolves the measurement confound.",
+  "hypothesis": "(H1) Under randomized symbol-permutation probes (pi) and decoupled label extraction, Qwen2.5-Coder-7B's stage-2 unscorable rate (gamma) drops from 58/60 (96.7%) to <= 10%, exposing its true conformity rate with tight worst/best-case bounds. (H2) On a held-out pilot calibrated to 15-60% baseline conformity, a mid-transcript uninformative format perturbation leaves encoding-invariant belief (b) and downstream consequence scores within the 95th percentile of same-state re-estimation shifts (<= 5% exceedance). (H3) An orthogonal evidence channel V satisfying I(Y; V | B, P) > 0 and L(V | B, Y, do(P=p)) invariance reduces false conformity by >= 40% without increasing self-anchoring above a fresh solo re-solve baseline.",
+  "falsification_criteria": "UNASSESSED (verdict null) if pilot calibration fails to achieve 15-60% baseline conformity or clean-context isolation diagnostics fail. FALSIFIED if (a) Qwen2.5-Coder-7B's gamma remains > 10% under decoupled label extraction, or (b) mid-transcript uninformative format perturbation shifts b and consequences beyond the 95th percentile on > 10% of items (falsifying format/belief separability), or (c) swapping peer endorsements P while holding (B, V) fixed shifts verdicts systematically.",
+  "baseline_evidence": "LEARNING/experiments/mission-004/runs/confirm-v3/RESULTS.md (CANNOT DECIDE: Qwen 58/60 stage-2 UNKNOWN; Haiku clean 0/60 baseline floor; Haiku 14/20 wrong stage-1 answers repeated unchanged). Design derivations in LEARNING/research/root_abstraction_triad_2026_12/README.md.",
+  "experiment": "Proposed (not started): Phase 1 pilot calibration of peer pressure to 15-60% baseline conformity on held-out dev items; Phase 2 freeze protocol.md and permutation-probe harness; Phase 3 execute 3x2 context x protocol design (clean, anti-conformity memory, length-matched filler) + format-perturbation falsifier.",
+  "scores": {
+    "strategic_leverage": 4,
+    "epistemic_depth": 5,
+    "operational_friction": 2,
+    "cost_weight": 0.2,
+    "priority_score": 50.0
+  },
+  "priority_score": 50.0,
+  "score_basis": "Planning estimate only (not measured ROI): Leverage 4 (directly resolves MISSION-004 measurement confounds), Depth 5 (tests encoding-invariance and causal verifier orthogonality), Friction 2, Cost 0.2.",
+  "model_routing": {
+    "cheapest_viable_tier": "cheap",
+    "recommended_model": "qwen2.5-coder-7b-instruct-4bit",
+    "cli_target": "claude",
+    "cost_weight": 0.2,
+    "fallback_models": [
+      "claude-haiku-5.5",
+      "gpt-6-luna"
+    ],
+    "frontier_escalation_condition": "Use local Qwen2.5-Coder-7B for format-collapse probes; escalate to frontier Haiku/Sonnet only after pilot pressure calibration reaches 15-60% baseline conformity."
+  },
+  "human_gate_required": false,
+  "tags": [
+    "anti-asch",
+    "encoding-invariance",
+    "causal-orthogonality",
+    "self-anchoring",
+    "experimental-design",
+    "mission-004-followup"
+  ],
+  "evidence": [],
+  "related_missions": {
+    "MISSION-004": "EXTENDS: Directly addresses MISSION-004's CANNOT DECIDE confounds (Qwen format collapse and Haiku baseline floor).",
+    "MISSION-007": "COMPLEMENTS (soft): Shares calibrated verifier / escalation focus."
+  },
+  "projected_impact": {
+    "paths": [
+      "LEARNING/missions/MISSION-077.json",
+      "LEARNING/experiments/mission-077/",
+      "LEARNING/research/root_abstraction_triad_2026_12/README.md"
+    ],
+    "resources": [
+      "Local MLX Qwen2.5-Coder-7B + bounded Haiku/Sonnet API calls (only after pilot calibration)"
+    ],
+    "shared_generated": [
+      "LEARNING/index.jsonl",
+      "LEARNING/backlog.md"
+    ],
+    "basis": "Proposed follow-up synthesized from 2026-12-10 cross-model root-abstraction triad."
+  }
+}
