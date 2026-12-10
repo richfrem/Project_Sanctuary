@@ -9,4 +9,4 @@ Use `prompts/associative-mission-discovery-forensic.md` as the epistemic stance.
 2. **Argumentum ad Absurdum:** Push the prevailing human intuition to its extreme limit to expose where the hidden contradiction or hidden invariant lives.
 3. **Root-Definition Discovery:** Identify the single missing primitive or coordinate transform ("the right definition") that collapses seemingly separate surface anomalies into corollaries of one mechanism.
 4. **Alien Formalism Allowed:** If the true invariant is counterintuitive to standard human heuristics, state it plainly and verify it step by step rather than softening it into familiar metaphors.
-5. **Falsifier Required:** End with the single sharpest empirical or formal test that would break your own proposed root abstraction.
+5. **Executable Falsifier Required:** End with the single sharpest empirical or formal test that would break your own proposed root abstraction, specified as a **concrete, locally executable** script, calculation, or small sweep rather than a hypothetical future benchmark.

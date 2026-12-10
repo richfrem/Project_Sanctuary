@@ -20,7 +20,7 @@ Operationalizes Project Sanctuary's self-directed inquiry modes so exploratory a
 
 1. **Human Gate & Scope**: Reading this skill or generating candidate seeds never authorizes paid execution, remote publication, or mission execution without explicit authorization.
 2. **Pre-Spend Triage**: Before spending credits, check `evaluating-agent-work/scripts/usage_probe.py headroom` and `track_budget.py check`, scan `LEARNING/inbox.jsonl` and `LEARNING/missions/`, and rank candidates with `(strategic_leverage * epistemic_depth) / (cost_weight * operational_friction)` plus a falsifiable *what would this change?* check.
-3. **Ambient-Context Escape**: When authorized for unconstrained discovery, sample at least two domains outside the active repository/session context (optionally paired with arbitrary constraint phrases).
+3. **Ambient-Context Escape & Free-Choice Sovereignty**: When authorized for unconstrained discovery, sample at least two domains outside the active repository/session context (optionally paired with arbitrary constraint phrases). Do **not** default to `PROPOSED` backlog items when given free choice—choose the question with the highest genuine epistemic value to you, and prefer **closing one cheap, local, falsifiable test** (Python/C/local MLX) over adding more unexecuted `inbox.jsonl` seeds.
 4. **Post-Exploration Scoring & Capture**: Score outputs against `evaluating-agent-work` (`score_contribution.py` across `Useful Outcome`, `Learning Depth`, `Verification Rigor`, `Token Economy`, `Anti-Asch Integrity`; reject slop) and capture keepers into `LEARNING/inbox.jsonl` via `manage_backlog.py capture`.
 
 ## Operational Modes
