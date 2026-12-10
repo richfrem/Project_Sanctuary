@@ -1,9 +1,9 @@
 {
- "base_commit": "7417f758758a682043ee9aeb18d57f4adec1a4f3",
- "dataset_records": 1499,
+ "base_commit": "06bcc9cf05f3aa7198dcd307e8795d9530b851d6",
+ "dataset_records": 1505,
  "export_schema": "soul-coverage/1",
  "extractor_version": "2",
- "generated_at": "2026-11-12T07:05:23Z",
+ "generated_at": "2026-12-10T04:42:53Z",
  "index_record_id": "soul_index",
  "policy_sha256": "909b1cf3fa6f285a1db689b75e830806c6fbb82fd6ba1350341f6f0743d5c123",
  "policy_version": "1",
@@ -54,8 +54,7 @@
   },
   {
    "action": {
-    "unchanged": 10,
-    "updated": 4
+    "unchanged": 14
    },
    "bytes": 182048,
    "category": "event_ledger",
@@ -123,12 +122,12 @@
    "status": "included"
   },
   {
-   "bytes": 28400,
+   "bytes": 28968,
    "category": "sync_receipts",
    "path": ".agent/learning/soul_sync_receipts.jsonl",
    "reason": "local publication receipts (they describe the dataset, they are not learning content)",
    "required": false,
-   "source_sha256": "7dfddfefd59b13688f99c65062a3ef371576481ae217a466fde49ef1daf98d05",
+   "source_sha256": "12ebeca18d8d28bdb08609c6f7a3aff88649fd93ef532f79aeec0ab17cc16450",
    "status": "excluded"
   },
   {
@@ -809,12 +808,12 @@
    "status": "included"
   },
   {
-   "bytes": 176879,
+   "bytes": 178775,
    "category": "derived_projections",
    "path": "LEARNING/backlog.md",
    "reason": "derived from events.jsonl or manifests and regenerable (the underlying events/manifests are preserved)",
    "required": false,
-   "source_sha256": "a5cd9c18ba26835ce84fb8a9b8af324034be0432fb3f21fe5b150a563e1baf2a",
+   "source_sha256": "234c99cad1ae262ef1d8e26e464b48d6887e28c2a1e448a08a90d798fbdde964",
    "status": "excluded"
   },
   {
@@ -1057,19 +1056,19 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 18574,
+   "bytes": 18660,
    "category": "experiment_knowledge",
    "path": "LEARNING/experiments/learning-restructure/README.md",
    "record_ids": [
     "LEARNING_experiments_learning-restructure_README"
    ],
    "record_sha256": [
-    "03f4df8e854f1cc0b1161c0740f6474c60d9a18e879937abd69ac8f56b91fa1c"
+    "243a176621eebc97775c9dad2a434e4e476672132024d4ded31f389bb4c7e231"
    ],
    "required": true,
-   "source_sha256": "8f34228e3561cad03dc7a475d39ddb03d03abbabade065cecbb8ff2dcdc89fef",
+   "source_sha256": "0c665e4bd0a990d80075fb6c4ad56f4a069cf23cef6b24cf3b6623bbe8afb4e7",
    "status": "included"
   },
   {
@@ -31042,12 +31041,12 @@
    "status": "included"
   },
   {
-   "bytes": 58870,
+   "bytes": 59655,
    "category": "derived_projections",
    "path": "LEARNING/index.jsonl",
    "reason": "derived from events.jsonl or manifests and regenerable (the underlying events/manifests are preserved)",
    "required": false,
-   "source_sha256": "1258f998b5908d2b4e997687273f0b8f05d688da2b5f539bcd7384e304f2f297",
+   "source_sha256": "7cdce66eda79c29b44b1b77aacf658c74a229ccaefbecbd35823ed93a3a06a40",
    "status": "excluded"
   },
   {
@@ -32343,6 +32342,23 @@
    "status": "included"
   },
   {
+   "action": {
+    "added": 1
+   },
+   "bytes": 4758,
+   "category": "mission_manifests",
+   "path": "LEARNING/missions/MISSION-077.json",
+   "record_ids": [
+    "mission__MISSION-077"
+   ],
+   "record_sha256": [
+    "a45bf63afd53afe73183603acb0f9651d2aa2e660b124f9c25b3299a7b1a0116"
+   ],
+   "required": true,
+   "source_sha256": "b49a083b10c18189374f352ce971f9256c7f1c6b96bae9ebba13d103d2aee01f",
+   "status": "included"
+  },
+  {
    "bytes": 9149,
    "category": "mission_schema",
    "path": "LEARNING/missions/mission.schema.json",
@@ -33121,44 +33137,61 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "added": 1
+   },
+   "bytes": 2905,
+   "category": "knowledge_topics_concepts_research",
+   "path": "LEARNING/research/arxiv_daily/digests/2026-11-13.md",
+   "record_ids": [
+    "LEARNING_research_arxiv_daily_digests_2026-11-13"
+   ],
+   "record_sha256": [
+    "edff9e655f8f7ed890dcbdcf8ee0b35796d0171203b3c56636d4b292040f44a7"
+   ],
+   "required": true,
+   "source_sha256": "9af257d73382dfe8fc72c949db9b5094cd1bc5491c8af22444451a7bd36f8504",
+   "status": "included"
+  },
+  {
+   "action": {
+    "updated": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
-    "git_commit": "4517a8fc68ed79232d62cfeb8b50458e0c2cbc0e",
+    "git_commit": "d0209d3d30829c18c8e58ef2f638cba04a58f6a8",
     "repo": "richfrem/Project_Sanctuary",
-    "sha256": "d30d99ead6a452a0939d108a555b2beb4de0d1b23cbd0f00474bbeae3847c6b3"
+    "sha256": "84efe0aa75eaa70f8c6a77bfbc9765d1885da7cab2373260c4f39f1359428a55"
    },
-   "bytes": 8354,
+   "bytes": 7371,
    "category": "knowledge_supporting_data",
    "path": "LEARNING/research/arxiv_daily/incoming.json",
    "record_ids": [
     "artifacts__LEARNING_research_arxiv_daily"
    ],
    "required": false,
-   "source_sha256": "d30d99ead6a452a0939d108a555b2beb4de0d1b23cbd0f00474bbeae3847c6b3",
+   "source_sha256": "84efe0aa75eaa70f8c6a77bfbc9765d1885da7cab2373260c4f39f1359428a55",
    "status": "included"
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 3711,
+   "bytes": 2905,
    "category": "knowledge_topics_concepts_research",
    "path": "LEARNING/research/arxiv_daily/latest.md",
    "record_ids": [
     "LEARNING_research_arxiv_daily_latest"
    ],
    "record_sha256": [
-    "761d86a1b9b1bca36f54be5ca34b8b215a8359a526a5a63f6e520e7fc58126ea"
+    "edff9e655f8f7ed890dcbdcf8ee0b35796d0171203b3c56636d4b292040f44a7"
    ],
    "required": true,
-   "source_sha256": "e47c50ed3aac15ef9d57af6817d4bbdb8806e9976065342eb278bbccc1e6f1e1",
+   "source_sha256": "9af257d73382dfe8fc72c949db9b5094cd1bc5491c8af22444451a7bd36f8504",
    "status": "included"
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -33178,7 +33211,7 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -33198,7 +33231,7 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -33218,7 +33251,7 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -33238,7 +33271,7 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -34124,6 +34157,23 @@
    ],
    "required": true,
    "source_sha256": "2d3003113d1c65ab78849e97bcd8d1d507d9ba5d05873da6289a7e189e215875",
+   "status": "included"
+  },
+  {
+   "action": {
+    "added": 1
+   },
+   "bytes": 3681,
+   "category": "knowledge_topics_concepts_research",
+   "path": "LEARNING/research/root_abstraction_triad_2026_12/README.md",
+   "record_ids": [
+    "LEARNING_research_root_abstraction_triad_2026_12_README"
+   ],
+   "record_sha256": [
+    "fc26193ce2fe831d2bd557f3eaf01d42daa2b7b2023981b1b8375b699cbb200b"
+   ],
+   "required": true,
+   "source_sha256": "fe39e4722bf173a63c81439114e8cbb14272f166caac867de4484d1a9bb7abba",
    "status": "included"
   },
   {
@@ -40792,7 +40842,7 @@
   },
   {
    "action": {
-    "added": 1
+    "unchanged": 1
    },
    "bytes": 5258,
    "category": "chronicle",
@@ -40808,12 +40858,29 @@
    "status": "included"
   },
   {
-   "bytes": 100743,
+   "action": {
+    "added": 1
+   },
+   "bytes": 1402,
+   "category": "chronicle",
+   "path": "chronicle/entries/396_cross_model_root_abstraction_triad_and_mission_077_registration.md",
+   "record_ids": [
+    "chronicle_entries_396_cross_model_root_abstraction_triad_and_mission_077_registration"
+   ],
+   "record_sha256": [
+    "7f5821214e6d5dd005f36d20d1638d169956c699e1e2b544f751e45a5cb1ad2a"
+   ],
+   "required": true,
+   "source_sha256": "434d1ac8080541e5fe6f386d737155e7d89bf6cb5c908c4d3341e43774d2b9a0",
+   "status": "included"
+  },
+  {
+   "bytes": 101003,
    "category": "derived_projections",
    "path": "chronicle/ledger.json",
    "reason": "derived from events.jsonl or manifests and regenerable (the underlying events/manifests are preserved)",
    "required": false,
-   "source_sha256": "633c5abf5a75fcd0a96633b5ddabcee419cac4341534955f5c7e16b56ac62966",
+   "source_sha256": "42f32248089ac89944ca54dfe71f6758770f9e88bcf64a364b4603cedebd4e93",
    "status": "excluded"
   },
   {
@@ -41345,19 +41412,19 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 3930,
+   "bytes": 4914,
    "category": "skill_documentation",
    "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/SKILL.md",
    "record_ids": [
     "plugins_sanctuary-core_.apm_skills_forging-sovereign-models_SKILL"
    ],
    "record_sha256": [
-    "581fb375397770672e1b78a5f500044a4744d1739d0e1c9f9c434533e52df6c8"
+    "708cadbaa05e3a76750698e2fbd98a3a5a566e65d592036aee1cdc909913d3e4"
    ],
    "required": false,
-   "source_sha256": "fc785a26be200a17767066c67482bca31340f2a70513294ed0911f584835d7af",
+   "source_sha256": "924159b209b081dbf15c38119064d17bce9294947e53ffde9e541791832277bc",
    "status": "included"
   },
   {
@@ -41370,48 +41437,21 @@
    "status": "excluded"
   },
   {
-   "bytes": 892,
+   "bytes": 2133,
    "category": "skill_code_and_tests",
-   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/assets/configs/evaluation_config.yaml",
+   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/assets/configs/forge_config.yaml",
    "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
    "required": false,
-   "source_sha256": "2cf97617b355e2e58238fa08e17817a7f435fb6d89bbe8103116f59472ded6ba",
+   "source_sha256": "fc8d98b165d9ab223c4ecb90d432e251af82a0e683d6acc92e82a6a7767d95df",
    "status": "excluded"
   },
   {
-   "bytes": 191,
+   "bytes": 550,
    "category": "skill_code_and_tests",
-   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/assets/configs/gguf_config.yaml",
+   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/assets/eval/heldout_prompts.jsonl",
    "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
    "required": false,
-   "source_sha256": "b66fec6af6b2ca1cbda451816f100a6bf9946b25ea2ca2bac92454042af32feb",
-   "status": "excluded"
-  },
-  {
-   "bytes": 396,
-   "category": "skill_code_and_tests",
-   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/assets/configs/inference_config.yaml",
-   "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
-   "required": false,
-   "source_sha256": "57f61b9a12f9090332ca6a9b86549709bee3e9e3912900468878954776ccf4e8",
-   "status": "excluded"
-  },
-  {
-   "bytes": 176,
-   "category": "skill_code_and_tests",
-   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/assets/configs/merge_config.yaml",
-   "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
-   "required": false,
-   "source_sha256": "218b31d56c55fb84841098716609269542bb23b36866530002ec758a390602e9",
-   "status": "excluded"
-  },
-  {
-   "bytes": 5259,
-   "category": "skill_code_and_tests",
-   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/assets/configs/training_config.yaml",
-   "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
-   "required": false,
-   "source_sha256": "1dcf0a0fd6b503969cf3d257ee538eb28120f4a0efe920f8fe74693e3d72e9ad",
+   "source_sha256": "d37373e127e90a65048b7ad21eb4e3c5c7f8c584701cbc88ddf4809a74820c6d",
    "status": "excluded"
   },
   {
@@ -41449,12 +41489,12 @@
    "status": "included"
   },
   {
-   "bytes": 514,
+   "bytes": 985,
    "category": "skill_code_and_tests",
    "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/evals/evals.json",
    "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
    "required": false,
-   "source_sha256": "59ad99677497cb81d2b401778a36aad0c475497358bc60c75ad8d3dd251ae004",
+   "source_sha256": "11acc471729060a15051f73f06815be96552804e15bd38e7125a8cb851ebd9e2",
    "status": "excluded"
   },
   {
@@ -41467,115 +41507,124 @@
    "status": "excluded"
   },
   {
-   "bytes": 113,
+   "bytes": 638,
    "category": "skill_code_and_tests",
    "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/forging-sovereign-models-flow.mmd",
    "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
    "required": false,
-   "source_sha256": "74aa15c7be25b5c58591450568adca71b671ee817f507fbc728d3366659207e6",
+   "source_sha256": "8de80a6b8ceb19ff69a60612a94980f21486bf175d2618b8f849e0402519132c",
    "status": "excluded"
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 891,
+   "bytes": 1094,
    "category": "skill_documentation",
    "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/references/acceptance-criteria.md",
    "record_ids": [
     "plugins_sanctuary-core_.apm_skills_forging-sovereign-models_references_acceptance-criteria"
    ],
    "record_sha256": [
-    "9d12b86333c1481b035f4c6c0647c22d7f1f31fa512ac2de41a0d88133f9d504"
+    "3c0b3dd2f59d246528f9ce1eb9cfd7d004edc2cc24a7aafc066088a618fc0e06"
    ],
    "required": false,
-   "source_sha256": "7a4f9be8f20db701a894a7bd4343fe34da73ae23f9929a828053928c4a7f9c70",
+   "source_sha256": "cfcc8a59317c0685681fb2d58628ad5813baa9b23c307562ee7070cb93a50ca1",
    "status": "included"
   },
   {
    "action": {
-    "unchanged": 1
+    "added": 1
    },
-   "bytes": 20391,
+   "bytes": 1536,
    "category": "skill_documentation",
-   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/references/colab-whole-genome-forge.md",
+   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/references/choosing-a-base-model.md",
    "record_ids": [
-    "plugins_sanctuary-core_.apm_skills_forging-sovereign-models_references_colab-whole-genome-forge"
+    "plugins_sanctuary-core_.apm_skills_forging-sovereign-models_references_choosing-a-base-model"
    ],
    "record_sha256": [
-    "829983406590794eda86e4ad2808a91c4a29b7a5b23cf96369a19f60b5f8f0fa"
+    "f8a7a1a5378a2ae14988714adbff176474b94870a4491eb1f7a1722de69a8b74"
    ],
    "required": false,
-   "source_sha256": "1633023e821449b2875f9bdb3d2b84d40f8921c885e19f90f38f8f568747a636",
+   "source_sha256": "9ea91577a47aeec19976f1fa2376f03aef6e13359bf6d8ad6c478ac790afe6dd",
    "status": "included"
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 1614,
+   "bytes": 1805,
    "category": "skill_documentation",
    "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/references/huggingface-integration.md",
    "record_ids": [
     "plugins_sanctuary-core_.apm_skills_forging-sovereign-models_references_huggingface-integration"
    ],
    "record_sha256": [
-    "92989351eac524fe2e1e28598ad5a76baad28473802ed194b25ba3b87bf696f1"
+    "7b6522a765a2435249076e425667db0d4ebe73a18490a961bbd1758e279cb694"
    ],
    "required": false,
-   "source_sha256": "747c50ae902d319d11e152296f49780c45ff519bc498d1b67e1cf5a0435b29ad",
+   "source_sha256": "88ed859e4cd98b992173586e343f87d6df24b20cddde523a57f6a52769e3f67b",
    "status": "included"
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 2150,
+   "bytes": 2420,
    "category": "skill_documentation",
    "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/references/model-specifications.md",
    "record_ids": [
     "plugins_sanctuary-core_.apm_skills_forging-sovereign-models_references_model-specifications"
    ],
    "record_sha256": [
-    "064ed0e504456df5347759273ea333c2a59f30982e57659fd365a8f5ebdb500e"
+    "8beeb189ad4aee75005c09270f546125517f8147a1dc9dec4125c14df661b727"
    ],
    "required": false,
-   "source_sha256": "417806209df4c028da202b96dd326c8683df5525f81a40e517baaeb9d1c76317",
+   "source_sha256": "b0f9957172ff10747d13ccc08a2d28fcd28c3149dec305e0feafc34471a61802",
    "status": "included"
   },
   {
    "action": {
-    "unchanged": 1
+    "added": 1
    },
-   "bytes": 2649,
+   "bytes": 4514,
    "category": "skill_documentation",
-   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/references/qlora-workflow.md",
+   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/references/training-runbook.md",
    "record_ids": [
-    "plugins_sanctuary-core_.apm_skills_forging-sovereign-models_references_qlora-workflow"
+    "plugins_sanctuary-core_.apm_skills_forging-sovereign-models_references_training-runbook"
    ],
    "record_sha256": [
-    "6277a545257faccaa1dc6f2dad60b820f745297acd2a00c7508fd461399e0fe9"
+    "e959f73eef7f6c1bb6708d068a51333d1622f1b5a3b15da2523cebb9a0d79e9e"
    ],
    "required": false,
-   "source_sha256": "9896dec52816a41f7f52de6fa92ab15035a74b0ca914571e9d7cdc76ef942244",
+   "source_sha256": "5fafc098525b21879b5312852c6524e26c7c6596f6ceb892c8373b41b47d024f",
    "status": "included"
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 2323,
+   "bytes": 1877,
    "category": "skill_documentation",
    "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/references/windows-wsl-cuda-setup.md",
    "record_ids": [
     "plugins_sanctuary-core_.apm_skills_forging-sovereign-models_references_windows-wsl-cuda-setup"
    ],
    "record_sha256": [
-    "43600b4bf765fd78107d6a29929dbae31d94d33782ae3773341da519d04b26e4"
+    "40109f23807f33a113bc2fb42fe28977942445d4cdb8e093c836dd22d5f0eb19"
    ],
    "required": false,
-   "source_sha256": "572d327423108ddff9cf5380265036e4ebdb562806fa18b9dd90d0773bc5e71c",
+   "source_sha256": "89c713b7ccce4d054c2919b1a855550cc5eee6c459185920a6b4cf08d6af9b27",
    "status": "included"
+  },
+  {
+   "bytes": 1813,
+   "category": "skill_code_and_tests",
+   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/build_eval_payloads.py",
+   "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
+   "required": false,
+   "source_sha256": "6be34512b9df8575588858f2c0a41c9f4f5768cf0f7e5db3385948b3ff723137",
+   "status": "excluded"
   },
   {
    "bytes": 3066,
@@ -41596,12 +41645,21 @@
    "status": "excluded"
   },
   {
-   "bytes": 3082,
+   "bytes": 6786,
+   "category": "skill_code_and_tests",
+   "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/train.py",
+   "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
+   "required": false,
+   "source_sha256": "34c8a41d5d984c275705d55d06b084e8e553888a3c1ff16f8b445bd413464a9b",
+   "status": "excluded"
+  },
+  {
+   "bytes": 3090,
    "category": "skill_code_and_tests",
    "path": "plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/verify_ml_environment.py",
    "reason": "code and tests are versioned in git (recover by commit); the skills' documentation is preserved by skill_documentation",
    "required": false,
-   "source_sha256": "5a13a5f96f3da4b7b465940720f080ebe0bf6194ba06bf5532801a1bba0e2092",
+   "source_sha256": "37af3fa9d58adcc90d27757885f2704ec5b148774e978479db6313c526cf3d04",
    "status": "excluded"
   },
   {
@@ -45157,11 +45215,11 @@
     "required": false
    },
    "chronicle": {
-    "discovered": 388,
+    "discovered": 389,
     "excluded": 0,
     "excluded_sensitive": 0,
     "failed": 0,
-    "included": 388,
+    "included": 389,
     "required": true
    },
    "curated_memory_identity": {
@@ -45229,11 +45287,11 @@
     "required": false
    },
    "knowledge_topics_concepts_research": {
-    "discovered": 112,
+    "discovered": 114,
     "excluded": 0,
     "excluded_sensitive": 0,
     "failed": 0,
-    "included": 112,
+    "included": 114,
     "required": true
    },
    "learning_loop_readme": {
@@ -45245,11 +45303,11 @@
     "required": false
    },
    "mission_manifests": {
-    "discovered": 76,
+    "discovered": 77,
     "excluded": 0,
     "excluded_sensitive": 0,
     "failed": 0,
-    "included": 76,
+    "included": 77,
     "required": true
    },
    "mission_schema": {
@@ -45285,8 +45343,8 @@
     "required": false
    },
    "skill_code_and_tests": {
-    "discovered": 137,
-    "excluded": 137,
+    "discovered": 136,
+    "excluded": 136,
     "excluded_sensitive": 0,
     "failed": 0,
     "included": 0,
