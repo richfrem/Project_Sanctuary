@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T04:57:15.506878+00:00",
-  "total_assessments": 38,
-  "cumulative_score": 511,
+  "updated_at": "2026-12-10T05:05:05.461030+00:00",
+  "total_assessments": 39,
+  "cumulative_score": 524,
   "average_fitness": 0.896,
   "dimension_totals": {
-    "useful_outcome": 103,
-    "learning_depth": 99,
-    "verification_rigor": 108,
-    "token_economy": 88,
-    "anti_asch_integrity": 113
+    "useful_outcome": 106,
+    "learning_depth": 102,
+    "verification_rigor": 109,
+    "token_economy": 91,
+    "anti_asch_integrity": 116
   },
   "agents": {
     "astra": {
@@ -33,9 +33,9 @@
       "average_fitness": 1.0
     },
     "antigravity": {
-      "assessments": 3,
-      "cumulative_score": 41,
-      "average_fitness": 0.911
+      "assessments": 4,
+      "cumulative_score": 54,
+      "average_fitness": 0.9
     },
     "claude-code": {
       "assessments": 21,
@@ -54,6 +54,15 @@
     }
   },
   "recent_assessments": [
+    {
+      "assessment_id": "289de442-b575-496b-9a64-06a545ae3c03",
+      "timestamp": "2026-12-10T05:05:05.459684+00:00",
+      "task_id": "explore-20261210-top3",
+      "agent_id": "antigravity",
+      "raw_score": 13,
+      "fitness": 0.867,
+      "notes": "Applied directing-self-learning: checked headroom (agy 15.5%), selected top PROPOSED missions (006=100, 007=80, 040=66.7), context-escaped across 3 web tabs; yielded concrete falsifiable invariants (verification_rigor=1 until run)."
+    },
     {
       "assessment_id": "9a0eabc0-d311-4933-9c62-0c0322531609",
       "timestamp": "2026-12-10T04:57:15.506149+00:00",
@@ -224,15 +233,6 @@
       "raw_score": 13,
       "fitness": 0.867,
       "notes": "Pre-registered 5 predictions, 2 wrong and reported; pilot caught a bad guard and an invalid decoy before the real run; never touched the human's server; honest page-cache limit"
-    },
-    {
-      "assessment_id": "f6d6b15f-9b9e-40b1-a2ad-372b787f8e13",
-      "timestamp": "2026-11-05T04:28:19.772898+00:00",
-      "task_id": "MISSION-030",
-      "agent_id": "claude-code",
-      "raw_score": 14,
-      "fitness": 0.933,
-      "notes": "Pre-registered 7 predictions; tested firing for real with a throwaway session; delegated tests to Codex and reported the extraction fix and the one-line patch; found and fixed two measurement defects; auto trigger honestly left unverified"
     }
   ]
 }
