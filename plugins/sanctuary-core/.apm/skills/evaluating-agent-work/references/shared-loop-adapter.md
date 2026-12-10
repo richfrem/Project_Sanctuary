@@ -4,7 +4,7 @@ Sanctuary does not own the generic loop. It consumes three skills from the compa
 
 | Responsibility | Owner | Sanctuary adds |
 |---|---|---|
-| Outcome loop: contract, lesson retrieval, delegation, redispatch, integration | `orchestrating-agent-work` (`work_loop.py`, `references/learning-loop.md`) | Flight-board lease and worktree before dispatch; Human Gate: `authorization.may_merge` defaults to false |
+| Outcome loop: contract, lesson retrieval, delegation, redispatch, integration | `orchestrating-agent-work` (`work_loop.py` and its learning-loop reference) | Flight-board lease and worktree before dispatch; Human Gate: `authorization.may_merge` defaults to false |
 | Launch checks: claim, cwd boundary, executable, timeout, clean context, structured result | `cli-agent` (`run_agent.py` flags, `dispatch_guard.py`) | Backend choice from `usage_probe.py headroom` (never dispatch an exhausted backend; do not probe it with model calls) |
 | Findings, validity gates, cost, interventions, repairs, lessons | `evaluating-agent-outcomes` (`eval_core.py`) | `scripts/eval_gate.py` (compat adapter), `scripts/sanctuary_adapter.py`, store `.agent/learning/events.jsonl` |
 
