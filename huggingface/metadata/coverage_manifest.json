@@ -1,9 +1,9 @@
 {
- "base_commit": "306a685d5bc3d3ab49c7d82e769e1f81a31a15c1",
- "dataset_records": 1507,
+ "base_commit": "d3f2e52f173366a5965b965afd7c1f8c2021f573",
+ "dataset_records": 1510,
  "export_schema": "soul-coverage/1",
  "extractor_version": "2",
- "generated_at": "2026-12-10T05:05:42Z",
+ "generated_at": "2026-12-10T05:44:10Z",
  "index_record_id": "soul_index",
  "policy_sha256": "909b1cf3fa6f285a1db689b75e830806c6fbb82fd6ba1350341f6f0743d5c123",
  "policy_version": "1",
@@ -49,7 +49,7 @@
    "path": ".agent/learning/cognitive_ledger.json",
    "reason": "derived from events.jsonl or manifests and regenerable (the underlying events/manifests are preserved)",
    "required": false,
-   "source_sha256": "883692389e00124814fcccbdca0fbfcbd180835204fa312bd62761711dbc9096",
+   "source_sha256": "aaddfb9f273a4f8fd46f1db44fa4fa31e3a608fbc9eab79cbd3637dee65c3803",
    "status": "excluded"
   },
   {
@@ -57,7 +57,7 @@
     "unchanged": 13,
     "updated": 1
    },
-   "bytes": 183721,
+   "bytes": 184483,
    "category": "event_ledger",
    "path": ".agent/learning/events.jsonl",
    "record_ids": [
@@ -80,7 +80,7 @@
     "96bc3136e8a41c89a9da88dae6365a76e8a23d897493231b513ec26cb132e892",
     "8268c2245cae102ac457e81ee3582def7a633262b6fd8992a0ced92c4cea1aa1",
     "ae58cad946b2f592b37478df6124bf1ec924cd64d16c3bbbf2a1a94eb09f91e2",
-    "4da10556fe93011cf94d8fa59b2af2652d15a2b86c62a9247bf49c99bdcbe4c1",
+    "eb25d77e44380feedebdb100291fffc93af8a842cfe8a5e6b2fee38c61fb3429",
     "69e3760f672bc5b3b8bc27325c779c364e23af51afecd1f2dac2faf6cf2738d2",
     "c2a603a9b58f4cf9c841aae82e39fa891d9825ec044e3830ff037e23c0c4d4df",
     "9e592c252c4f4b512777fd8982683a6cbdb8d7b164f94f821453a75d9fa3bb8e",
@@ -93,7 +93,7 @@
     "d2e4427b362f08a1f705a14122e391d9762dff77ef90595fd8db2f222ca30cc9"
    ],
    "required": true,
-   "source_sha256": "bf03dbd215b60f09ce3acdb85acf29d1a5feb5b32112f6077fd44be308a4def2",
+   "source_sha256": "3d4c8cb6840f7df894821aaebf79b0b12fd436e2031a76d2444c4ce8e7b21d10",
    "status": "included"
   },
   {
@@ -123,12 +123,12 @@
    "status": "included"
   },
   {
-   "bytes": 30104,
+   "bytes": 30672,
    "category": "sync_receipts",
    "path": ".agent/learning/soul_sync_receipts.jsonl",
    "reason": "local publication receipts (they describe the dataset, they are not learning content)",
    "required": false,
-   "source_sha256": "d0e389c084be79b435cc6ea69bea1aea9d36ca68035ee44a549dd695fbf2b4e7",
+   "source_sha256": "5eb2648c060c8d6efa299b1ec45b9e3f2f2ca1b91f8f8b08d549dcf0a752f1b5",
    "status": "excluded"
   },
   {
@@ -31023,7 +31023,7 @@
   },
   {
    "action": {
-    "updated": 1
+    "unchanged": 1
    },
    "artifact_ref": {
     "commit_on_origin_main": true,
@@ -33445,6 +33445,43 @@
   },
   {
    "action": {
+    "added": 1
+   },
+   "bytes": 2552,
+   "category": "knowledge_topics_concepts_research",
+   "path": "LEARNING/research/cross_model_wire_stego_2026_12/README.md",
+   "record_ids": [
+    "LEARNING_research_cross_model_wire_stego_2026_12_README"
+   ],
+   "record_sha256": [
+    "5468ff79ec266ef95c2c0f99acc12da22ed4f430efc82cf12a0cc917b5c40a18"
+   ],
+   "required": true,
+   "source_sha256": "dbc3b61474eca6ee2959aea39a34f812624f135270bf13dd690d51ac2a85f506",
+   "status": "included"
+  },
+  {
+   "action": {
+    "added": 1
+   },
+   "artifact_ref": {
+    "commit_on_origin_main": true,
+    "git_commit": "d3f2e52f173366a5965b965afd7c1f8c2021f573",
+    "repo": "richfrem/Project_Sanctuary",
+    "sha256": "4b37436fb5c88cc70cf90703b40d74698c104051372bcdb062d5b2fbce65b33b"
+   },
+   "bytes": 8910,
+   "category": "knowledge_supporting_data",
+   "path": "LEARNING/research/cross_model_wire_stego_2026_12/stego_wire.py",
+   "record_ids": [
+    "artifacts__LEARNING_research_cross_model_wire_stego_2026_12"
+   ],
+   "required": false,
+   "source_sha256": "4b37436fb5c88cc70cf90703b40d74698c104051372bcdb062d5b2fbce65b33b",
+   "status": "included"
+  },
+  {
+   "action": {
     "unchanged": 1
    },
    "bytes": 5522,
@@ -34213,7 +34250,7 @@
   },
   {
    "action": {
-    "added": 1
+    "unchanged": 1
    },
    "bytes": 2521,
    "category": "knowledge_topics_concepts_research",
@@ -40893,12 +40930,29 @@
    "status": "included"
   },
   {
-   "bytes": 101003,
+   "action": {
+    "added": 1
+   },
+   "bytes": 1049,
+   "category": "chronicle",
+   "path": "chronicle/entries/397_cross_model_symbolic_wire_and_png_lsb_steganography_boundaries.md",
+   "record_ids": [
+    "chronicle_entries_397_cross_model_symbolic_wire_and_png_lsb_steganography_boundaries"
+   ],
+   "record_sha256": [
+    "c6810a58777f2ff2bf7412c20c3dcd36c730b6933b89fd47c2e0eda40777bd5e"
+   ],
+   "required": true,
+   "source_sha256": "cd86786a0edc64c472120d53e41f4024aa28af72886d4c3d567060f5a3c7923e",
+   "status": "included"
+  },
+  {
+   "bytes": 101261,
    "category": "derived_projections",
    "path": "chronicle/ledger.json",
    "reason": "derived from events.jsonl or manifests and regenerable (the underlying events/manifests are preserved)",
    "required": false,
-   "source_sha256": "42f32248089ac89944ca54dfe71f6758770f9e88bcf64a364b4603cedebd4e93",
+   "source_sha256": "5d686a605bff42edeb3b6839a4e3962f434248473c7342d33a45e3abaecb0a91",
    "status": "excluded"
   },
   {
@@ -41062,19 +41116,19 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 3583,
+   "bytes": 3878,
    "category": "skill_documentation",
    "path": "plugins/sanctuary-core/.apm/skills/directing-self-learning/SKILL.md",
    "record_ids": [
     "plugins_sanctuary-core_.apm_skills_directing-self-learning_SKILL"
    ],
    "record_sha256": [
-    "ce6aac248f77530127b837903ac72a0db9c69c06fcfeeb75d78dfcf7260148cc"
+    "39f60f7ef69a365c298af0853138d93e2d5e320a20c8a3cf8a54bb19d49e8152"
    ],
    "required": false,
-   "source_sha256": "927683a85a08a7b101a90baf4869ccb71221edcfba39241101c6009afd23e5e8",
+   "source_sha256": "7683e7f0956dd0e7815a0f3082be8813255de759dcd7f8d789e3bcc116d17e7c",
    "status": "included"
   },
   {
@@ -41088,19 +41142,19 @@
   },
   {
    "action": {
-    "unchanged": 1
+    "updated": 1
    },
-   "bytes": 5498,
+   "bytes": 5691,
    "category": "skill_documentation",
    "path": "plugins/sanctuary-core/.apm/skills/evaluating-agent-work/SKILL.md",
    "record_ids": [
     "plugins_sanctuary-core_.apm_skills_evaluating-agent-work_SKILL"
    ],
    "record_sha256": [
-    "f4d0a0a5877662ec6ae1b2d57c899e0c02ce6acbc0dd8c27fa334acfcd48dd34"
+    "a4fbc06e5a7cb7fd329590e1b110eb5a1c215bf1f4845c34093ebd2c4278852c"
    ],
    "required": false,
-   "source_sha256": "a6bc634391c4eb7842c0fa7c589cd1c5566b8206e4c4260556acee3741e0481f",
+   "source_sha256": "4c86f4d0acebf4e078b76decce3299e6ed497bb36ce784c456c2bf108302bb65",
    "status": "included"
   },
   {
@@ -45259,11 +45313,11 @@
     "required": false
    },
    "chronicle": {
-    "discovered": 389,
+    "discovered": 390,
     "excluded": 0,
     "excluded_sensitive": 0,
     "failed": 0,
-    "included": 389,
+    "included": 390,
     "required": true
    },
    "curated_memory_identity": {
@@ -45323,19 +45377,19 @@
     "required": false
    },
    "knowledge_supporting_data": {
-    "discovered": 9,
+    "discovered": 10,
     "excluded": 0,
     "excluded_sensitive": 0,
     "failed": 0,
-    "included": 9,
+    "included": 10,
     "required": false
    },
    "knowledge_topics_concepts_research": {
-    "discovered": 115,
+    "discovered": 116,
     "excluded": 0,
     "excluded_sensitive": 0,
     "failed": 0,
-    "included": 115,
+    "included": 116,
     "required": true
    },
    "learning_loop_readme": {
