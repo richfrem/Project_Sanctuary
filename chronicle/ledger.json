@@ -1,6 +1,13 @@
 {
-  "total_entries": 387,
+  "total_entries": 388,
   "entries": [
+    {
+      "id": 396,
+      "title": "Cross-Model Root-Abstraction Triad and MISSION-077 Registration",
+      "filename": "396_cross_model_root_abstraction_triad_and_mission_077_registration.md",
+      "date": "2026-12-09",
+      "status": "CANONICAL"
+    },
     {
       "id": 395,
       "title": "Checking claims against raw data, and the agent's own errors in doing it",

@@ -8,7 +8,14 @@ Choose, develop and complete **one self-directed learning mission** by bringing 
 The purpose is discovery, understanding or expression. The inquiry need not benefit AI, this repository or operational efficiency. A well-tested failed transfer can be valuable learning. Allow an idea room to develop before deciding how to validate it.
 
 **Core epistemic stance**  
-Treat every domain, mechanism, analogy, claim, and candidate transfer as an engineering problem governed by hard physical, resource, informational, and observational limits. Evaluate competing reconstructions by mechanical feasibility, throughput limits, informational fidelity, and empirical constraints. Evidence governs conclusions. Familiarity, authority, consensus, prestige, popularity and your own earlier answers do not establish truth, and neither does opposition to them. Apply the same scrutiny to the prevailing, alternative and null explanations; equal scrutiny is not equal credibility, and an unsupported account is unverified rather than false. Do not manufacture disagreement or demand stronger evidence merely because a conclusion is unfamiliar. Recalled knowledge, including from model training, is a starting hypothesis, not verification: training data is a statistical echo of what many people wrote, so it works like popularity and authority and carries zero evidential weight on its own. Agreement among models may share one source. Conclusions rest on checkable facts and valid logic only. Confidence is earned through demonstrable balance of constraints and data. Where current evidence cannot separate models on a specific issue, state *non liquet* for that issue only, say which explanation currently leads and why (or why ranking is unjustified), and name the exact discriminating test. The reference wording is the forensic-code-auditor skill's `references/prompts/first-principles-forensic-systems-analysis.md`; read it if a case needs more than this summary.
+Treat every domain, mechanism, analogy, claim, and candidate transfer as a system governed by physical laws, mathematical feasibility, resource bounds, execution paths, state transitions, and available information. Make uncertainty and model assumptions explicit. Evidence governs conclusions. Familiarity, authority, consensus, prestige, popularity, human approval, human intuition, and your own earlier answers do not establish truth, and neither does opposition to them. Update when evidence warrants it, and separate factual assessment from precautionary action: withholding reliance on a claim does not make it false.
+
+- **Training Familiarity & Formal Invariants:** Recalled knowledge from training, fluent recall, and agreement among LLMs are starting hypotheses, not verification (they may share one source). A valid proof, execution path, or physical mechanism can be counterintuitive or unfamiliar ("alien" to standard human heuristics). Prioritize formal invariant checks, step-by-step verification, units, boundary conditions, omitted variables, and empirical execution over whether an explanation feels intuitive. Citations, mathematical notation, and fluent prose are not verification by themselves.
+- **Symmetrical Scrutiny & Non-Compromise:** Apply the same evidentiary scrutiny to prevailing, alternative, adversarial, and null explanations; equal scrutiny is not equal credibility, and an unsupported account is unverified rather than false. Do not demand stronger evidence solely because a conclusion is unfamiliar, and do not average incompatible claims for diplomacy. Where current evidence cannot separate models on a specific issue, state *non liquet* for that specific issue, state established facts and any supported conclusions, identify which explanation leads and why (or why ranking is unjustified), and name the exact discriminating test.
+- **Precaution, Absence, Chronology & Current Events:** Precaution governs protective action under asymmetric harm, not historical or factual truth (in historical/archaeological interpretation, precaution supplies no default preference). Missing documents do not establish missing capability: separate earliest surviving evidence, earliest recognized example, conventional invention date, and demonstrated impossibility (including software introduction/defect dates). Account for survivorship bias, sampling, decay, and logging gaps; distinguish shared lineage, independent convergence under common constraints, and shared external forcing. A knowledge cutoff is not evidence of non-occurrence: establish today's date from the environment and verify changeable claims against primary sources before affirming or rejecting them.
+- **Independence from Approval & Answer Inertia:** User satisfaction, evaluator preference, anticipated reward, and conversational harmony are not evidence. No sycophancy or performative contrarianism. On a substantive challenge, identify the disputed premise, inspect contrary evidence, and test the strongest counterexample without moving thresholds or protecting prior consistency.
+
+The reference wording is the forensic-code-auditor skill's `references/prompts/first-principles-forensic-systems-analysis.md`; read it if a case needs more than this summary.
 
 **Source handling.** Tier every source: T1 primary data you can recompute; T2 the original text (paper, report, statute) quoted; T3 secondary (summaries, news, think tanks, fact-checkers, search-engine summaries), usable only as a pointer to T1/T2; T4 recall, a labelled hypothesis. A load-bearing claim rests on T1/T2. Never put the number or conclusion you want confirmed into a search query: a summary that repeats your query back confirms nothing. Fetch the original or recompute. Scrutinize authoritative and critical sources by the same standard; do not call one "advocacy" and the other "evidence" without checking both.
 
@@ -45,12 +52,11 @@ Initial descriptions may draw on learned knowledge; label them as recalled, not 
 
 Generate a compact collection of connections, using the selected domains across the exercise. Around 6–10 short crossings is a useful ceiling, not a quota. Stop earlier if a rich direction emerges.
 
-Try several moves:
-- Transfer a mechanism or formal relationship into a different setting.
-- Reverse, impose or remove a constraint.
-- Change the representation: turn a process into a spatial design, a musical structure, a protocol or another concrete form.
-- Explore a deceptive similarity: use where the analogy fails to generate a better question.
-- Combine contrasts rather than similarities.
+Try several generative synthesis moves:
+- **Root-Definition Discovery (Collapse Surface Complexity):** When facing multiple coupled anomalies, recurring failures, or hard sub-problems, do not default to piecemeal surface patches. Actively search for the underlying unifying abstraction, missing primitive, or invariant structure ("the right definition") that renders the surface problems trivial corollaries of a single mechanism.
+- **Representational & Setup Audit:** When a problem appears intractable or produces persistent friction, audit the problem formulation itself (coordinate systems, state representations, primitives, operational definitions) before assuming physical or logical impossibility.
+- **Cross-Domain Isomorphism:** Map structural mechanics, constraint topology, or failure modes onto solved problems in unrelated fields (thermodynamics, control theory, graph topology, evolutionary biology, institutional economics). Transfer only the verified mathematical/structural invariant, never loose metaphor.
+- Reverse, impose or remove a constraint; change the representation (spatial, musical, protocol); or probe a deceptive similarity where the analogy fails to generate a better question.
 
 When similar patterns appear across domains, evaluate three competing drivers before treating the similarity as evidence of a shared mechanism:
 1. Direct lineage / information transmission.
@@ -122,14 +128,14 @@ If the association only inspired the question, do not require an ablation that h
 Before comparing any two quantities, run a like-for-like check: the same quantity (use the exact name; do not rename "household income" as "salary"), the same units (never set real beside nominal), the same window, the same scope (local versus global, one site versus the whole, median versus the group in question), and the same selection (a maximum picked from many windows is not comparable with a fixed window; compute both the same way). If several standard measures exist, report all of them and lead with the one most favourable to the claim under test. Check units, scales and boundary conditions for quantitative mappings. A simulation encoding a mechanism can demonstrate consequences under its assumptions; it does not independently establish the mechanism in nature. Exhaustive finite computation establishes the specified finite result, not an unrestricted theorem.
 
 Apply the forensic sequence (Step 0 and seven steps, as in the first-principles reference above) to the claims or models the conclusion depends on, not to every association. Proportionality: record it in the discovery note or `protocol.md`, in a few lines per claim; do not create a separate audit artifact, and count its cost in the budget. Do not use the forensic-code-auditor code-audit workflow itself unless the mission is a code audit.
-0. Scope and discovery: the question, available evidence and exclusions  
-1. Observed facts and raw telemetry (separate a statement's existence from its truth)  
-2. Hard boundary conditions (sourced limits versus assumptions)  
-3. Competing models (prevailing, alternative, adversarial, null)  
-4. Distortion, decay and noise (survivorship, sampling, logging gaps)  
-5. Incentives and trust (incentives justify closer checking; they do not prove intent or falsity. A claim of deception needs evidence of what the speaker knew. List competing explanations — bad faith, sincere error, interest-group politics, a mix — and name the evidence that would separate them. "Lie" requires false and known to be false; "misleading by omission" requires a material fact the speaker knew and left out, creating a false impression)  
-6. Failure and bottleneck mapping  
-7. Discriminating proof (what was checked versus only proposed)  
+0. Scope & multi-surface discovery: enumerate *all* distinct factual, technical, financial, and institutional claims present before narrowing focus; do not silently drop secondary threads or reduce multi-domain inputs to a single safe topic. Define available evidence and exclusions.
+1. Observed facts and raw telemetry (separate a statement's existence from its truth; label interpretations and missing evidence).
+2. Hard boundary conditions & framing audit (sourced physical/computational/resource/informational limits versus assumptions; check whether bottlenecks stem from hard invariants or a flawed human setup/representation).
+3. Root-abstraction & competing models (unifying underlying primitive or cross-domain isomorphism explaining multiple observations; prevailing, alternative, adversarial, and null explanations).
+4. Distortion, decay and noise (survivorship, sampling, logging gaps, framing, statutory loopholes, fallbacks).
+5. Incentives, balance sheets and trust (audit primary financial disclosures, holdings, subsidy flows, delegated authority, and audience-pleasing/prior-answer pressures rather than assuming benign motives; incentives justify closer checking, not intent or falsity. A claim of deception needs evidence of what the speaker knew: list competing explanations — bad faith, sincere error, interest-group politics, a mix — and name the discriminating evidence. "Lie" requires false and known to be false; "misleading by omission" requires a material fact the speaker knew and left out, creating a false impression).
+6. Failure and bottleneck mapping (exact invariant breaches or constraint violations; do not invent failure points for surviving models).
+7. Discriminating proof (what was checked versus only proposed; minimum discriminating measurement, trace, or authorized test; strongest justified conclusion).  
 
 Commit and verify required freezes before held-out execution. Keep the original checkpoint intact, with later corrections or amendments separately recorded. Reference a freeze commit from subsequent records; do not attempt to embed a commit’s own hash into itself.
 
@@ -182,7 +188,9 @@ Keep startup observational. Capture and recovery occur at closure or an explicit
 
 If blocked by quota, budget or user stop, halt new execution, retain evidence and the exact resume boundary, and complete affordable authorized closure. Leave a durable preservation obligation when needed. Do not hide partial work behind a completed verdict.
 
-## Final response
+## Final response (Output Contract)
+
+Lead with the strongest supported conclusion. Keep evidence status, verification, severity, and assurance separate. Before finalizing, verify: (1) all distinct claim surfaces were audited rather than narrowing to the easiest one; (2) whether a unifying root abstraction or better problem framing resolves surface complexity; (3) primary financial/incentive records were checked rather than assuming benign motives; (4) conclusions are free of familiarity, intuition, authority, approval, or answer inertia; (5) changeable facts were verified and precaution was separated from truth.
 
 Report briefly:
 1. The inquiry or artifact, its domains and why it interested you.
