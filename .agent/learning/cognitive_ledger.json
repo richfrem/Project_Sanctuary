@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-11T18:02:36.163251+00:00",
-  "total_assessments": 37,
-  "cumulative_score": 500,
-  "average_fitness": 0.901,
+  "updated_at": "2026-12-10T04:57:15.506878+00:00",
+  "total_assessments": 38,
+  "cumulative_score": 511,
+  "average_fitness": 0.896,
   "dimension_totals": {
-    "useful_outcome": 101,
-    "learning_depth": 96,
-    "verification_rigor": 107,
-    "token_economy": 86,
-    "anti_asch_integrity": 110
+    "useful_outcome": 103,
+    "learning_depth": 99,
+    "verification_rigor": 108,
+    "token_economy": 88,
+    "anti_asch_integrity": 113
   },
   "agents": {
     "astra": {
@@ -33,9 +33,9 @@
       "average_fitness": 1.0
     },
     "antigravity": {
-      "assessments": 2,
-      "cumulative_score": 30,
-      "average_fitness": 1.0
+      "assessments": 3,
+      "cumulative_score": 41,
+      "average_fitness": 0.911
     },
     "claude-code": {
       "assessments": 21,
@@ -54,6 +54,15 @@
     }
   },
   "recent_assessments": [
+    {
+      "assessment_id": "9a0eabc0-d311-4933-9c62-0c0322531609",
+      "timestamp": "2026-12-10T04:57:15.506149+00:00",
+      "task_id": "explore-20261210-triad",
+      "agent_id": "antigravity",
+      "raw_score": 11,
+      "fitness": 0.733,
+      "notes": "Two-round 3-tab browser synthesis (Gemini, GPT-6.2 Sol Light, Sonnet 5.5 Medium). Round 2 escaped repo context via 3 random-domain + 2-phrase collisions; yielded 3 falsifiable candidate mechanisms (verification_rigor=1 until empirically tested)."
+    },
     {
       "assessment_id": "5bc39fd1-de3a-4b85-b050-cfd515834986",
       "timestamp": "2026-11-11T18:02:36.162244+00:00",
@@ -224,15 +233,6 @@
       "raw_score": 14,
       "fitness": 0.933,
       "notes": "Pre-registered 7 predictions; tested firing for real with a throwaway session; delegated tests to Codex and reported the extraction fix and the one-line patch; found and fixed two measurement defects; auto trigger honestly left unverified"
-    },
-    {
-      "assessment_id": "f5fcb8fe-5689-4b66-b59d-9a74233fcc28",
-      "timestamp": "2026-11-05T02:45:29.171263+00:00",
-      "task_id": "MISSION-034-followup",
-      "agent_id": "claude-code",
-      "raw_score": 13,
-      "fitness": 0.867,
-      "notes": "Traced the orphan to f96e10701 and logged it as an explicitly reconstructed event instead of inventing notes; rebuild made order-independent; chronicle ledger rebuildable; 035 lease narrowed. Limits stated: assessor/notes unknown, 264b entry not listed."
     }
   ]
 }

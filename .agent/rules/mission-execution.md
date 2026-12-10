@@ -10,6 +10,16 @@ This rule governs the end-to-end lifecycle of research and engineering missions 
 
 ---
 
+## SELF-DIRECTED EXPLORATION GATE
+
+Applies whenever an agent enters open-ended, associative, or unconstrained self-directed learning mode (including multi-model probes outside a pre-registered mission):
+
+- **Pre-spend triage & budget check**: Before spending turns or API/browser credits, check `evaluating-agent-work/scripts/usage_probe.py headroom` and `track_budget.py check`, scan `LEARNING/inbox.jsonl` and `LEARNING/missions/` to avoid repeating work, and rank candidate topics using `(strategic_leverage * epistemic_depth) / (cost_weight * operational_friction)` plus an explicit *what would this change?* falsifier.
+- **Ambient-context escape**: When authorized for unconstrained inquiry, sample at least two domains outside the active repository/session context (optionally paired with arbitrary constraint phrases) rather than defaulting to repo-internal problems sitting in the context window.
+- **Post-exploration evaluation & capture**: Evaluate generated ideas and dispatches against [`evaluating-agent-work`](../../plugins/sanctuary-core/.apm/skills/evaluating-agent-work/SKILL.md) (`score_contribution.py` across the 5 anchored `0–3` dimensions: `Useful Outcome`, `Learning Depth`, `Verification Rigor`, `Token Economy`, `Anti-Asch Integrity`, rejecting unverified boilerplate under the Anti-Slop Invariant). Capture surviving candidates into `LEARNING/inbox.jsonl` via `manage_backlog.py capture` as unstarted `CAPTURED` seeds without auto-executing them.
+
+---
+
 ## MISSION START
 
 - **Determine authorized scope**: Determine whether the request authorizes registration only (`PROPOSED` manifest creation and index compilation) or the full learning cycle (registration, confirmatory design freeze, execution, evaluation, integration, and preservation). Registration alone never authorizes mission execution.
