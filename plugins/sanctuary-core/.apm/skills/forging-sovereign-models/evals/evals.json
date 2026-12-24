@@ -5,7 +5,7 @@
   },
   {
     "query": "How do I set up CUDA on Windows WSL for QLoRA model fine-tuning?",
-    "should_trigger": true
+    "should_trigger": false
   },
   {
     "query": "Smoke-test a LoRA fine-tune of the Sanctuary model on a Colab L4",

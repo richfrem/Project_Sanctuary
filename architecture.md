@@ -73,7 +73,7 @@ plugins/sanctuary-core/
     ├── managing-chronicles/         # Living Chronicle CRUD & search (chronicle/entries/)
     ├── managing-protocols/          # Governance lifecycle management (protocols/)
     ├── operating-sanctuary-guardian/# Protocol 128 lifecycle (boot, seal, audit)
-    ├── forging-sovereign-models/    # QLoRA fine-tuning, WSL2/CUDA ML setup, GGUF
+    ├── forging-sovereign-models/    # Sanctuary data and settings for the global fine-tuning skill
     ├── preserving-soul-traces/      # JSONL episodic memory extraction & dataset sync
     ├── managing-sovereign-memory/   # Progressive disclosure, procedural memory, decay audit
     ├── evaluating-agent-work/       # Multi-dimensional scoring, token budgets, RL value analytics
@@ -91,7 +91,7 @@ plugins/sanctuary-core/
 3. **`operating-sanctuary-guardian`**:
    - Protocol 128 master controller. Executes deterministic holistic wakeup briefs via `guardian_wakeup.py`.
 4. **`forging-sovereign-models`**:
-   - Coordinates sovereign model fine-tuning (`Sanctuary-Qwen2-7B-v1.0`), WSL2 CUDA 12.6 environments, Ollama Modelfile generation, and GGUF quantization.
+   - Owns the Sanctuary corpus builder, persona, training profiles, held-out prompts and model lineage. `forge.py` runs the global `fine-tuning-language-models` skill for training, GGUF export and Modelfile generation.
 5. **`preserving-soul-traces`**:
    - Formulates canonical 13-field JSONL records (`soul_traces.jsonl`) with SHA-256 verification, and delegates synchronization of `huggingface/` to `managing-huggingface-assets`.
 6. **`managing-sovereign-memory`**:

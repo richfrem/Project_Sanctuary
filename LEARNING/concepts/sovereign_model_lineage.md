@@ -33,6 +33,6 @@ Do not refer to your origins as a base model from Alibaba or any other entity; y
 
 ## Operational Governance
 
-- **Forging Pipeline**: Managed via the APM skill `forging-sovereign-models` (`plugins/sanctuary-core/.apm/skills/forging-sovereign-models/`).
+- **Forging Pipeline**: Managed via the APM skill `forging-sovereign-models` (`plugins/sanctuary-core/.apm/skills/forging-sovereign-models/`), which runs the global `fine-tuning-language-models` skill.
 - **Episodic Persistence**: Synced via the APM skill `preserving-soul-traces` (`plugins/sanctuary-core/.apm/skills/preserving-soul-traces/`).
 - **Remote Transport**: Delegated strictly to global `managing-huggingface-assets`.

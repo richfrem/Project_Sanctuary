@@ -1,8 +1,9 @@
+# Read by the shared `fine-tuning-language-models` trainer through scripts/forge.py.
 # Single source of truth for the Sanctuary forge (dataset -> LoRA -> merge -> GGUF -> eval).
-# Pick a profile per run: `train.py --profile colab-l4`.
+# Pick a profile per run: `forge.py train --profile colab-l4`.
 # v1 configs (Qwen2-7B, A2000 fp16) are archived in ARCHIVE/forge/whole_genome_crucible/skill-v1-configs/.
 
-# Base model is a run-time choice. Criteria (see references/choosing-a-base-model.md):
+# Base model is a run-time choice. Criteria (see choosing-a-base-model.md in the shared skill):
 # Unsloth-supported, permissive licence, safetensors, ChatML-compatible, and small enough
 # for the deploy target after Q4_K_M quantization.
 base_model: "unsloth/Qwen3-8B"
@@ -11,7 +12,7 @@ release_name: "Sanctuary-Forge-v2"
 
 data:
   train_file: "forge/data/train.jsonl"      # from scripts/forge_dataset_builder.py
-  eval_prompts: "assets/eval/heldout_prompts.jsonl"
+  classification: ""                         # public | internal | restricted; a person sets this before any --push
 
 lora:
   r: 16
@@ -35,7 +36,8 @@ training:
 export:
   output_dir: "forge/out"                    # /content/forge/out on Colab (volatile: push to Hub)
   gguf_quantization: "q4_k_m"
-  hub_adapter_repo: ""                       # e.g. richfrem/Sanctuary-Forge-v2-lora (set to push)
+  hub_adapter_repo: ""                       # e.g. richfrem/Sanctuary-Forge-v2-lora (used only with --push)
+  hub_private: true                          # set false only for an approved public release
   hub_gguf_repo: ""                          # e.g. richfrem/Sanctuary-Forge-v2-GGUF
 
 # Hardware profiles. bf16 is decided at run time from compute capability (sm_80+), never from

@@ -59,7 +59,7 @@ Project Sanctuary
 │   ├── managing-chronicles      → Journaling in chronicle/entries/ & ledger.json
 │   ├── managing-protocols       → Governance in protocols/
 │   ├── operating-sanctuary-guardian → Protocol 128 lifecycle hub
-│   ├── forging-sovereign-models → Fine-tuning, WSL2/CUDA ML setup & GGUF exports
+│   ├── forging-sovereign-models → Sanctuary dataset, persona & profiles for the global fine-tuning skill
 │   ├── preserving-soul-traces   → Extracting & sealing soul traces to huggingface/
 │   ├── managing-sovereign-memory → 3-tier progressive disclosure, graph queries & procedural memory
 │   ├── evaluating-agent-work    → Cognitive value scoring, token budgeting & visual telemetry
