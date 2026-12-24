@@ -1,12 +1,12 @@
 ---
 name: forging-sovereign-models
-description: "Forges Project Sanctuary models: builds the instruction dataset from the repo corpus and applies Sanctuary's persona, profiles, held-out prompts, model card and lineage to the globally installed fine-tuning-language-models trainer. Use when preparing Sanctuary training data, training, evaluating or publishing a Sanctuary model. Not for fine-tuning other projects' models or CUDA setup (fine-tuning-language-models)."
+description: "Forges Project Sanctuary models: builds the instruction dataset from the repo corpus and applies Sanctuary's persona, profiles, held-out prompts and lineage to the globally installed fine-tuning-language-models trainer. Use when preparing Sanctuary training data, training, evaluating or publishing a Sanctuary model. Not for fine-tuning other projects' models or CUDA setup (fine-tuning-language-models)."
 allowed-tools: Bash, Read, Write, Glob, Grep
 ---
 
 # Forging Sovereign Models (`forging-sovereign-models`)
 
-Holds what is specific to Sanctuary: corpus, persona, profiles, evaluation prompts, model card and lineage. The training code is in the shared skill `fine-tuning-language-models`, installed globally by APM. `scripts/forge.py` finds it, checks its version and passes Sanctuary's settings.
+Holds what is specific to Sanctuary: corpus, persona, profiles, evaluation prompts and lineage. The training code is in the shared skill `fine-tuning-language-models`, installed globally by APM. `scripts/forge.py` finds it, checks its version and passes Sanctuary's settings.
 
 ## Contents
 - [Prerequisites](#prerequisites) • [Constraints](#constraints) • [Separation of Concerns](#separation-of-concerns) • [Quick Start](#quick-start) • [Workflow](#workflow) • [Verification](#verification) • [References](#references)
@@ -36,7 +36,7 @@ Do not install it into this project or declare it in `apm.yml`: a project copy w
 
 | Concern | Owner |
 |---|---|
-| Corpus builder, persona, `forge_config.yaml`, held-out prompts, model card, lineage | **this skill** |
+| Corpus builder, persona, `forge_config.yaml`, held-out prompts, lineage | **this skill** |
 | Validation, training, merge, GGUF, payloads, Modelfile, CUDA setup, model choice | **`fine-tuning-language-models`** (global) |
 | Colab sessions, vLLM serving, teardown, CCU | **`colab-gpu-offload`** (global) |
 | Hub download/upload, token validation | **`managing-huggingface-assets`** (global) |
@@ -80,4 +80,4 @@ Check [acceptance-criteria.md](references/acceptance-criteria.md) before declari
 - [model-specifications.md](references/model-specifications.md): chat template, system prompts, inference parameters, v1.0 coordinates.
 - [huggingface-integration.md](references/huggingface-integration.md): Hub transfers.
 - [acceptance-criteria.md](references/acceptance-criteria.md): verification gates.
-- History: v1.0 (Qwen2-7B, Oct 2025) is in `ARCHIVE/forge/whole_genome_crucible/`.
+- History: v1.0 (Qwen2-7B, Oct 2025), with its model cards and Modelfile, is in `ARCHIVE/forge/whole_genome_crucible/`.

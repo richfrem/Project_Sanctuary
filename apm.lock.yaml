@@ -56,16 +56,11 @@ dependencies:
   - .agents/skills/evaluating-agent-work/tests/test_usage_probe.py
   - .agents/skills/forging-sovereign-models
   - .agents/skills/forging-sovereign-models/SKILL.md
-  - .agents/skills/forging-sovereign-models/assets/Modelfile.template
   - .agents/skills/forging-sovereign-models/assets/configs/forge_config.yaml
   - .agents/skills/forging-sovereign-models/assets/eval/heldout_prompts.jsonl
-  - .agents/skills/forging-sovereign-models/assets/huggingface/README_GGUF.md
-  - .agents/skills/forging-sovereign-models/assets/huggingface/README_LORA.md
   - .agents/skills/forging-sovereign-models/assets/prompts/modelfile-system.txt
   - .agents/skills/forging-sovereign-models/assets/prompts/training-system.txt
   - .agents/skills/forging-sovereign-models/evals/evals.json
-  - .agents/skills/forging-sovereign-models/evals/results.tsv
-  - .agents/skills/forging-sovereign-models/forging-sovereign-models-flow.mmd
   - .agents/skills/forging-sovereign-models/references/acceptance-criteria.md
   - .agents/skills/forging-sovereign-models/references/huggingface-integration.md
   - .agents/skills/forging-sovereign-models/references/model-specifications.md
@@ -263,16 +258,11 @@ dependencies:
   - .claude/skills/evaluating-agent-work/tests/test_usage_probe.py
   - .claude/skills/forging-sovereign-models
   - .claude/skills/forging-sovereign-models/SKILL.md
-  - .claude/skills/forging-sovereign-models/assets/Modelfile.template
   - .claude/skills/forging-sovereign-models/assets/configs/forge_config.yaml
   - .claude/skills/forging-sovereign-models/assets/eval/heldout_prompts.jsonl
-  - .claude/skills/forging-sovereign-models/assets/huggingface/README_GGUF.md
-  - .claude/skills/forging-sovereign-models/assets/huggingface/README_LORA.md
   - .claude/skills/forging-sovereign-models/assets/prompts/modelfile-system.txt
   - .claude/skills/forging-sovereign-models/assets/prompts/training-system.txt
   - .claude/skills/forging-sovereign-models/evals/evals.json
-  - .claude/skills/forging-sovereign-models/evals/results.tsv
-  - .claude/skills/forging-sovereign-models/forging-sovereign-models-flow.mmd
   - .claude/skills/forging-sovereign-models/references/acceptance-criteria.md
   - .claude/skills/forging-sovereign-models/references/huggingface-integration.md
   - .claude/skills/forging-sovereign-models/references/model-specifications.md
@@ -482,17 +472,12 @@ dependencies:
     .agents/skills/evaluating-agent-work/tests/test_pre_migration_goldens.py: sha256:fce767a7b73601d09a7d3de696cfad74132f8aa1018e5546af1255a6221308f8
     .agents/skills/evaluating-agent-work/tests/test_shared_adapter.py: sha256:724aa65f66b65c6ea6164b53be98704f5ddc6af2a8a34fad342ddc892ba794eb
     .agents/skills/evaluating-agent-work/tests/test_usage_probe.py: sha256:8369fe1b60fffe22917565e935635e53592ed9be367eae64623dff7ea507a907
-    .agents/skills/forging-sovereign-models/SKILL.md: sha256:abc29392b84b4263d6ba63e10cce574e08c6bcea6b354d5676540443a5ffabc3
-    .agents/skills/forging-sovereign-models/assets/Modelfile.template: sha256:1bc6690cce7a1f34fccbecd344128ac2dfbddea73e1725998e5909303e51478a
+    .agents/skills/forging-sovereign-models/SKILL.md: sha256:1e6c1ca4774f1863a8e3f28941a6752b3b2fa748239c3e49c3fa763f2311acdc
     .agents/skills/forging-sovereign-models/assets/configs/forge_config.yaml: sha256:d88226b1f1ab406f1843e606760b953dbe55983649a3cfb4f7fad8e4dd0a111b
     .agents/skills/forging-sovereign-models/assets/eval/heldout_prompts.jsonl: sha256:d37373e127e90a65048b7ad21eb4e3c5c7f8c584701cbc88ddf4809a74820c6d
-    .agents/skills/forging-sovereign-models/assets/huggingface/README_GGUF.md: sha256:de7c6ef2be61658af029ec30ad3e98eeec37e648f2abd1fe7a257fbe0affd22a
-    .agents/skills/forging-sovereign-models/assets/huggingface/README_LORA.md: sha256:75674af52dd6bd3df09529083a7db61a283f10a7ed1f9fa78bb78ec95af96d4b
     .agents/skills/forging-sovereign-models/assets/prompts/modelfile-system.txt: sha256:5661064e004a0b5dd929466282bee4b5c11f490ba3cbd14a8c33bab164f047cf
     .agents/skills/forging-sovereign-models/assets/prompts/training-system.txt: sha256:28ae80667f24d1361fcb8c547b8f322f7f10d9b79d51311bb3dd850e3f234494
     .agents/skills/forging-sovereign-models/evals/evals.json: sha256:9c62a346e8ac5824116809026736a7b222ceac3183fb1a5030351f099e9c1a83
-    .agents/skills/forging-sovereign-models/evals/results.tsv: sha256:ed4818ce227f7307635c6dd07e69808844609664e931f06d3f536f82c3789415
-    .agents/skills/forging-sovereign-models/forging-sovereign-models-flow.mmd: sha256:feb5b3ec6bb6a15331c343022e0d102b06bf56b6e69d2f15af55fea8cf743c2a
     .agents/skills/forging-sovereign-models/references/acceptance-criteria.md: sha256:c4934985f2a9e0b793f73497acd1836e1357caa41609ec018908f5eec540b2c9
     .agents/skills/forging-sovereign-models/references/huggingface-integration.md: sha256:7a18381254d395f1d4af2878ad4ac6d2c485c80280acc84fda911fce1bb2f839
     .agents/skills/forging-sovereign-models/references/model-specifications.md: sha256:b0f9957172ff10747d13ccc08a2d28fcd28c3149dec305e0feafc34471a61802
@@ -680,17 +665,12 @@ dependencies:
     .claude/skills/evaluating-agent-work/tests/test_pre_migration_goldens.py: sha256:fce767a7b73601d09a7d3de696cfad74132f8aa1018e5546af1255a6221308f8
     .claude/skills/evaluating-agent-work/tests/test_shared_adapter.py: sha256:724aa65f66b65c6ea6164b53be98704f5ddc6af2a8a34fad342ddc892ba794eb
     .claude/skills/evaluating-agent-work/tests/test_usage_probe.py: sha256:8369fe1b60fffe22917565e935635e53592ed9be367eae64623dff7ea507a907
-    .claude/skills/forging-sovereign-models/SKILL.md: sha256:abc29392b84b4263d6ba63e10cce574e08c6bcea6b354d5676540443a5ffabc3
-    .claude/skills/forging-sovereign-models/assets/Modelfile.template: sha256:1bc6690cce7a1f34fccbecd344128ac2dfbddea73e1725998e5909303e51478a
+    .claude/skills/forging-sovereign-models/SKILL.md: sha256:1e6c1ca4774f1863a8e3f28941a6752b3b2fa748239c3e49c3fa763f2311acdc
     .claude/skills/forging-sovereign-models/assets/configs/forge_config.yaml: sha256:d88226b1f1ab406f1843e606760b953dbe55983649a3cfb4f7fad8e4dd0a111b
     .claude/skills/forging-sovereign-models/assets/eval/heldout_prompts.jsonl: sha256:d37373e127e90a65048b7ad21eb4e3c5c7f8c584701cbc88ddf4809a74820c6d
-    .claude/skills/forging-sovereign-models/assets/huggingface/README_GGUF.md: sha256:de7c6ef2be61658af029ec30ad3e98eeec37e648f2abd1fe7a257fbe0affd22a
-    .claude/skills/forging-sovereign-models/assets/huggingface/README_LORA.md: sha256:75674af52dd6bd3df09529083a7db61a283f10a7ed1f9fa78bb78ec95af96d4b
     .claude/skills/forging-sovereign-models/assets/prompts/modelfile-system.txt: sha256:5661064e004a0b5dd929466282bee4b5c11f490ba3cbd14a8c33bab164f047cf
     .claude/skills/forging-sovereign-models/assets/prompts/training-system.txt: sha256:28ae80667f24d1361fcb8c547b8f322f7f10d9b79d51311bb3dd850e3f234494
     .claude/skills/forging-sovereign-models/evals/evals.json: sha256:9c62a346e8ac5824116809026736a7b222ceac3183fb1a5030351f099e9c1a83
-    .claude/skills/forging-sovereign-models/evals/results.tsv: sha256:ed4818ce227f7307635c6dd07e69808844609664e931f06d3f536f82c3789415
-    .claude/skills/forging-sovereign-models/forging-sovereign-models-flow.mmd: sha256:feb5b3ec6bb6a15331c343022e0d102b06bf56b6e69d2f15af55fea8cf743c2a
     .claude/skills/forging-sovereign-models/references/acceptance-criteria.md: sha256:c4934985f2a9e0b793f73497acd1836e1357caa41609ec018908f5eec540b2c9
     .claude/skills/forging-sovereign-models/references/huggingface-integration.md: sha256:7a18381254d395f1d4af2878ad4ac6d2c485c80280acc84fda911fce1bb2f839
     .claude/skills/forging-sovereign-models/references/model-specifications.md: sha256:b0f9957172ff10747d13ccc08a2d28fcd28c3149dec305e0feafc34471a61802
@@ -854,7 +834,7 @@ dependencies:
     .github/hooks/scripts/sanctuary-core/.apm/hooks/tests/test_session_start_output.py: sha256:2554afaf6ccbadb2284211290e76b594f9d535fd597d59ea5105ff763c96c695
   source: local
   local_path: ./plugins/sanctuary-core
-  content_hash: sha256:11ad4a968256de942e1367d1cccfa64de60a738c63302a1a4c3411ae0df2688a
+  content_hash: sha256:48d4116f6f08d61fe67a4579da7ee4bd92227b84b76a6f016e6defb21e9c10c6
   declared_license: MIT
 deployments:
 - kind: project-relative
@@ -1261,16 +1241,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:abc29392b84b4263d6ba63e10cce574e08c6bcea6b354d5676540443a5ffabc3
-- kind: project-relative
-  target: antigravity
-  value: .agents/skills/forging-sovereign-models/assets/Modelfile.template
-  runtime: null
-  scope: project
-  owners:
-  - ./plugins/sanctuary-core
-  active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:1bc6690cce7a1f34fccbecd344128ac2dfbddea73e1725998e5909303e51478a
+  content_hash: sha256:1e6c1ca4774f1863a8e3f28941a6752b3b2fa748239c3e49c3fa763f2311acdc
 - kind: project-relative
   target: antigravity
   value: .agents/skills/forging-sovereign-models/assets/configs/forge_config.yaml
@@ -1289,24 +1260,6 @@ deployments:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
   content_hash: sha256:d37373e127e90a65048b7ad21eb4e3c5c7f8c584701cbc88ddf4809a74820c6d
-- kind: project-relative
-  target: antigravity
-  value: .agents/skills/forging-sovereign-models/assets/huggingface/README_GGUF.md
-  runtime: null
-  scope: project
-  owners:
-  - ./plugins/sanctuary-core
-  active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:de7c6ef2be61658af029ec30ad3e98eeec37e648f2abd1fe7a257fbe0affd22a
-- kind: project-relative
-  target: antigravity
-  value: .agents/skills/forging-sovereign-models/assets/huggingface/README_LORA.md
-  runtime: null
-  scope: project
-  owners:
-  - ./plugins/sanctuary-core
-  active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:75674af52dd6bd3df09529083a7db61a283f10a7ed1f9fa78bb78ec95af96d4b
 - kind: project-relative
   target: antigravity
   value: .agents/skills/forging-sovereign-models/assets/prompts/modelfile-system.txt
@@ -1334,24 +1287,6 @@ deployments:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
   content_hash: sha256:9c62a346e8ac5824116809026736a7b222ceac3183fb1a5030351f099e9c1a83
-- kind: project-relative
-  target: antigravity
-  value: .agents/skills/forging-sovereign-models/evals/results.tsv
-  runtime: null
-  scope: project
-  owners:
-  - ./plugins/sanctuary-core
-  active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:ed4818ce227f7307635c6dd07e69808844609664e931f06d3f536f82c3789415
-- kind: project-relative
-  target: antigravity
-  value: .agents/skills/forging-sovereign-models/forging-sovereign-models-flow.mmd
-  runtime: null
-  scope: project
-  owners:
-  - ./plugins/sanctuary-core
-  active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:feb5b3ec6bb6a15331c343022e0d102b06bf56b6e69d2f15af55fea8cf743c2a
 - kind: project-relative
   target: antigravity
   value: .agents/skills/forging-sovereign-models/references/acceptance-criteria.md
@@ -3124,16 +3059,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:abc29392b84b4263d6ba63e10cce574e08c6bcea6b354d5676540443a5ffabc3
-- kind: project-relative
-  target: claude
-  value: .claude/skills/forging-sovereign-models/assets/Modelfile.template
-  runtime: null
-  scope: project
-  owners:
-  - ./plugins/sanctuary-core
-  active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:1bc6690cce7a1f34fccbecd344128ac2dfbddea73e1725998e5909303e51478a
+  content_hash: sha256:1e6c1ca4774f1863a8e3f28941a6752b3b2fa748239c3e49c3fa763f2311acdc
 - kind: project-relative
   target: claude
   value: .claude/skills/forging-sovereign-models/assets/configs/forge_config.yaml
@@ -3152,24 +3078,6 @@ deployments:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
   content_hash: sha256:d37373e127e90a65048b7ad21eb4e3c5c7f8c584701cbc88ddf4809a74820c6d
-- kind: project-relative
-  target: claude
-  value: .claude/skills/forging-sovereign-models/assets/huggingface/README_GGUF.md
-  runtime: null
-  scope: project
-  owners:
-  - ./plugins/sanctuary-core
-  active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:de7c6ef2be61658af029ec30ad3e98eeec37e648f2abd1fe7a257fbe0affd22a
-- kind: project-relative
-  target: claude
-  value: .claude/skills/forging-sovereign-models/assets/huggingface/README_LORA.md
-  runtime: null
-  scope: project
-  owners:
-  - ./plugins/sanctuary-core
-  active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:75674af52dd6bd3df09529083a7db61a283f10a7ed1f9fa78bb78ec95af96d4b
 - kind: project-relative
   target: claude
   value: .claude/skills/forging-sovereign-models/assets/prompts/modelfile-system.txt
@@ -3197,24 +3105,6 @@ deployments:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
   content_hash: sha256:9c62a346e8ac5824116809026736a7b222ceac3183fb1a5030351f099e9c1a83
-- kind: project-relative
-  target: claude
-  value: .claude/skills/forging-sovereign-models/evals/results.tsv
-  runtime: null
-  scope: project
-  owners:
-  - ./plugins/sanctuary-core
-  active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:ed4818ce227f7307635c6dd07e69808844609664e931f06d3f536f82c3789415
-- kind: project-relative
-  target: claude
-  value: .claude/skills/forging-sovereign-models/forging-sovereign-models-flow.mmd
-  runtime: null
-  scope: project
-  owners:
-  - ./plugins/sanctuary-core
-  active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:feb5b3ec6bb6a15331c343022e0d102b06bf56b6e69d2f15af55fea8cf743c2a
 - kind: project-relative
   target: claude
   value: .claude/skills/forging-sovereign-models/references/acceptance-criteria.md
