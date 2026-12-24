@@ -152,7 +152,7 @@ Project Sanctuary implements a zero-dependency, filesystem-native 3-layer sovere
 ```
 
 ### The Bootstrapping Sequence
-1. **Instruction Ingestion**: The agent starts by reading [`AGENTS.md`](file:///Users/richardfremmerlid/Projects/Project_Sanctuary/AGENTS.md) (or human entry via `START_HERE.md`), loading core invariants and human gate requirements.
+1. **Instruction Ingestion**: The agent starts by reading [`AGENTS.md`](AGENTS.md) (or human entry via `START_HERE.md`), loading core invariants and human gate requirements.
 2. **Dynamic Holistic Wakeup**: The agent invokes `python3 plugins/sanctuary-core/.apm/skills/operating-sanctuary-guardian/scripts/guardian_wakeup.py --mode HOLISTIC`. This runs in sub-4ms, aggregates Layer 1 context (`context/soul.md`, `context/memory.md`, `context/user.md`), and compiles the hot `.agent/learning/guardian_boot_digest.md`.
 3. **Progressive Disclosure**: When querying project knowledge, agents invoke `managing-sovereign-memory/scripts/disclose.py`:
    - **Tier 1 (Index / Overview)**: Top-level table of contents and concept map (~500 tokens).

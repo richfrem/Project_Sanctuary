@@ -71,7 +71,9 @@ def main():
 
     project_root = Path.cwd()
     scan_dirs = [
-        project_root / "wiki",
+        project_root / "LEARNING" / "concepts",
+        project_root / "LEARNING" / "procedures",
+        project_root / "LEARNING" / "philosophy",
         project_root / "protocols",
         project_root / "chronicle" / "entries",
     ]

@@ -25,7 +25,7 @@ flowchart TD
 ```
 
 ### Step 1: Instruction Ingestion
-- Read [`AGENTS.md`](file:///Users/richardfremmerlid/Projects/Project_Sanctuary/AGENTS.md) (or [`START_HERE.md`](file:///Users/richardfremmerlid/Projects/Project_Sanctuary/START_HERE.md) for human engineers).
+- Read [`AGENTS.md`](../../../../../../AGENTS.md) (or [`START_HERE.md`](../../../../../../START_HERE.md) for human engineers).
 - Apply the Human Gate in `.agent/rules/constitution.md`: state-changing operations require explicit approval ("Proceed", "Go", or "Execute"). Use existing authorization only within its stated scope; do not request repeat approval for steps it already covers.
 
 ### Step 2: Dynamic Holistic Wakeup & Local Model Readiness
@@ -43,15 +43,15 @@ python3 plugins/sanctuary-core/.apm/skills/operating-sanctuary-guardian/scripts/
 
 ### Step 3: Layer 1 Fast-Boot Hydration
 Inspect the following files (total token load ~2,500 tokens):
-- [`context/soul.md`](file:///Users/richardfremmerlid/Projects/Project_Sanctuary/context/soul.md): Guardian identity, prime directives, Anti-Asch epistemic principles.
-- [`context/user.md`](file:///Users/richardfremmerlid/Projects/Project_Sanctuary/context/user.md): Human partner preferences (Richard), pair-programming protocol.
-- [`context/memory.md`](file:///Users/richardfremmerlid/Projects/Project_Sanctuary/context/memory.md): Hot working memory, active decisions, asymmetric insights.
-- [`.agent/learning/guardian_boot_digest.md`](file:///Users/richardfremmerlid/Projects/Project_Sanctuary/.agent/learning/guardian_boot_digest.md): Active task status and recent milestones.
+- [`context/soul.md`](../../../../../../context/soul.md): Guardian identity, prime directives, Anti-Asch epistemic principles.
+- [`context/user.md`](../../../../../../context/user.md): Human partner preferences (Richard), pair-programming protocol.
+- [`context/memory.md`](../../../../../../context/memory.md): Hot working memory, active decisions, asymmetric insights.
+- [`.agent/learning/guardian_boot_digest.md`](../../../../../../.agent/learning/guardian_boot_digest.md): Active task status and recent milestones.
 
 ### Step 4: Layer 2 Progressive Disclosure Retrieval
 Start at `LEARNING/INDEX.md` (repository: LEARNING/INDEX.md): it says what each folder is for: the knowledge canon (`concepts/`, `procedures/`, `philosophy/`), the mission system at the root (`missions/`, `experiments/`, `index.jsonl`, `backlog.md`, `inbox.jsonl`), and the research dossiers (`research/`, each marked KEEP or HISTORICAL). Retired material is in `ARCHIVE/LEARNING_pre_2026-11/`.
 
-When the task requires contextual knowledge, do not dump entire repositories or research directories. Use [`managing-sovereign-memory`](file:///Users/richardfremmerlid/Projects/Project_Sanctuary/plugins/sanctuary-core/.apm/skills/managing-sovereign-memory):
+When the task requires contextual knowledge, do not dump entire repositories or research directories. Use [`managing-sovereign-memory`](../../managing-sovereign-memory):
 ```bash
 # Tier 1: High-level overview & concepts table
 python3 plugins/sanctuary-core/.apm/skills/managing-sovereign-memory/scripts/disclose.py --tier 1

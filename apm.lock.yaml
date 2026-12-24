@@ -483,7 +483,7 @@ dependencies:
     .agents/skills/forging-sovereign-models/references/model-specifications.md: sha256:b0f9957172ff10747d13ccc08a2d28fcd28c3149dec305e0feafc34471a61802
     .agents/skills/forging-sovereign-models/references/training-runbook.md: sha256:99d6ec1c688500eb6607b7b56ef72ff1f22edb3b772c769585bec600347bfa1e
     .agents/skills/forging-sovereign-models/scripts/forge.py: sha256:98c1832f8c7cb8b65ae5241036a3eb34935fffff701559a7e2b4f3ac3a0de3fe
-    .agents/skills/forging-sovereign-models/scripts/forge_dataset_builder.py: sha256:4b0bf2a59a638b2a6e7aa9a15c1a4d7eba1a005b3a7a8700a5fd2fd540e76b7d
+    .agents/skills/forging-sovereign-models/scripts/forge_dataset_builder.py: sha256:18536331d2ac688fcc715176bcc257e2435c460426212cf38eaceb80a2a6ba4d
     .agents/skills/forging-sovereign-models/tests/test_forge.py: sha256:b602a5fcb0970d68a0c7e26175276548fcba98c273c720bd7cf8c0265167d9e7
     .agents/skills/managing-chronicles/SKILL.md: sha256:30f7fe2a94a291a18afe7596c8aee895ce1ff5fa045b3cbe8aff4e8f41997474
     .agents/skills/managing-chronicles/evals/evals.json: sha256:6b99c27aa3f490b95d548fd3e89dcadc6ff3c782fc2bb93f662805b8890a641e
@@ -519,8 +519,8 @@ dependencies:
     .agents/skills/managing-sovereign-memory/scripts/validate_missions.py: sha256:0872535ffa7286ed04d0c78b8a918627566bd31ac71a8967d311e584f2a06778
     .agents/skills/managing-sovereign-memory/tests/test_audit_decay.py: sha256:9d492382488ce4ef5d546e4ed6d9497d5fa5c24c7efe7eeb0dc9337fcbb7b60e
     .agents/skills/managing-sovereign-memory/tests/test_backlog_manager.py: sha256:2e623f19660f2a7d598eac4cab913ea2cf0034690675ed0d8212474f99e5f50f
-    .agents/skills/managing-sovereign-memory/tests/test_learning_index.py: sha256:ba683fec5a576731221f14b5570ca41b789a4f584ceebc82519a040a514bd045
-    .agents/skills/managing-sovereign-memory/tests/test_mission_paths.py: sha256:610c25bc13f7353f88894f91ac840e7ee36ad1be23310bc00a22220b8993fc18
+    .agents/skills/managing-sovereign-memory/tests/test_learning_index.py: sha256:2adea89fcb1ab0e23e9320308c497eb7e8ff30225743215ba1fb370b39326f78
+    .agents/skills/managing-sovereign-memory/tests/test_mission_paths.py: sha256:97c51ba1c986f765790c8035afdb590709b6d3bee083fdb46f100cb4437fd7f0
     .agents/skills/managing-sovereign-memory/tests/test_sovereign_memory.py: sha256:54e00dc28975a040d8520393f90b4d954b047a5315c0348fc58e0d181feb65be
     .agents/skills/managing-sovereign-memory/tests/test_validate_missions.py: sha256:662ef1914490405be782d00fad37ced2476df7b92c00b6c52f19a487c5c6d5b4
     .agents/skills/managing-sovereign-memory/tests/test_validate_missions_mutations.py: sha256:04f8e26338f40b23935dff13640fae197d0ef85405c39e6b28b14e4b433b9cea
@@ -554,7 +554,7 @@ dependencies:
     .agents/skills/operating-sanctuary-guardian/references/acceptance-criteria.md: sha256:a27b49fad29ae6249cb0a9f2ff0cd6dae07d63896485ffe32367331df8dff240
     .agents/skills/operating-sanctuary-guardian/references/adaptive-interruption-policy.md: sha256:776141a0d9ae6093c5b31dea62086e169edefc762f3a164c823824bbbf26b2f6
     .agents/skills/operating-sanctuary-guardian/references/backend-headroom-and-usage-snapshots.md: sha256:4601e092bd2e81cde366552f2fbd003be2efec195f6fdac3d64cd19da0db8471
-    .agents/skills/operating-sanctuary-guardian/references/bootstrapping.md: sha256:f322a3a1c783d8aeab94ad21488888cd71b89fd574b9f8c5a9fa469aaf480d09
+    .agents/skills/operating-sanctuary-guardian/references/bootstrapping.md: sha256:44e5f3f092788ae298e8def11bba0d67a447eab56aef67707a16545081f9d004
     .agents/skills/operating-sanctuary-guardian/references/cognitive-primer.md: sha256:679fdf11ac9a82be98f50549ceb3aa14ddf398d23c2ffb778f6918d2d49a4ba9
     .agents/skills/operating-sanctuary-guardian/references/integrations/memory-stack.md: sha256:a2b673c119a22c9ce143b5fe83efdd1e78105051384461bf5d5d7c72a2527f84
     .agents/skills/operating-sanctuary-guardian/references/integrations/obsidian-vault.md: sha256:151cf5ef77aad5ff74e408da7b41554ae3b1ecd01afba0d1ec984559b5bd02a6
@@ -579,7 +579,7 @@ dependencies:
     .agents/skills/operating-sanctuary-guardian/scripts/forge_soul.py: sha256:30976ad8ec3929432b058c96065cfa33f4cd6fc9d32aac8bd174a86a9df04a6f
     .agents/skills/operating-sanctuary-guardian/scripts/guardian_wakeup.py: sha256:93d9db03a427c9108641cd6fa7bb0742c8168cd5e033a937f102cd3b17691b29
     .agents/skills/operating-sanctuary-guardian/scripts/impact.py: sha256:37cba9210c31e4158c619f8060819ee673b56b1c915bfd02be2cd52bb2a75e7d
-    .agents/skills/operating-sanctuary-guardian/scripts/learning_debrief.py: sha256:26e9f8ec164aa6514536236cbd10e70d48cb3ba855ab88527618ba1382d6ba8c
+    .agents/skills/operating-sanctuary-guardian/scripts/learning_debrief.py: sha256:7c50231ce9567909b168e118eae96eaa1b88ed4b89a683b02b06c0d577e000e7
     .agents/skills/operating-sanctuary-guardian/scripts/local_agent_loop.py: sha256:4b9eddb270fa97d104834465c4720647f6b89c9b125dd10b7714e73342ac862a
     .agents/skills/operating-sanctuary-guardian/scripts/manage_coordination.py: sha256:d23f9ec4437ac54672260c3036ce825a42f5f7fb3b01f0e369b43c527e7d2912
     .agents/skills/operating-sanctuary-guardian/scripts/merge_prep.py: sha256:d74213602f8fdf859d73cb028d06e93cb417e1e9d5786e411994aeccb22deb67
@@ -608,7 +608,7 @@ dependencies:
     .agents/skills/operating-sanctuary-guardian/tests/test_usage_hook.py: sha256:b769881cb2c3323e66a3fad7a9583fb3ac09b394abc011e21168fe2938df80c0
     .agents/skills/operating-sanctuary-guardian/tests/test_wakeup_installed.py: sha256:e9cf804507f0cd370612e3acce328e7525aa6003b419714734d5b1e83ff4dbb4
     .agents/skills/operating-sanctuary-guardian/tests/test_wakeup_missions.py: sha256:20057c6834f7f4c33a9c9201faddcdc783305c9d854394546d3594dc1252252c
-    .agents/skills/preserving-soul-traces/SKILL.md: sha256:b51ae9b5c683062f21912fec4c0dcb20d9b1d7ae0166efeb75b59e79d5daa9a9
+    .agents/skills/preserving-soul-traces/SKILL.md: sha256:22776f0bdae2c183cf92efd59ded80b74f92de2a94900cf5dc8c0906e0e97e3f
     .agents/skills/preserving-soul-traces/evals/evals.json: sha256:518ef4a1687e0587bf067104e99ad15d5bcdf18c4277be6ac84990f44c0488c7
     .agents/skills/preserving-soul-traces/references/acceptance-criteria.md: sha256:c401e444f0f37a8c5cfc888e989be6e51a7a5b0e6fc155cc90c23e5767751df4
     .agents/skills/preserving-soul-traces/references/coverage-policy.json: sha256:909b1cf3fa6f285a1db689b75e830806c6fbb82fd6ba1350341f6f0743d5c123
@@ -619,7 +619,7 @@ dependencies:
     .agents/skills/preserving-soul-traces/scripts/preservation_workflow.py: sha256:65f3cfabe2e1b2328da24e9df6a751fb5372c0950e3eae02a17c35d3c25dffb7
     .agents/skills/preserving-soul-traces/scripts/soul_coverage.py: sha256:f33b57e06797db5f612a2310d9e025eea53b1af03dd89679416aab7c8e5031fd
     .agents/skills/preserving-soul-traces/scripts/sync_soul_dataset.py: sha256:d961884fbe5ba50954d255ff2b1e968df18ee895852d7d0eefa203ccd5cb08d0
-    .agents/skills/preserving-soul-traces/scripts/trace_extractor.py: sha256:2374c3cabb361ace36c4abe691d4918b19927efe9df98ab34369557fff3da038
+    .agents/skills/preserving-soul-traces/scripts/trace_extractor.py: sha256:92893387eef13f8145867b185914c9819d0f72bd26f70dcf06984e9dd0aa2f94
     .agents/skills/preserving-soul-traces/tests/test_preservation_workflow.py: sha256:bd8cc11a020a8e92f11ca2fc71764cdf44d40b6d618f8c19dd0d9459040ce4c7
     .agents/skills/preserving-soul-traces/tests/test_soul_coverage.py: sha256:62e3f3700b6edb599f028e5537b0b88ec3ad97bc1e1623eb1046e07d8ae9f701
     .agents/skills/preserving-soul-traces/tests/test_startup_readonly.py: sha256:f1871c4ceb4eaa6906cfe17613ae3b13e850b923d6b5a616e43e39f5fe121e4b
@@ -676,7 +676,7 @@ dependencies:
     .claude/skills/forging-sovereign-models/references/model-specifications.md: sha256:b0f9957172ff10747d13ccc08a2d28fcd28c3149dec305e0feafc34471a61802
     .claude/skills/forging-sovereign-models/references/training-runbook.md: sha256:99d6ec1c688500eb6607b7b56ef72ff1f22edb3b772c769585bec600347bfa1e
     .claude/skills/forging-sovereign-models/scripts/forge.py: sha256:98c1832f8c7cb8b65ae5241036a3eb34935fffff701559a7e2b4f3ac3a0de3fe
-    .claude/skills/forging-sovereign-models/scripts/forge_dataset_builder.py: sha256:4b0bf2a59a638b2a6e7aa9a15c1a4d7eba1a005b3a7a8700a5fd2fd540e76b7d
+    .claude/skills/forging-sovereign-models/scripts/forge_dataset_builder.py: sha256:18536331d2ac688fcc715176bcc257e2435c460426212cf38eaceb80a2a6ba4d
     .claude/skills/forging-sovereign-models/tests/test_forge.py: sha256:b602a5fcb0970d68a0c7e26175276548fcba98c273c720bd7cf8c0265167d9e7
     .claude/skills/managing-chronicles/SKILL.md: sha256:30f7fe2a94a291a18afe7596c8aee895ce1ff5fa045b3cbe8aff4e8f41997474
     .claude/skills/managing-chronicles/evals/evals.json: sha256:6b99c27aa3f490b95d548fd3e89dcadc6ff3c782fc2bb93f662805b8890a641e
@@ -712,8 +712,8 @@ dependencies:
     .claude/skills/managing-sovereign-memory/scripts/validate_missions.py: sha256:0872535ffa7286ed04d0c78b8a918627566bd31ac71a8967d311e584f2a06778
     .claude/skills/managing-sovereign-memory/tests/test_audit_decay.py: sha256:9d492382488ce4ef5d546e4ed6d9497d5fa5c24c7efe7eeb0dc9337fcbb7b60e
     .claude/skills/managing-sovereign-memory/tests/test_backlog_manager.py: sha256:2e623f19660f2a7d598eac4cab913ea2cf0034690675ed0d8212474f99e5f50f
-    .claude/skills/managing-sovereign-memory/tests/test_learning_index.py: sha256:ba683fec5a576731221f14b5570ca41b789a4f584ceebc82519a040a514bd045
-    .claude/skills/managing-sovereign-memory/tests/test_mission_paths.py: sha256:610c25bc13f7353f88894f91ac840e7ee36ad1be23310bc00a22220b8993fc18
+    .claude/skills/managing-sovereign-memory/tests/test_learning_index.py: sha256:2adea89fcb1ab0e23e9320308c497eb7e8ff30225743215ba1fb370b39326f78
+    .claude/skills/managing-sovereign-memory/tests/test_mission_paths.py: sha256:97c51ba1c986f765790c8035afdb590709b6d3bee083fdb46f100cb4437fd7f0
     .claude/skills/managing-sovereign-memory/tests/test_sovereign_memory.py: sha256:54e00dc28975a040d8520393f90b4d954b047a5315c0348fc58e0d181feb65be
     .claude/skills/managing-sovereign-memory/tests/test_validate_missions.py: sha256:662ef1914490405be782d00fad37ced2476df7b92c00b6c52f19a487c5c6d5b4
     .claude/skills/managing-sovereign-memory/tests/test_validate_missions_mutations.py: sha256:04f8e26338f40b23935dff13640fae197d0ef85405c39e6b28b14e4b433b9cea
@@ -747,7 +747,7 @@ dependencies:
     .claude/skills/operating-sanctuary-guardian/references/acceptance-criteria.md: sha256:a27b49fad29ae6249cb0a9f2ff0cd6dae07d63896485ffe32367331df8dff240
     .claude/skills/operating-sanctuary-guardian/references/adaptive-interruption-policy.md: sha256:776141a0d9ae6093c5b31dea62086e169edefc762f3a164c823824bbbf26b2f6
     .claude/skills/operating-sanctuary-guardian/references/backend-headroom-and-usage-snapshots.md: sha256:4601e092bd2e81cde366552f2fbd003be2efec195f6fdac3d64cd19da0db8471
-    .claude/skills/operating-sanctuary-guardian/references/bootstrapping.md: sha256:f322a3a1c783d8aeab94ad21488888cd71b89fd574b9f8c5a9fa469aaf480d09
+    .claude/skills/operating-sanctuary-guardian/references/bootstrapping.md: sha256:44e5f3f092788ae298e8def11bba0d67a447eab56aef67707a16545081f9d004
     .claude/skills/operating-sanctuary-guardian/references/cognitive-primer.md: sha256:679fdf11ac9a82be98f50549ceb3aa14ddf398d23c2ffb778f6918d2d49a4ba9
     .claude/skills/operating-sanctuary-guardian/references/integrations/memory-stack.md: sha256:a2b673c119a22c9ce143b5fe83efdd1e78105051384461bf5d5d7c72a2527f84
     .claude/skills/operating-sanctuary-guardian/references/integrations/obsidian-vault.md: sha256:151cf5ef77aad5ff74e408da7b41554ae3b1ecd01afba0d1ec984559b5bd02a6
@@ -772,7 +772,7 @@ dependencies:
     .claude/skills/operating-sanctuary-guardian/scripts/forge_soul.py: sha256:30976ad8ec3929432b058c96065cfa33f4cd6fc9d32aac8bd174a86a9df04a6f
     .claude/skills/operating-sanctuary-guardian/scripts/guardian_wakeup.py: sha256:93d9db03a427c9108641cd6fa7bb0742c8168cd5e033a937f102cd3b17691b29
     .claude/skills/operating-sanctuary-guardian/scripts/impact.py: sha256:37cba9210c31e4158c619f8060819ee673b56b1c915bfd02be2cd52bb2a75e7d
-    .claude/skills/operating-sanctuary-guardian/scripts/learning_debrief.py: sha256:26e9f8ec164aa6514536236cbd10e70d48cb3ba855ab88527618ba1382d6ba8c
+    .claude/skills/operating-sanctuary-guardian/scripts/learning_debrief.py: sha256:7c50231ce9567909b168e118eae96eaa1b88ed4b89a683b02b06c0d577e000e7
     .claude/skills/operating-sanctuary-guardian/scripts/local_agent_loop.py: sha256:4b9eddb270fa97d104834465c4720647f6b89c9b125dd10b7714e73342ac862a
     .claude/skills/operating-sanctuary-guardian/scripts/manage_coordination.py: sha256:d23f9ec4437ac54672260c3036ce825a42f5f7fb3b01f0e369b43c527e7d2912
     .claude/skills/operating-sanctuary-guardian/scripts/merge_prep.py: sha256:d74213602f8fdf859d73cb028d06e93cb417e1e9d5786e411994aeccb22deb67
@@ -801,7 +801,7 @@ dependencies:
     .claude/skills/operating-sanctuary-guardian/tests/test_usage_hook.py: sha256:b769881cb2c3323e66a3fad7a9583fb3ac09b394abc011e21168fe2938df80c0
     .claude/skills/operating-sanctuary-guardian/tests/test_wakeup_installed.py: sha256:e9cf804507f0cd370612e3acce328e7525aa6003b419714734d5b1e83ff4dbb4
     .claude/skills/operating-sanctuary-guardian/tests/test_wakeup_missions.py: sha256:20057c6834f7f4c33a9c9201faddcdc783305c9d854394546d3594dc1252252c
-    .claude/skills/preserving-soul-traces/SKILL.md: sha256:b51ae9b5c683062f21912fec4c0dcb20d9b1d7ae0166efeb75b59e79d5daa9a9
+    .claude/skills/preserving-soul-traces/SKILL.md: sha256:22776f0bdae2c183cf92efd59ded80b74f92de2a94900cf5dc8c0906e0e97e3f
     .claude/skills/preserving-soul-traces/evals/evals.json: sha256:518ef4a1687e0587bf067104e99ad15d5bcdf18c4277be6ac84990f44c0488c7
     .claude/skills/preserving-soul-traces/references/acceptance-criteria.md: sha256:c401e444f0f37a8c5cfc888e989be6e51a7a5b0e6fc155cc90c23e5767751df4
     .claude/skills/preserving-soul-traces/references/coverage-policy.json: sha256:909b1cf3fa6f285a1db689b75e830806c6fbb82fd6ba1350341f6f0743d5c123
@@ -812,7 +812,7 @@ dependencies:
     .claude/skills/preserving-soul-traces/scripts/preservation_workflow.py: sha256:65f3cfabe2e1b2328da24e9df6a751fb5372c0950e3eae02a17c35d3c25dffb7
     .claude/skills/preserving-soul-traces/scripts/soul_coverage.py: sha256:f33b57e06797db5f612a2310d9e025eea53b1af03dd89679416aab7c8e5031fd
     .claude/skills/preserving-soul-traces/scripts/sync_soul_dataset.py: sha256:d961884fbe5ba50954d255ff2b1e968df18ee895852d7d0eefa203ccd5cb08d0
-    .claude/skills/preserving-soul-traces/scripts/trace_extractor.py: sha256:2374c3cabb361ace36c4abe691d4918b19927efe9df98ab34369557fff3da038
+    .claude/skills/preserving-soul-traces/scripts/trace_extractor.py: sha256:92893387eef13f8145867b185914c9819d0f72bd26f70dcf06984e9dd0aa2f94
     .claude/skills/preserving-soul-traces/tests/test_preservation_workflow.py: sha256:bd8cc11a020a8e92f11ca2fc71764cdf44d40b6d618f8c19dd0d9459040ce4c7
     .claude/skills/preserving-soul-traces/tests/test_soul_coverage.py: sha256:62e3f3700b6edb599f028e5537b0b88ec3ad97bc1e1623eb1046e07d8ae9f701
     .claude/skills/preserving-soul-traces/tests/test_startup_readonly.py: sha256:f1871c4ceb4eaa6906cfe17613ae3b13e850b923d6b5a616e43e39f5fe121e4b
@@ -834,7 +834,7 @@ dependencies:
     .github/hooks/scripts/sanctuary-core/.apm/hooks/tests/test_session_start_output.py: sha256:2554afaf6ccbadb2284211290e76b594f9d535fd597d59ea5105ff763c96c695
   source: local
   local_path: ./plugins/sanctuary-core
-  content_hash: sha256:48d4116f6f08d61fe67a4579da7ee4bd92227b84b76a6f016e6defb21e9c10c6
+  content_hash: sha256:3b270b9675de8415cad7312bc92d80882bbd78d33a4aeed2c488fde56a2a20ba
   declared_license: MIT
 deployments:
 - kind: project-relative
@@ -1340,7 +1340,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:4b0bf2a59a638b2a6e7aa9a15c1a4d7eba1a005b3a7a8700a5fd2fd540e76b7d
+  content_hash: sha256:18536331d2ac688fcc715176bcc257e2435c460426212cf38eaceb80a2a6ba4d
 - kind: project-relative
   target: antigravity
   value: .agents/skills/forging-sovereign-models/tests/test_forge.py
@@ -1691,7 +1691,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:ba683fec5a576731221f14b5570ca41b789a4f584ceebc82519a040a514bd045
+  content_hash: sha256:2adea89fcb1ab0e23e9320308c497eb7e8ff30225743215ba1fb370b39326f78
 - kind: project-relative
   target: antigravity
   value: .agents/skills/managing-sovereign-memory/tests/test_mission_paths.py
@@ -1700,7 +1700,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:610c25bc13f7353f88894f91ac840e7ee36ad1be23310bc00a22220b8993fc18
+  content_hash: sha256:97c51ba1c986f765790c8035afdb590709b6d3bee083fdb46f100cb4437fd7f0
 - kind: project-relative
   target: antigravity
   value: .agents/skills/managing-sovereign-memory/tests/test_sovereign_memory.py
@@ -2024,7 +2024,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:f322a3a1c783d8aeab94ad21488888cd71b89fd574b9f8c5a9fa469aaf480d09
+  content_hash: sha256:44e5f3f092788ae298e8def11bba0d67a447eab56aef67707a16545081f9d004
 - kind: project-relative
   target: antigravity
   value: .agents/skills/operating-sanctuary-guardian/references/cognitive-primer.md
@@ -2249,7 +2249,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:26e9f8ec164aa6514536236cbd10e70d48cb3ba855ab88527618ba1382d6ba8c
+  content_hash: sha256:7c50231ce9567909b168e118eae96eaa1b88ed4b89a683b02b06c0d577e000e7
 - kind: project-relative
   target: antigravity
   value: .agents/skills/operating-sanctuary-guardian/scripts/local_agent_loop.py
@@ -2519,7 +2519,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:b51ae9b5c683062f21912fec4c0dcb20d9b1d7ae0166efeb75b59e79d5daa9a9
+  content_hash: sha256:22776f0bdae2c183cf92efd59ded80b74f92de2a94900cf5dc8c0906e0e97e3f
 - kind: project-relative
   target: antigravity
   value: .agents/skills/preserving-soul-traces/evals/evals.json
@@ -2618,7 +2618,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:2374c3cabb361ace36c4abe691d4918b19927efe9df98ab34369557fff3da038
+  content_hash: sha256:92893387eef13f8145867b185914c9819d0f72bd26f70dcf06984e9dd0aa2f94
 - kind: project-relative
   target: antigravity
   value: .agents/skills/preserving-soul-traces/tests/test_preservation_workflow.py
@@ -3158,7 +3158,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:4b0bf2a59a638b2a6e7aa9a15c1a4d7eba1a005b3a7a8700a5fd2fd540e76b7d
+  content_hash: sha256:18536331d2ac688fcc715176bcc257e2435c460426212cf38eaceb80a2a6ba4d
 - kind: project-relative
   target: claude
   value: .claude/skills/forging-sovereign-models/tests/test_forge.py
@@ -3509,7 +3509,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:ba683fec5a576731221f14b5570ca41b789a4f584ceebc82519a040a514bd045
+  content_hash: sha256:2adea89fcb1ab0e23e9320308c497eb7e8ff30225743215ba1fb370b39326f78
 - kind: project-relative
   target: claude
   value: .claude/skills/managing-sovereign-memory/tests/test_mission_paths.py
@@ -3518,7 +3518,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:610c25bc13f7353f88894f91ac840e7ee36ad1be23310bc00a22220b8993fc18
+  content_hash: sha256:97c51ba1c986f765790c8035afdb590709b6d3bee083fdb46f100cb4437fd7f0
 - kind: project-relative
   target: claude
   value: .claude/skills/managing-sovereign-memory/tests/test_sovereign_memory.py
@@ -3842,7 +3842,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:f322a3a1c783d8aeab94ad21488888cd71b89fd574b9f8c5a9fa469aaf480d09
+  content_hash: sha256:44e5f3f092788ae298e8def11bba0d67a447eab56aef67707a16545081f9d004
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-sanctuary-guardian/references/cognitive-primer.md
@@ -4067,7 +4067,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:26e9f8ec164aa6514536236cbd10e70d48cb3ba855ab88527618ba1382d6ba8c
+  content_hash: sha256:7c50231ce9567909b168e118eae96eaa1b88ed4b89a683b02b06c0d577e000e7
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-sanctuary-guardian/scripts/local_agent_loop.py
@@ -4337,7 +4337,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:b51ae9b5c683062f21912fec4c0dcb20d9b1d7ae0166efeb75b59e79d5daa9a9
+  content_hash: sha256:22776f0bdae2c183cf92efd59ded80b74f92de2a94900cf5dc8c0906e0e97e3f
 - kind: project-relative
   target: claude
   value: .claude/skills/preserving-soul-traces/evals/evals.json
@@ -4436,7 +4436,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:2374c3cabb361ace36c4abe691d4918b19927efe9df98ab34369557fff3da038
+  content_hash: sha256:92893387eef13f8145867b185914c9819d0f72bd26f70dcf06984e9dd0aa2f94
 - kind: project-relative
   target: claude
   value: .claude/skills/preserving-soul-traces/tests/test_preservation_workflow.py

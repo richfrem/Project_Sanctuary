@@ -19,7 +19,7 @@ Richard
 ## Technical Context
 - Primary runtime: Antigravity (Gemini) + Claude Code CLI
 - OS: macOS
-- Project root: /Users/richardfremmerlid/Projects/Project_Sanctuary
+- Project root: /Users/richardfremmerlid/Projects/hobby-projects/Project_Sanctuary
 - HuggingFace: soul persistence backend (see .env for credentials)
 - Obsidian vault: external hippocampus for human-readable knowledge graph
 

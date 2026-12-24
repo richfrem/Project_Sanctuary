@@ -14,11 +14,13 @@ SCAN_ROOTS = ["plugins", "AGENTS.md", "START_HERE.md", "README.md", "architectur
                ".agent/hooks", ".agent/learning/guardian_manifest.json", ".agent/learning/bootstrap_manifest.json", "protocols"]
 SCAN_SUFFIXES = (".md", ".py", ".json", ".sh", ".mmd", ".yml", ".yaml", ".txt")
 # tests and evals build their own fixture trees; their LEARNING/ paths are not references to this repository
-SKIP_PARTS = ("/tests/", "relay_eval.py", "impact_eval.py", "agent_eval_tasks.py", "/evals/")
+SKIP_PARTS = ("/tests/", "/scripts/test_", "relay_eval.py", "impact_eval.py", "agent_eval_tasks.py", "/evals/")
 PATH_RX = re.compile(r"LEARNING/[A-Za-z0-9_\-./]+")
 # retired paths that a file names on purpose (the stale-location guard reports them); everything else must exist
 RETIRED_ON_PURPOSE = {
     "plugins/sanctuary-core/.apm/skills/managing-sovereign-memory/scripts/manage_backlog.py": ("LEARNING/research/missions",),
+    # keeps the old folder name so soul traces recorded before the rename stay covered
+    "plugins/sanctuary-core/.apm/skills/preserving-soul-traces/references/coverage-policy.json": ("LEARNING/topics",),
 }
 
 
@@ -119,7 +121,8 @@ class TestProceduresFolder(unittest.TestCase):
     def test_the_retired_seed_procedures_are_gone_and_the_format_readme_stays(self):
         proc = LEARNING / "procedures"
         self.assertTrue((proc / "README.md").exists())
-        self.assertEqual([p.name for p in proc.iterdir() if p.name != "README.md"], [])
+        readme = (proc / "README.md").read_text(encoding="utf-8")
+        self.assertEqual([p.name for p in proc.iterdir() if p.name != "README.md" and p.name not in readme], [], "procedures not listed in the README")
         for retired in ("procedures/orchestration", "procedures/architecture"):
             self.assertTrue((ARCHIVE_ROOT / retired).exists(), retired)
             self.assertIn(retired, (ARCHIVE_ROOT / "README.md").read_text(encoding="utf-8"))
@@ -150,7 +153,7 @@ class TestNavigationDocsAreCurrent(unittest.TestCase):
             text = (REPO / f).read_text(encoding="utf-8", errors="ignore")
             for m in REPO_PATH_RX.findall(text):
                 p = m.rstrip("/.,;:)")
-                if any(x in p for x in ("NNN", "<", "*", "{", "XXX", "xxx", "YYYY")) or p.startswith((".agent/learning/precompact", ".agent/coordination")):
+                if any(x in p for x in ("NNN", "<", "*", "{", "XXX", "xxx", "YYYY")) or p.startswith((".agent/learning/precompact", ".agent/learning/guardian_boot_digest.md", ".agent/coordination")):
                     continue  # placeholders and gitignored runtime state, which a fresh clone does not have
                 if not (REPO / p).exists():
                     dangling.setdefault(p, set()).add(f)
@@ -182,7 +185,7 @@ class TestRetiredTreeReferences(unittest.TestCase):
     HISTORY = ("ARCHIVE/", "chronicle/", "huggingface/", "LEARNING/experiments/")
     SELF = ("plugins/sanctuary-core/.apm/skills/managing-sovereign-memory/tests/test_learning_index.py",)
     # output locations the forge scripts create on first run (a gitignored workspace), not references to files that should exist
-    FORGE_OUTPUTS = ("forge/data/train.jsonl", "forge/data/sanctuary_genome_train.jsonl", "forge/Modelfile")
+    FORGE_OUTPUTS = ("forge/data/train.jsonl", "forge/data/sanctuary_genome_train.jsonl", "forge/Modelfile", "forge/out", "forge/eval")
     RX = re.compile(r"(?<![A-Za-z0-9_./\-~$])((?:01_PROTOCOLS|forge)/[A-Za-z0-9_.\-/]*[A-Za-z0-9_\-/])")
 
     def _hits(self):
@@ -203,7 +206,7 @@ class TestRetiredTreeReferences(unittest.TestCase):
 
     def test_forge_paths_are_real_files_or_declared_script_outputs(self):
         bad = sorted({f"{p}  <- {f}" for f, p in self._hits()
-                      if p.startswith("forge/") and not (REPO / p).exists() and p not in self.FORGE_OUTPUTS})
+                      if p.startswith("forge/") and not (REPO / p).exists() and not any(p == o or p.startswith(o + "/") for o in self.FORGE_OUTPUTS)})
         self.assertEqual(bad, [], "\n".join(bad))
 
     def test_the_forge_output_workspace_is_gitignored_so_generated_training_data_is_not_committed(self):

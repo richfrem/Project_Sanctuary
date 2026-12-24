@@ -19,6 +19,8 @@ ALLOWED_PREFIXES = ("chronicle/", "huggingface/", "ARCHIVE/", "LEARNING/experime
 ALLOWED_FILES = ("plugins/sanctuary-core/.apm/skills/managing-sovereign-memory/tests/test_mission_paths.py",
                  "plugins/sanctuary-core/.apm/skills/managing-sovereign-memory/scripts/manage_backlog.py",  # the stray-file guard names the old path on purpose
                  "plugins/sanctuary-core/.apm/skills/managing-sovereign-memory/tests/test_learning_index.py",  # RETIRED_ON_PURPOSE
+                 "plugins/sanctuary-core/.apm/skills/preserving-soul-traces/references/coverage-policy.json",  # still covers traces recorded under the old folder
+                 "plugins/sanctuary-core/.apm/skills/preserving-soul-traces/tests/test_soul_coverage.py",  # fixtures for that policy
                  ".agent/learning/events.jsonl")  # append-only history
 
 
