@@ -1,7 +1,7 @@
 name: sanctuary-core
 version: 0.2.0
-description: "Project Sanctuary core governance, Living Chronicle, Protocols, and autonomous tool evolution plugin. External prerequisite (not bundled, installed globally by APM): the companion agent-orchestration plugin (orchestrating-agent-work, cli-agent, evaluating-agent-outcomes) used by evaluating-agent-work adapters."
+description: "Project Sanctuary core governance, Living Chronicle, Protocols, and autonomous tool evolution plugin. External prerequisites (not bundled, installed globally by APM from richfrem/agent-plugins-skills): agent-orchestration (orchestrating-agent-work, cli-agent, evaluating-agent-outcomes) used by evaluating-agent-work adapters, and dev-utils 2.1.0 or later (fine-tuning-language-models, colab-gpu-offload, managing-huggingface-assets) used by forging-sovereign-models."
 author: Richard Fremmerlid
 license: MIT
-# Prerequisite, intentionally NOT declared as a dependency: the companion agent-orchestration plugin is installed globally
-# (`apm update --global`, Protocol 133). Declaring it here would create project-local copies that shadow the global ones.
+# Prerequisites, intentionally NOT declared as dependencies: the companion agent-orchestration and dev-utils plugins are installed globally
+# (`apm update --global`, Protocol 133). Declaring them here would create project-local copies that shadow the global ones.

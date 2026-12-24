@@ -276,7 +276,7 @@ def main():
     """CLI orchestrator for soul trace extraction, verification, and sealing."""
     parser = argparse.ArgumentParser(description="Sanctuary Soul Trace Extractor")
     parser.add_argument("--repo-root", default=".", help="Project repository root")
-    parser.add_argument("--source-dir", help="Specific directory to extract (e.g. chronicle/entries, wiki, protocols)")
+    parser.add_argument("--source-dir", help="Specific directory to extract (e.g. chronicle/entries, LEARNING/concepts, protocols)")
     parser.add_argument("--target-file", help="Specific file to extract")
     parser.add_argument("--output", default="huggingface/data/soul_traces.jsonl", help="Output JSONL path")
     parser.add_argument("--manifest", default="huggingface/metadata/manifest.json", help="Manifest path")

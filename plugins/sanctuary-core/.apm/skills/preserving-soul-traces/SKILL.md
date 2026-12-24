@@ -44,7 +44,7 @@ python3 scripts/sync_soul_dataset.py --dry-run
 
 ## Workflow
 
-1. **Extraction**: Identify new or updated session notes, chronicle entries, or wiki concepts using `trace_extractor.py`.
+1. **Extraction**: Identify new or updated session notes, chronicle entries, or `LEARNING/` concepts using `trace_extractor.py`.
 2. **Normalization & Hashing**: Parse frontmatter metadata and generate SHA-256 digests following [soul-trace-schema.md](references/soul-trace-schema.md).
 3. **Manifest Ledger**: Update `huggingface/metadata/manifest.json` with updated snapshot counts and dataset hash.
 4. **Integrity Audit**: Run `--verify` to ensure zero schema drift or hash corruption.

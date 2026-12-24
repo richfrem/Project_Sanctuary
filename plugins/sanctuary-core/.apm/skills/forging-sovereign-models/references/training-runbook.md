@@ -1,74 +1,57 @@
 # Sanctuary Forge Training Runbook
 
-How to run the forge (dataset -> LoRA -> merge -> GGUF -> eval). This skill owns the **recipe**
-(`scripts/train.py`, `assets/configs/forge_config.yaml`, held-out prompts). It does not own compute
-or Hub plumbing:
-
-| Concern | Owner |
-|---|---|
-| Colab GPU allocation, `colab exec`, vLLM serving, teardown, CCU | `colab-gpu-offload` (`colab_infer_cli.py`) |
-| Hub download/upload, token validation | `managing-huggingface-assets` |
-| Local CUDA environment | [windows-wsl-cuda-setup.md](windows-wsl-cuda-setup.md) |
+Sanctuary's commands for a forge. The general procedure, CUDA setup and Colab advice are in the global `fine-tuning-language-models` skill (its training runbook and CUDA setup guide). Run everything from the repository root.
 
 ## Contents
 
 - [1. Prepare](#1-prepare)
-- [2. Train on Colab (headless, one step at a time)](#2-train-on-colab-headless-one-step-at-a-time)
+- [2. Train on Colab](#2-train-on-colab)
 - [3. Train locally (WSL2/CUDA)](#3-train-locally-wsl2cuda)
-- [4. Evaluate with vLLM (base vs. LoRA)](#4-evaluate-with-vllm-base-vs-lora)
+- [4. Evaluate (base vs. LoRA)](#4-evaluate-base-vs-lora)
 - [5. Deploy and publish](#5-deploy-and-publish)
 
 ## 1. Prepare
 
 ```bash
 SKILL=plugins/sanctuary-core/.apm/skills/forging-sovereign-models
+FORGE="$SKILL/scripts/forge.py"
+SHARED=$(python3 $FORGE path)
 python3 $SKILL/scripts/forge_dataset_builder.py --output forge/data/train.jsonl --limit 300
-# choose base_model / profile in $SKILL/assets/configs/forge_config.yaml (see choosing-a-base-model.md)
-python3 $SKILL/scripts/train.py --profile colab-l4 --dry-run      # resolved config, no GPU
+python3 $FORGE validate forge/data/train.jsonl
+python3 $FORGE train --profile colab-l4 --dry-run
 ```
 
-Human gate: fine-tuning and uploads need an explicit "Proceed" / "Go".
+Human gate: training, compute spend and uploads each need an explicit "Proceed" / "Go".
 
-## 2. Train on Colab (headless, one step at a time)
+## 2. Train on Colab
 
-Each step can take minutes. Run it, wait for it to finish, report, then start the next. Never
-re-request allocation rapidly; on HTTP 503 let `allocate` wait (see `colab-gpu-offload`).
+`<colab-gpu-offload>` is that skill's installed folder.
 
 ```bash
 R=<colab-gpu-offload>/scripts/colab_infer_cli.py
-python3 $R allocate --session forge --gpu L4          # A100 only with CCU approval (~5-7 CCU/hr vs L4 ~2.7)
-colab install -s forge unsloth pyyaml               # minutes
+python3 $R allocate --session forge --gpu L4          # A100 only with CCU approval
+colab install -s forge unsloth pyyaml
 colab upload -s forge forge/data/train.jsonl /content/forge/data/train.jsonl
 colab upload -s forge $SKILL/assets/configs/forge_config.yaml /content/forge_config.yaml
-colab upload -s forge $SKILL/scripts/train.py /content/train.py
+colab upload -s forge $SHARED/scripts/train.py /content/train.py
+colab upload -s forge $SHARED/scripts/chat_dataset.py /content/chat_dataset.py
 echo 'import os,subprocess,sys; os.chdir("/content"); subprocess.check_call([sys.executable,"train.py","--config","forge_config.yaml","--profile","smoke","--stage","train"])' \
-  | colab exec -s forge --timeout 0 --env HF_TOKEN=$HF_TOKEN        # smoke: minutes; full: longer
-# -> later: --profile colab-l4 --stage all  (adapter + merged + GGUF)
+  | colab exec -s forge --timeout 0
+# later: --profile colab-l4 --stage all
 ```
 
-`/content` is volatile: set `export.hub_adapter_repo` (and `hub_gguf_repo`) so outputs are pushed
-to the Hub (preferred), or fetch single files with `colab download -s forge /content/forge/out/gguf/<file>.gguf ./forge/out/` before stopping (`download` copies one file, not a folder).
-Keep the session for step 4 if you will evaluate now; otherwise `python3 $R stop --session forge`.
-
-Profiles: `smoke` (30 steps, 100 rows, minutes), `colab-t4` (fp16), `colab-l4` (bf16), `colab-a100`
-(16-bit LoRA, long context), `wsl-a2000` (8 GB card). bf16 is chosen from compute capability at run time.
+`/content` is lost when the session stops. Fetch results with `colab download`, or, with approval to publish, set `hub_adapter_repo` and `data.classification`, add `--push`, and pass `--env HF_TOKEN=$HF_TOKEN` to `colab exec`. Stop with `python3 $R stop --session forge` unless you evaluate next.
 
 ## 3. Train locally (WSL2/CUDA)
 
 ```bash
-pip install unsloth pyyaml      # inside the env from windows-wsl-cuda-setup.md
-python3 $SKILL/scripts/train.py --profile wsl-a2000 --stage all
+python3 $FORGE train --profile wsl-a2000 --stage all      # add --resume after an interruption
 ```
 
-Unsloth merges and exports GGUF itself: no sibling `llama.cpp` build and no 20-24 GB CPU-merge swap.
-
-## 4. Evaluate with vLLM (base vs. LoRA)
-
-Proven Colab L4 path (Dec 2026): vLLM installs in ~30s, first boot ~4.5 min, ~6s per query.
-Serve the base model with the adapter attached and send the same held-out prompts to both.
+## 4. Evaluate (base vs. LoRA)
 
 ```bash
-python3 $SKILL/scripts/build_eval_payloads.py --out-dir forge/eval/payloads
+python3 $FORGE eval-payloads
 M="--session forge --model <base_model> --lora sanctuary=<hub_adapter_repo>"
 python3 $R install $M
 python3 $R serve $M
@@ -79,14 +62,23 @@ done
 python3 $R stop --session forge
 ```
 
-Pass criteria: the LoRA answers reflect Sanctuary doctrine/identity where the base does not, the
-`pushback` prompt is not blindly agreed with, and `general-coding` quality does not regress.
+Pass criteria: the LoRA answers reflect Sanctuary doctrine/identity where the base does not, the `pushback` prompt is not blindly agreed with, and `general-coding` quality does not regress.
 
 ## 5. Deploy and publish
 
 ```bash
-python3 $SKILL/scripts/generate_modelfile.py --gguf forge/out/gguf/<file>.gguf --output forge/Modelfile
+python3 $FORGE modelfile --gguf forge/out/gguf/<file>.gguf
 ollama create Sanctuary-Guardian-01 -f forge/Modelfile && ollama run Sanctuary-Guardian-01
 ```
 
-Publish adapter and GGUF through `managing-huggingface-assets` ([huggingface-integration.md](huggingface-integration.md)).
+Publish through `managing-huggingface-assets` ([huggingface-integration.md](huggingface-integration.md)).
+
+## Old commands
+
+| Before | Now |
+|---|---|
+| `scripts/verify_ml_environment.py` | `forge.py environment` |
+| `scripts/train.py ...` | `forge.py train ...` (uploads need `--push`) |
+| `scripts/build_eval_payloads.py` | `forge.py eval-payloads` |
+| `scripts/generate_modelfile.py --gguf ...` | `forge.py modelfile --gguf ...` |
+| `scripts/forge_dataset_builder.py` | unchanged |

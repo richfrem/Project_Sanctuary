@@ -302,15 +302,23 @@ uvx --from mlx-lm mlx_lm.chat \
 ```
 
 ### 2. Windows WSL2/CUDA ML Training Environment (Phoenix Forge)
-If you intend to run local model fine-tuning (`Sanctuary-Qwen2-7B-v1.0`), prepare the isolated CUDA ML environment following the surgical instructions preserved in [`forging-sovereign-models`](plugins/sanctuary-core/.apm/skills/forging-sovereign-models/references/windows-wsl-cuda-setup.md):
+If you intend to run local model fine-tuning (`Sanctuary-Qwen2-7B-v1.0`), use [`forging-sovereign-models`](plugins/sanctuary-core/.apm/skills/forging-sovereign-models/SKILL.md). It holds Sanctuary's data and settings and runs the shared `fine-tuning-language-models` skill, which must be installed **globally** (dev-utils 2.1.0 or later). CUDA setup is in that skill's `references/windows-wsl-cuda-setup.md`.
 
 ```bash
-# Verify GPU and ML dependency stack readiness
-python3 plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/verify_ml_environment.py
+# Install the shared trainer globally, then check the version
+apm install --global richfrem/agent-plugins-skills/plugins/dev-utils
+apm deps list --global | grep dev-utils
+
+# Show which installed copy is used, then check the GPU and ML stack
+python3 plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/forge.py path
+python3 plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/forge.py environment
 
 # Preview fine-tuning dataset assembly
 python3 plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/forge_dataset_builder.py --limit 10
+python3 plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/forge.py train --profile smoke --dry-run
 ```
+
+If you maintain the companion clone, install from the dev-utils folder inside that clone instead, so the global manifest keeps one entry for the plugin. Exit code 3 from `forge.py` means the shared skill is missing or too old. **Update:** run `apm update --global`, then check `forge.py path` and the version again. **Rollback:** revert the Sanctuary commit that introduced `forge.py`; the earlier self-contained scripts return and need no global skill.
 
 ---
 

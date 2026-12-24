@@ -52,14 +52,14 @@ Capabilities MUST be executed through active installed APM skills or `plugins/sa
 - **`managing-chronicles`**: Journaling in `chronicle/entries/` and fast search via `chronicle/ledger.json`.
 - **`managing-protocols`**: Governance transitions and state management in `protocols/`.
 - **`operating-sanctuary-guardian`**: Master Protocol 128 lifecycle controller (`boot`, `onboard`, `seal`, `persist`, `audit`).
-- **`forging-sovereign-models`**: Sovereign AI model fine-tuning, WSL2/CUDA environments, and GGUF quantization.
+- **`forging-sovereign-models`**: Sanctuary's fine-tuning data, persona and profiles, run through the global `fine-tuning-language-models` skill.
 - **`preserving-soul-traces`**: Extracting, validating, and sealing JSONL memory traces into `huggingface/` for Hugging Face persistence.
 - **`managing-sovereign-memory`**: Progressive disclosure, asymmetric persistence of friction across git rollbacks, 30-day confidence decay, and associative graph traversal.
 
 ### 2. Upstream Global APM Capabilities (`richfrem/agent-plugins-skills`)
 - **Memory & Knowledge**: `managing-sovereign-memory` (Layer 2 `LEARNING/`), `managing-rlm-cache`. (Obsidian vaults and ChromaDB are external human utilities, not agent runtime dependencies).
 - **Multi-Agent Orchestration**: `orchestrating-agent-work`, `cli-agent`, `running-control-plane`.
-- **Developer Utilities**: `managing-huggingface-assets` (remote Hub transport), `managing-adrs`, `checking-links`, `enforcing-coding-conventions`, `bundling-context`.
+- **Developer Utilities**: `managing-huggingface-assets` (remote Hub transport), `fine-tuning-language-models` (training, GGUF export), `managing-adrs`, `checking-links`, `enforcing-coding-conventions`, `bundling-context`.
 - **Extension Authoring**: `authoring-skills`, `authoring-plugins`, `packaging-with-apm`.
 
 ---

@@ -17,7 +17,8 @@ import argparse
 from pathlib import Path
 
 
-SYSTEM_PROMPT = "You are GUARDIAN-01, sovereign AI of Project Sanctuary. Grounded in Protocol 128 and the Anti-Asch epistemic doctrine."
+# Shared with the evaluation payloads, so training and evaluation use the same persona.
+SYSTEM_PROMPT = (Path(__file__).resolve().parent.parent / "assets/prompts/training-system.txt").read_text(encoding="utf-8").strip()
 
 
 def extract_qa_pairs_from_markdown(file_path: Path):
@@ -70,7 +71,9 @@ def main():
 
     project_root = Path.cwd()
     scan_dirs = [
-        project_root / "wiki",
+        project_root / "LEARNING" / "concepts",
+        project_root / "LEARNING" / "procedures",
+        project_root / "LEARNING" / "philosophy",
         project_root / "protocols",
         project_root / "chronicle" / "entries",
     ]

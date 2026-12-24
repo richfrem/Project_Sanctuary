@@ -32,9 +32,8 @@ sanctuary-core/
         ├── forging-sovereign-models/
         │   ├── SKILL.md
         │   ├── scripts/
-        │   │   ├── verify_ml_environment.py
-        │   │   ├── forge_dataset_builder.py
-        │   │   └── generate_modelfile.py
+        │   │   ├── forge.py
+        │   │   └── forge_dataset_builder.py
         │   └── references/
         ├── preserving-soul-traces/
         │   ├── SKILL.md
@@ -64,7 +63,7 @@ sanctuary-core/
 - **`managing-chronicles`**: Comprehensive CRUD and search for the historical project journal (`chronicle/entries/` and `ledger.json`).
 - **`managing-protocols`**: Formal governance document lifecycle management (`protocols/`).
 - **`operating-sanctuary-guardian`**: Master Protocol 128 lifecycle controller (orientation boot, cognitive onboarding, technical seal verification, learning debrief, and soul persistence).
-- **`forging-sovereign-models`**: Sovereign AI fine-tuning pipeline, Windows WSL2/CUDA runtime recipes, QLoRA execution, GGUF quantization, and Hugging Face artifact publishing.
+- **`forging-sovereign-models`**: Sanctuary dataset builder, persona, training profiles and evaluation prompts. Training, GGUF export and CUDA setup come from the global `fine-tuning-language-models` skill.
 - **`preserving-soul-traces`**: Cognitive lineage and memory preservation engine; extracts markdown sessions and documents into canonical JSONL datasets (`soul_traces.jsonl`) and coordinates Hugging Face dataset persistence via `managing-huggingface-assets`.
 - **`managing-sovereign-memory`**: Zero-dependency, filesystem-native 3-layer memory engine. Provides progressive disclosure (Tier 1 index, Tier 2 summary, Tier 3 deep), procedural memory outcome tracking (`LEARNING/procedures/`), asymmetric persistence of friction across git rollbacks, 30-day confidence decay auditing, and associative graph traversal.
 - **`operating-sanctuary-bot`**: Sanctuary Bot. One interface (`bot.py`) to set up and run approved automations on a schedule or on demand (one-off jobs, pipelines, priority backlogs, verify-and-fix sweeps) over a zero-token daemon, a cross-platform scheduler and a multi-step conductor with outcome checks, revert-and-retry and circuit breakers. Started by the human, never by bootstrap. Hash-approved remote preservation closes through generated-export/receipt PRs, existing Hugging Face transport and verified remote hashes before reporting completion.
