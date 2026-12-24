@@ -9,7 +9,19 @@ allowed-tools: Bash, Read, Write, Glob, Grep
 Holds what is specific to Sanctuary: corpus, persona, profiles, evaluation prompts, model card and lineage. The training code is in the shared skill `fine-tuning-language-models`, installed globally by APM. `scripts/forge.py` finds it, checks its version and passes Sanctuary's settings.
 
 ## Contents
-- [Constraints](#constraints) • [Separation of Concerns](#separation-of-concerns) • [Quick Start](#quick-start) • [Workflow](#workflow) • [Verification](#verification) • [References](#references)
+- [Prerequisites](#prerequisites) • [Constraints](#constraints) • [Separation of Concerns](#separation-of-concerns) • [Quick Start](#quick-start) • [Workflow](#workflow) • [Verification](#verification) • [References](#references)
+
+## Prerequisites
+
+This skill does not work on its own. It needs the `dev-utils` plugin (2.1.0 or later) from the companion repository [`richfrem/agent-plugins-skills`](https://github.com/richfrem/agent-plugins-skills), installed **globally** with APM. That plugin provides `fine-tuning-language-models`, `colab-gpu-offload` and `managing-huggingface-assets`.
+
+```bash
+apm install --global richfrem/agent-plugins-skills/plugins/dev-utils   # with a local clone: use its plugins/dev-utils folder
+apm deps list --global | grep dev-utils                                # check the version
+python3 plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/forge.py path   # which copy is used
+```
+
+Do not install it into this project or declare it in `apm.yml`: a project copy would shadow the global one. Update and rollback steps are in `INSTALL.md` section 6.
 
 ## Constraints
 

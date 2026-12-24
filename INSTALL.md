@@ -318,7 +318,7 @@ python3 plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/forg
 python3 plugins/sanctuary-core/.apm/skills/forging-sovereign-models/scripts/forge.py train --profile smoke --dry-run
 ```
 
-If you maintain the companion clone, install from the dev-utils folder inside that clone instead, so the global manifest keeps one entry for the plugin. Exit code 3 from `forge.py` means the shared skill is missing or too old. **Rollback:** revert the Sanctuary commit that introduced `forge.py`; the earlier self-contained scripts return and need no global skill.
+If you maintain the companion clone, install from the dev-utils folder inside that clone instead, so the global manifest keeps one entry for the plugin. Exit code 3 from `forge.py` means the shared skill is missing or too old. **Update:** run `apm update --global`, then check `forge.py path` and the version again. **Rollback:** revert the Sanctuary commit that introduced `forge.py`; the earlier self-contained scripts return and need no global skill.
 
 ---
 

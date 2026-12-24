@@ -482,7 +482,7 @@ dependencies:
     .agents/skills/evaluating-agent-work/tests/test_pre_migration_goldens.py: sha256:fce767a7b73601d09a7d3de696cfad74132f8aa1018e5546af1255a6221308f8
     .agents/skills/evaluating-agent-work/tests/test_shared_adapter.py: sha256:724aa65f66b65c6ea6164b53be98704f5ddc6af2a8a34fad342ddc892ba794eb
     .agents/skills/evaluating-agent-work/tests/test_usage_probe.py: sha256:8369fe1b60fffe22917565e935635e53592ed9be367eae64623dff7ea507a907
-    .agents/skills/forging-sovereign-models/SKILL.md: sha256:489b8597c7bfbd1c10b336689ea9986efead6d92c572a8da532096dbae4a343f
+    .agents/skills/forging-sovereign-models/SKILL.md: sha256:abc29392b84b4263d6ba63e10cce574e08c6bcea6b354d5676540443a5ffabc3
     .agents/skills/forging-sovereign-models/assets/Modelfile.template: sha256:1bc6690cce7a1f34fccbecd344128ac2dfbddea73e1725998e5909303e51478a
     .agents/skills/forging-sovereign-models/assets/configs/forge_config.yaml: sha256:d88226b1f1ab406f1843e606760b953dbe55983649a3cfb4f7fad8e4dd0a111b
     .agents/skills/forging-sovereign-models/assets/eval/heldout_prompts.jsonl: sha256:d37373e127e90a65048b7ad21eb4e3c5c7f8c584701cbc88ddf4809a74820c6d
@@ -680,7 +680,7 @@ dependencies:
     .claude/skills/evaluating-agent-work/tests/test_pre_migration_goldens.py: sha256:fce767a7b73601d09a7d3de696cfad74132f8aa1018e5546af1255a6221308f8
     .claude/skills/evaluating-agent-work/tests/test_shared_adapter.py: sha256:724aa65f66b65c6ea6164b53be98704f5ddc6af2a8a34fad342ddc892ba794eb
     .claude/skills/evaluating-agent-work/tests/test_usage_probe.py: sha256:8369fe1b60fffe22917565e935635e53592ed9be367eae64623dff7ea507a907
-    .claude/skills/forging-sovereign-models/SKILL.md: sha256:489b8597c7bfbd1c10b336689ea9986efead6d92c572a8da532096dbae4a343f
+    .claude/skills/forging-sovereign-models/SKILL.md: sha256:abc29392b84b4263d6ba63e10cce574e08c6bcea6b354d5676540443a5ffabc3
     .claude/skills/forging-sovereign-models/assets/Modelfile.template: sha256:1bc6690cce7a1f34fccbecd344128ac2dfbddea73e1725998e5909303e51478a
     .claude/skills/forging-sovereign-models/assets/configs/forge_config.yaml: sha256:d88226b1f1ab406f1843e606760b953dbe55983649a3cfb4f7fad8e4dd0a111b
     .claude/skills/forging-sovereign-models/assets/eval/heldout_prompts.jsonl: sha256:d37373e127e90a65048b7ad21eb4e3c5c7f8c584701cbc88ddf4809a74820c6d
@@ -854,7 +854,7 @@ dependencies:
     .github/hooks/scripts/sanctuary-core/.apm/hooks/tests/test_session_start_output.py: sha256:2554afaf6ccbadb2284211290e76b594f9d535fd597d59ea5105ff763c96c695
   source: local
   local_path: ./plugins/sanctuary-core
-  content_hash: sha256:137aa3132ee7185e3d090246d8eaddea11d3f18c726e0cdbde60b7a69cc563d6
+  content_hash: sha256:11ad4a968256de942e1367d1cccfa64de60a738c63302a1a4c3411ae0df2688a
   declared_license: MIT
 deployments:
 - kind: project-relative
@@ -1261,7 +1261,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:489b8597c7bfbd1c10b336689ea9986efead6d92c572a8da532096dbae4a343f
+  content_hash: sha256:abc29392b84b4263d6ba63e10cce574e08c6bcea6b354d5676540443a5ffabc3
 - kind: project-relative
   target: antigravity
   value: .agents/skills/forging-sovereign-models/assets/Modelfile.template
@@ -3124,7 +3124,7 @@ deployments:
   owners:
   - ./plugins/sanctuary-core
   active_owner: ./plugins/sanctuary-core
-  content_hash: sha256:489b8597c7bfbd1c10b336689ea9986efead6d92c572a8da532096dbae4a343f
+  content_hash: sha256:abc29392b84b4263d6ba63e10cce574e08c6bcea6b354d5676540443a5ffabc3
 - kind: project-relative
   target: claude
   value: .claude/skills/forging-sovereign-models/assets/Modelfile.template
